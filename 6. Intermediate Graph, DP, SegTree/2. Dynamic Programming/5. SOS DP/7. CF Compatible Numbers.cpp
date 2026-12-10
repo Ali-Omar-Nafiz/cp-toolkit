@@ -1,3 +1,5 @@
+// Problem: https://codeforces.com/contest/165/problem/E
+
 #include <bits/stdc++.h>
 
 using namespace std;
@@ -15,16 +17,21 @@ void solve() {
         cin >> x;
         v.push_back(x);
     }
-    vector < int > ans(n);
-    for (int i = 0; i < n; i++) {
-        for (int j = 0;j <= i; j++) {
-            if ((i & j) == j) {
-                ans[i] += v[j];
+    int N = 64 - __builtin_clzll(4000001);
+    vector < int > dp((1ll << N), -1);
+    for (auto x: v) {
+        dp[x] = x;
+    }
+    for (int i = 0; i < N; i++) {
+        for (int mask = 0; mask < (1ll << N); mask++) {
+            if (mask & (1ll << i) && dp[mask] == -1) {
+                dp[mask] = dp[mask ^ (1ll << i)];
             }
         }
     }
-    for (auto x: ans) {
-        cout << x << " ";
+    int chk = (1ll << N) - 1;
+    for (auto x: v) {
+        cout << dp[chk ^ x] << " ";
     }
     cout << endl;
 }

@@ -15,19 +15,19 @@ void solve() {
         cin >> x;
         v.push_back(x);
     }
-    vector < int > ans(n);
+    vector < int > dp(n);
     for (int i = 0; i < n; i++) {
-        int main = i, cur = i, next;
-        while (1) {
-            ans[i] += v[cur];
-            if (cur == 0) {
-                break;
+        dp[i] = v[i];
+    }
+    int cnt = 64 - __builtin_clzll(n);
+    for (int i = 0; i < cnt - 1; i++) {
+        for (int mask = 0; mask < n; mask++) {
+            if (mask & (1ll << i)) {
+                dp[mask] += dp[mask ^ (1ll << i)];
             }
-            next = main & (cur - 1);
-            cur = next;
         }
     }
-    for (auto x: ans) {
+    for (auto x: dp) {
         cout << x << " ";
     }
     cout << endl;
