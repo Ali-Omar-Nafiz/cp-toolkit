@@ -1,0 +1,123 @@
+POINTERS AND REFERENCES
+=======================
+
+1. Memory and addresses
+-----------------------
+Every variable lives somewhere in memory, and every place in memory has an
+address.
+
+    int x = 10;
+    &x      the ADDRESS of x            (the "address-of" operator)
+
+A pointer is a variable that stores an address.
+
+    int *p = &x;     p holds the address of x
+    *p               the value at that address (the "dereference" operator)
+    *p = 20;         changes x itself, because p points at x
+
+Read "int *p" as "p is a pointer to int".
+
+
+2. Pointer essentials
+---------------------
+- nullptr means "points to nothing". Never dereference it (crash).
+- An uninitialised pointer holds garbage. Always set it: int *p = nullptr;
+- A pointer can be re-pointed:  p = &y;
+- Pointer arithmetic moves in whole elements, not bytes:
+      int a[4]; int *q = a;
+      *(q + 2) is a[2],   q[3] is a[3],   (a + 4) - q is 4
+- An array name decays to a pointer to its first element, so a[i] means *(a + i).
+- const placement:
+      const int *p   the value cannot be changed through p
+      int *const p   p itself cannot be re-pointed
+- Pointer to pointer (int **pp) is how a dynamic 2D array of rows is built.
+
+
+3. References
+-------------
+A reference is another NAME for an existing variable.
+
+    int x = 10;
+    int &r = x;      r is x
+    r = 30;          x is now 30
+
+Rules:
+- It must be bound when it is declared (no "empty" reference).
+- It can never be re-bound to another variable.
+- It cannot be null.
+- Using it needs no * and no &: it looks like a normal variable.
+
+
+4. Pointer or reference?
+------------------------
+                      pointer                 reference
+    can be null       yes                     no
+    can be re-pointed yes                     no
+    syntax            *p, p->member           r, r.member
+    arithmetic        yes (arrays)            no
+    typical use       arrays, dynamic memory  function parameters, aliases
+
+Rule of thumb: use a reference for function parameters and aliases; use a
+pointer when you need arithmetic, null or dynamic memory.
+
+
+5. In functions (where it matters in contests)
+----------------------------------------------
+C++ passes arguments BY VALUE: the function gets a copy.
+
+    void f(int a)             a copy; the caller's variable does not change
+    void f(int &a)            reference; the caller's variable changes
+    void f(int *a)            pointer; call f(&x); change it with *a
+    void f(const vector<int> &v)
+                              no copy and no changes allowed: the default way
+                              to pass a big read-only container
+
+Passing a vector<int> of 10^5 elements by value copies 10^5 numbers on every
+call. Inside a loop or a recursion that is a Time Limit Exceeded. Pass big
+objects by reference (const reference if you only read).
+
+Return a reference only to something that outlives the function (a member, a
+global, an element of a vector you were given). Returning a reference to a
+local variable is a bug (dangling reference).
+
+range-for: use a reference to modify the elements in place.
+    for (int x : v)  x *= 2;     // changes a COPY, v is unchanged
+    for (int &x : v) x *= 2;     // changes v
+
+
+6. Dynamic memory
+-----------------
+    int *a = new int[n];     // array of n ints on the heap
+    ...
+    delete[] a;              // every new[] needs a delete[]
+Forgetting delete[] leaks memory; using it twice or after delete is a crash.
+In contest code prefer vector<int> (it frees itself). Use new only when you
+must.
+
+A dynamic 2D array can be built two ways:
+    - array of row pointers : int **a, one new[] per row  (a[i][j])
+    - one flat block        : int *a = new int[r * c]     (a[i * c + j])
+The flat block is simpler and faster. vector<vector<int>> is the safe choice.
+
+
+7. Common bugs
+--------------
+- Dereferencing nullptr or an uninitialised pointer.
+- Using a pointer after the memory was freed, or after a vector reallocated.
+- Returning the address (or reference) of a local variable.
+- delete instead of delete[] for an array.
+- Swapping pointers when you meant to swap the values (swap(p, q) vs swap(*p, *q)).
+- Forgetting the & and wondering why the caller's variable did not change.
+
+
+8. Where to look in this folder
+-------------------------------
+    2. Pointers vs References in Practice.cpp   runnable examples of everything above
+    3. Pointer Practice Swap Largest Sort.cpp   swap, largest, sort, flat 2D (C++)
+    4 to 13 (Academic)                          one note per topic: pointers,
+                                                references, arithmetic, pass by
+                                                reference, pointer to pointer,
+                                                dynamic 1D/2D arrays, function
+                                                pointer
+    c-pointer-problems/                         the same programs written in C
+    c-pointer-problemset/                       8 problems with their statement (PDF)
