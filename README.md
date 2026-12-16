@@ -40,7 +40,7 @@ One path, top to bottom. Every topic appears once.
 - Solve about 10 problems on each topic before moving on.
 - Skip what you already know.
 - ✅ means the repo has related code. ⬜ means code is not added yet.
-- **No.** is the topic number in the learning resource. **Academic** means the code was added from university coursework (DSA I and DSA II labs).
+- **No.** is the topic number in the learning resource. **Academic** means the code was added from university coursework (DSA I and DSA II labs, and the SPL C lab rewritten in C++). Files from that coursework end with `Academic` in the file name.
 <a id="part-1"></a>
 ### Part 1: Foundations
  
