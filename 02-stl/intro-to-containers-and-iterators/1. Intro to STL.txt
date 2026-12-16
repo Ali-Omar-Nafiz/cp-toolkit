@@ -1,0 +1,91 @@
+INTRO TO STL (Standard Template Library)
+========================================
+
+The STL is the part of the C++ standard library made of four pieces:
+
+1. Containers : objects that store data (vector, set, map, ...).
+2. Iterators  : "pointers" that walk through a container.
+3. Algorithms : ready-made functions that work on ranges (sort, find, ...).
+4. Functors / lambdas : small functions passed to algorithms (a custom order).
+
+It is built with templates, so the same code works for any type:
+vector<int>, vector<string>, vector<pair<int,int>>, ...
+
+Include everything in a contest with:   #include <bits/stdc++.h>   (GCC only)
+or include one header per container:    <vector> <set> <map> <queue> <algorithm>
+
+
+CONTAINER FAMILIES
+------------------
+Sequence containers (keep insertion order)
+    vector         dynamic array. Index O(1), push_back amortised O(1),
+                   insert/erase in the middle O(n).   <- your default choice
+    array          fixed size known at compile time.
+    deque          push/pop at both ends O(1), index O(1).
+    list           doubly linked list. Insert/erase O(1) at an iterator,
+                   no indexing.
+
+Ordered associative containers (balanced tree, always sorted)
+    set / multiset     sorted keys (unique / duplicates allowed)
+    map / multimap     sorted key -> value
+    insert, erase, find, lower_bound: O(log n)
+
+Unordered associative containers (hash table)
+    unordered_set / unordered_map
+    insert, erase, find: O(1) on average, O(n) worst case.
+    No order. On some judges, tests exist that make the default hash slow, so
+    prefer map/set unless you need the speed.
+
+Container adaptors (wrap another container, no iterators)
+    stack            LIFO      push, pop, top
+    queue            FIFO      push, pop, front
+    priority_queue   largest element first (max-heap)
+                     push O(log n), top O(1), pop O(log n)
+
+Also used all the time: string, pair, tuple, bitset.
+
+
+WHICH ONE SHOULD I USE?
+-----------------------
+- A list of values you index or loop over            -> vector
+- Keep values sorted and unique, ask "is x present"   -> set
+- Count how many times each value appears             -> map<value, count>
+- Always need the biggest (or smallest) remaining     -> priority_queue
+- Process in arrival order (BFS)                      -> queue
+- Undo / match brackets / DFS with your own stack     -> stack
+- Add or remove at both ends                          -> deque
+
+
+ITERATORS
+---------
+An iterator points to an element. *it is the element, ++it moves to the next.
+Every container gives:
+    begin()   first element
+    end()     ONE PAST the last element (never dereference it)
+A range is half-open: [begin, end). Algorithms take two iterators.
+
+Iterator power depends on the container:
+    forward / bidirectional : ++ (and -- for bidirectional)  list, set, map
+    random access           : it + k, it - it2, it < it2     vector, deque, array
+
+See "3. Iterators.cpp".
+
+
+ALGORITHMS
+----------
+Found in <algorithm> and <numeric>. They never need to know the container,
+only the range:
+    sort(v.begin(), v.end());
+    reverse(v.begin(), v.end());
+    find(v.begin(), v.end(), x);
+    lower_bound(v.begin(), v.end(), x);      // v must be sorted
+    accumulate(v.begin(), v.end(), 0);       // sum
+See "4. Algorithms on Ranges.cpp".
+
+
+WHERE TO CONTINUE IN THIS REPOSITORY
+------------------------------------
+    ../1. Vector.cpp      ../2. String.cpp           ../3. Pair and Map.cpp
+    ../4. Set and Multiset.cpp   ../5. Stack, Queue, Deque.cpp
+    ../6. Priority Queue.cpp     ../7. Custom Comparator.cpp
+    ../built-in-functions/       (one file per useful function)

@@ -1,0 +1,82 @@
+SETTING UP THE ENVIRONMENT
+==========================
+
+You need two things: a compiler (g++) and an editor.
+
+1. Install the compiler
+-----------------------
+Windows
+  Install MinGW-w64 (for example through MSYS2). Add its "bin" folder to the
+  PATH, then open a new terminal.
+Linux (Ubuntu/Debian)
+  sudo apt update
+  sudo apt install build-essential
+macOS
+  xcode-select --install
+  Note: this "g++" is really Apple clang, and it does NOT ship
+  <bits/stdc++.h>. Either install GCC (brew install gcc) or include the
+  headers you need one by one.
+
+Check that it works:
+  g++ --version
+
+2. Pick an editor
+-----------------
+Any of these is fine: Sublime Text, VS Code, Code::Blocks, CLion. Sublime Text
+with a build system (below) is light and quick for contests.
+
+3. Compile and run from the terminal
+------------------------------------
+  g++ -std=c++17 -O2 -Wall -Wextra -o sol sol.cpp
+  ./sol                     (Windows: sol.exe)
+
+Redirect input and output so you do not retype the sample every time:
+  ./sol < input.txt > output.txt
+
+Useful flags
+  -std=c++17        language version
+  -O2               optimise (judges do this too; test your speed with it)
+  -Wall -Wextra     show warnings, they often point at real bugs
+  -g                keep debug information
+  -fsanitize=address,undefined
+                    catch out-of-range access and overflow while testing
+                    (Linux/macOS; not available with MinGW on Windows)
+
+4. Sublime Text build system (the setup I use)
+----------------------------------------------
+Prerequisite: MinGW (Windows) and Sublime Text.
+Tools > Build System > New Build System, paste one of these and save.
+
+Windows (reads inputf.in, writes outputf.out):
+{
+    "cmd": ["g++.exe", "-std=c++17", "${file}",
+            "-o", "${file_base_name}.exe",
+            "&&", "${file_base_name}.exe<inputf.in>outputf.out"],
+    "shell": true,
+    "working_dir": "$file_path",
+    "selector": "source.cpp"
+}
+
+Linux (reads input.txt, writes output.txt):
+{
+    "shell_cmd": "g++ -std=c++17 \"${file}\" -o \"${file_path}/${file_base_name}\" && \"${file_path}/${file_base_name}\" < \"${file_path}/input.txt\" > \"${file_path}/output.txt\"",
+    "file_regex": "^(..[^:]*):([0-9]+):?([0-9]+)?:? (.*)$",
+    "working_dir": "${file_path}",
+    "selector": "source.c++, source.cpp",
+    "encoding": "utf-8"
+}
+
+Ready-made build files (C++17, C++23, runner) and a contest template are in
+this repository: templates/Sublime/Runner/ and templates/source.cpp.
+
+5. Test it
+----------
+Save "3. C++ Program Structure.cpp" from this folder, compile it, run it.
+If you see the greeting printed, the setup works.
+
+Common problems
+  "g++ is not recognized"      -> the compiler's bin folder is not in PATH.
+  "bits/stdc++.h: No such file"-> you are on macOS/clang or MSVC. Use
+                                  individual headers or install GCC.
+  Program waits forever        -> it is waiting for input; type it or redirect
+                                  a file with < input.txt
