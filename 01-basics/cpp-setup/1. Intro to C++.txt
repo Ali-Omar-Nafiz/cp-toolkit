@@ -1,0 +1,54 @@
+INTRO TO C++
+============
+
+What is C++?
+------------
+C++ is a general-purpose, compiled programming language. Bjarne Stroustrup
+started it in 1979 as "C with Classes" and it was renamed C++ in 1983. It
+keeps the speed and low-level control of C and adds classes, templates, and a
+large standard library (the STL).
+
+It is standardised: C++98, C++11, C++14, C++17, C++20, C++23. Most contest
+judges accept a recent GNU g++ (C++17 or newer). When in doubt, use C++17.
+
+Why C++ for competitive programming?
+------------------------------------
+- Fast: solutions that take 1 second in C++ often need much more in slower
+  languages, and time limits are tight.
+- The STL gives vectors, sets, maps, priority queues, sorting and binary search
+  without writing them yourself.
+- Most editorials and learning material use C++.
+
+How a C++ program becomes an executable
+---------------------------------------
+    sol.cpp
+      |  1. preprocess : handles #include and #define (text substitution)
+      |  2. compile    : checks the syntax, produces assembly/object code
+      |  3. assemble   : turns it into machine code (object file)
+      |  4. link       : joins your code with library code (iostream, ...)
+      v
+    sol (Linux/macOS)  or  sol.exe (Windows)
+
+g++ runs all four steps with one command (see "2. Setting up the Environment.txt").
+
+The smallest program
+--------------------
+    #include <iostream>
+    using namespace std;
+
+    int main() {
+        cout << "Hello, world!\n";
+        return 0;
+    }
+
+- #include <iostream> : brings in cin and cout.
+- using namespace std : lets you write cout instead of std::cout.
+- int main()          : where every program starts.
+- return 0            : tells the system the program finished normally.
+
+Read next
+---------
+- "3. C++ Program Structure.cpp"          : the pieces of a program, annotated.
+- "4. Difference between C and C++.cpp"   : what changed from C.
+- Then continue with data types, variables and input/output in
+  ../data-types-and-variables/

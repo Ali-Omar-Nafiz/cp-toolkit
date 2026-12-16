@@ -1,0 +1,107 @@
+WHAT IS COMPETITIVE PROGRAMMING?
+================================
+
+1. The idea
+-----------
+Competitive programming (CP) is a mind sport. You get a problem statement, you
+design an algorithm, you write a correct and fast program, and an online judge
+tests it against hidden inputs. You compete on solving more problems, or
+solving them faster, than other people.
+
+It trains: problem solving, careful reasoning, algorithms and data structures,
+and writing correct code under time pressure.
+
+
+2. Anatomy of a problem
+-----------------------
+Every problem has the same parts:
+    - Statement        the story and what you must output
+    - Input format     how the data is given
+    - Output format    exactly what to print
+    - Constraints      limits such as 1 <= n <= 2*10^5, |a[i]| <= 10^9
+    - Samples          a few examples with their answers
+    - Limits           time limit (often 1-2 seconds) and memory limit
+                       (often 256 MB)
+The constraints are a hint. They tell you how fast your solution must be.
+
+See "2. Anatomy of a Problem.cpp" for one problem solved step by step.
+
+
+3. How judging works
+--------------------
+Your program reads from standard input and writes to standard output. The judge
+runs it on many hidden tests and returns a verdict:
+
+    Accepted (AC)               every test passed
+    Wrong Answer (WA)           some output differs from the expected one
+    Time Limit Exceeded (TLE)   too slow on some test
+    Memory Limit Exceeded (MLE) used more memory than allowed
+    Runtime Error (RE)          crashed (index out of range, division by 0, ...)
+    Compilation Error (CE)      the code did not compile
+
+You only get credit when ALL tests pass. Passing the samples proves little.
+
+
+4. Choosing an algorithm from the constraints
+---------------------------------------------
+A C++ program does very roughly 10^8 simple operations per second. Match the
+largest n to the complexity you can afford:
+
+    n up to          complexity that usually fits
+    10               O(n!)
+    20               O(2^n)
+    500              O(n^3)
+    5,000            O(n^2)
+    2*10^5           O(n log n)
+    10^6 - 10^7      O(n)
+    10^18            O(log n) or O(1)
+
+Example: n = 2*10^5 and an O(n^2) idea means about 4*10^10 steps. That is TLE.
+Look for a better idea (sorting, a map, two pointers, binary search, ...).
+
+
+5. Contests and platforms
+-------------------------
+Practice sites and judges: Codeforces, AtCoder, CodeChef, LeetCode, CSES
+problem set, Toph, HackerRank, Kattis, SPOJ, UVa.
+
+Famous contests:
+    ICPC  team contest (3 people, 1 computer, about 5 hours). Ranked by
+          problems solved, then by penalty time (a wrong submission adds
+          20 minutes).
+    IOI   individual olympiad for secondary school students, scored by points.
+    Online rounds on Codeforces, AtCoder and CodeChef every week.
+
+Scoring differs: some contests rank by problems solved plus penalty, others by
+points per problem (harder = more points, faster = more points).
+
+
+6. How to get good
+------------------
+1. Learn the basics well: C++, loops, arrays, strings, STL, recursion.
+2. Learn one topic at a time (sorting, binary search, greedy, DP, graphs ...).
+3. After each topic solve 5-10 problems on it, easy first.
+4. Try a problem seriously before reading the editorial. Then read it, and code
+   the solution yourself.
+5. Upsolve: after a contest, solve the problems you could not.
+6. Keep a template (see templates/ in this repository) and your own notes.
+7. Be consistent. Many short sessions beat one long one.
+
+
+7. Habits that save points
+--------------------------
+- Read the statement twice. Underline the constraints.
+- Decide the complexity BEFORE coding.
+- Use long long when a value can pass 2*10^9 (sums and products overflow int).
+- Check edge cases: n = 1, all equal values, negative numbers, maximum input.
+- Many problems give t test cases: reset your variables for each one.
+- Use fast input output (see ../fast-io/).
+- When WA: write a slow brute force and compare it with your solution on small
+  random inputs (a stress test).
+
+
+8. How to use this repository
+-----------------------------
+The README lists topics in the order to learn them. Start with Part 1
+(foundations), then continue with the techniques and data structures. Each
+folder holds numbered .cpp files with the idea explained in comments.

@@ -30,7 +30,7 @@ One path, top to bottom. Every topic appears once.
  
 | Part | Steps | What it covers |
 |---|---|---|
-| [1. Foundations](#part-1) | F1 onwards | Start here if you are a beginner |
+| [1. Foundations](#part-1) | F1 to F98 | Start here if you are a beginner |
 | [2. Core](#part-2) | 1 to 16 | The priority topics |
 | [3. Advanced](#part-3) | 17 to 46 | Learn as contests demand |
 | [4. Specialised](#part-4) | No fixed order | Learn only when a problem needs it |
@@ -40,118 +40,132 @@ One path, top to bottom. Every topic appears once.
 - Solve about 10 problems on each topic before moving on.
 - Skip what you already know.
 - ✅ means the repo has related code. ⬜ means code is not added yet.
-- **No.** is the topic number in the learning resource.
+- **No.** is the topic number in the learning resource. **Academic** means the code was added from my own academic and course folders (DSA I and II labs, and the C and C++ programming courses).
 <a id="part-1"></a>
-### Part 1: Foundations
+### Part 1: Foundations (steps F1 to F98)
  
 #### Programming basics
  
 | Step | Topic | No. | Code |
 |---|---|---|---|
-| F1 | [What is Programming?](01-basics/what-is-programming/) | [1](01-basics/what-is-programming/) | ⬜ |
-| F2 | [Intro to C++ and Setting up the Environment](01-basics/cpp-setup/) | [2](01-basics/cpp-setup/) | ⬜ |
-| F3 | [Data Types, Variables and Input Output](01-basics/1.%20Data%20types%20and%20variables.cpp) | [3](01-basics/1.%20Data%20types%20and%20variables.cpp) | ✅ |
-| F4 | [Operators](01-basics/2.%20More%20operators.cpp) | [4](01-basics/2.%20More%20operators.cpp) | ✅ |
-| F5 | [Conditional Statements](01-basics/4.%20Conditional%20statement.cpp) | [5](01-basics/4.%20Conditional%20statement.cpp) | ✅ |
-| F6 | [Loops](01-basics/5.%20Loop%2C%20Nested%20loop.cpp) | [6](01-basics/5.%20Loop%2C%20Nested%20loop.cpp) | ✅ |
-| F7 | [Functions](01-basics/13.%20User%20defined%20function.cpp) | [7](01-basics/13.%20User%20defined%20function.cpp) | ✅ |
-| F8 | [Arrays](01-basics/6.%20Array%2C%20Multidimensional%20array.cpp) | [8](01-basics/6.%20Array%2C%20Multidimensional%20array.cpp) | ✅ |
-| F9 | [Strings](01-basics/7.%20Strings.cpp) | [9](01-basics/7.%20Strings.cpp) | ✅ |
-| F10 | [Pointers and References](01-basics/pointers-and-references/) | [10](01-basics/pointers-and-references/) | ⬜ |
-| F11 | [Structures](03-techniques/structures-and-sorting/) | [11](03-techniques/structures-and-sorting/) | ✅ |
-| F12 | [What is Competitive Programming?](01-basics/what-is-competitive-programming/) | [12](01-basics/what-is-competitive-programming/) | ⬜ |
-| F13 | [Big O Notation and Time and Space Complexity Analysis](01-basics/9.%20Complexity%20analysis.cpp) | [14](01-basics/9.%20Complexity%20analysis.cpp) | ✅ |
-| F14 | [Bitwise Operations and Bitmasks](01-basics/3.%20Bitwise%20operators.cpp) | [13](01-basics/3.%20Bitwise%20operators.cpp) | ✅ |
-| F15 | [Fast Input Output](01-basics/fast-io/) | [15](01-basics/fast-io/) | ⬜ |
-| F16 | [Recursion](03-techniques/recursion/) | [16](03-techniques/recursion/) | ✅ |
+| F1 | [What is Programming?](01-basics/what-is-programming/) | [1](01-basics/what-is-programming/) | ✅ |
+| F2 | [Intro to C++ and Setting up the Environment](01-basics/cpp-setup/) | [2](01-basics/cpp-setup/), [Academic](01-basics/cpp-setup/) | ✅ |
+| F3 | [Data Types, Variables and Input Output](01-basics/1.%20Data%20types%20and%20variables.cpp) | [3](01-basics/1.%20Data%20types%20and%20variables.cpp), [Academic](01-basics/data-types-and-variables/) | ✅ |
+| F4 | [Operators](01-basics/2.%20More%20operators.cpp) | [4](01-basics/2.%20More%20operators.cpp), [Academic](01-basics/operators/) | ✅ |
+| F5 | [Conditional Statements](01-basics/4.%20Conditional%20statement.cpp) | [5](01-basics/4.%20Conditional%20statement.cpp), [Academic](01-basics/conditional-statements/) | ✅ |
+| F6 | [Loops](01-basics/5.%20Loop%2C%20Nested%20loop.cpp) | [6](01-basics/5.%20Loop%2C%20Nested%20loop.cpp), [Academic](01-basics/loops/) | ✅ |
+| F7 | [Functions](01-basics/13.%20User%20defined%20function.cpp) | [7](01-basics/13.%20User%20defined%20function.cpp), [Academic](01-basics/functions/) | ✅ |
+| F8 | [Arrays](01-basics/6.%20Array%2C%20Multidimensional%20array.cpp) | [8](01-basics/6.%20Array%2C%20Multidimensional%20array.cpp), [Academic](01-basics/arrays/) | ✅ |
+| F9 | [Strings](01-basics/7.%20Strings.cpp) | [9](01-basics/7.%20Strings.cpp), [Academic](01-basics/strings/) | ✅ |
+| F10 | [Pointers and References](01-basics/pointers-and-references/) | [10](01-basics/pointers-and-references/), [Academic](01-basics/pointers-and-references/) | ✅ |
+| F11 | [Structures](03-techniques/structures-and-sorting/) | [11](03-techniques/structures-and-sorting/), [Academic](03-techniques/structures-and-sorting/) | ✅ |
+| F12 | [File Handling](01-basics/file-handling/) | [Academic](01-basics/file-handling/) | ✅ |
+| F13 | [Type and Number Base Conversions](01-basics/conversions/) | [Academic](01-basics/conversions/) | ✅ |
+| F14 | [Date and Time](01-basics/date-and-time/) | [Academic](01-basics/date-and-time/) | ✅ |
+| F15 | [Singly Linked List](04-data-structures/singly-linked-list/) | [Academic](04-data-structures/singly-linked-list/) | ✅ |
+| F16 | [Doubly Linked List](04-data-structures/doubly-linked-list/) | [Academic](04-data-structures/doubly-linked-list/) | ✅ |
+| F17 | [What is Competitive Programming?](01-basics/what-is-competitive-programming/) | [12](01-basics/what-is-competitive-programming/) | ✅ |
+| F18 | [Big O Notation and Time and Space Complexity Analysis](01-basics/9.%20Complexity%20analysis.cpp) | [14](01-basics/9.%20Complexity%20analysis.cpp) | ✅ |
+| F19 | [Bitwise Operations and Bitmasks](01-basics/3.%20Bitwise%20operators.cpp) | [13](01-basics/3.%20Bitwise%20operators.cpp) | ✅ |
+| F20 | [Fast Input Output](01-basics/fast-io/) | [15](01-basics/fast-io/) | ✅ |
+| F21 | [Recursion](03-techniques/recursion/) | [16](03-techniques/recursion/), [Academic](03-techniques/recursion/) | ✅ |
+| F22 | [Basic Practice Problems](01-basics/practice-problems/) | [Academic](01-basics/practice-problems/) | ✅ |
+| F23 | [Cool C Features (Windows Console)](01-basics/cool-c-features/) | [Academic](01-basics/cool-c-features/) | ✅ |
  
 #### STL and sorting
  
 | Step | Topic | No. | Code |
 |---|---|---|---|
-| F17 | [Intro to STL, Containers and Iterators](02-stl/intro-to-containers-and-iterators/) | [22](02-stl/intro-to-containers-and-iterators/) | ⬜ |
-| F18 | [Pairs and Tuples](02-stl/3.%20Pair%20and%20Map.cpp) | [23](02-stl/3.%20Pair%20and%20Map.cpp) | ✅ |
-| F19 | [Vector](02-stl/1.%20Vector.cpp) | [24](02-stl/1.%20Vector.cpp) | ✅ |
-| F20 | [Stack](02-stl/5.%20Stack%2C%20Queue%2C%20Deque.cpp) | [25](02-stl/5.%20Stack%2C%20Queue%2C%20Deque.cpp) | ✅ |
-| F21 | [Queue](02-stl/5.%20Stack%2C%20Queue%2C%20Deque.cpp) | [26](02-stl/5.%20Stack%2C%20Queue%2C%20Deque.cpp) | ✅ |
-| F22 | [Priority Queue / Heap](02-stl/6.%20Priority%20Queue.cpp) | [27](02-stl/6.%20Priority%20Queue.cpp) | ✅ |
-| F23 | [Deque](02-stl/5.%20Stack%2C%20Queue%2C%20Deque.cpp) | [28](02-stl/5.%20Stack%2C%20Queue%2C%20Deque.cpp) | ✅ |
-| F24 | [Set, Unordered Set and Multiset](02-stl/4.%20Set%20and%20Multiset.cpp) | [29](02-stl/4.%20Set%20and%20Multiset.cpp) | ✅ |
-| F25 | [Map and Unordered Map](02-stl/3.%20Pair%20and%20Map.cpp) | [30](02-stl/3.%20Pair%20and%20Map.cpp) | ✅ |
-| F26 | [Bitset](02-stl/bitset/) | [31](02-stl/bitset/) | ⬜ |
-| F27 | [Bubble Sort](03-techniques/sorting/bubble-sort/) | [35](03-techniques/sorting/bubble-sort/) | ⬜ |
-| F28 | [Selection Sort](03-techniques/sorting/selection-sort/) | [36](03-techniques/sorting/selection-sort/) | ⬜ |
-| F29 | [Insertion Sort](03-techniques/sorting/insertion-sort/) | [37](03-techniques/sorting/insertion-sort/) | ⬜ |
-| F30 | [Counting Sort](03-techniques/sorting/counting-sort/) | [38](03-techniques/sorting/counting-sort/) | ⬜ |
-| F31 | [Merge Sort](03-techniques/merge-sort/) | [39](03-techniques/merge-sort/) | ✅ |
-| F32 | [C++ STL Sort and Custom Comparator](02-stl/7.%20Custom%20Comparator.cpp) | [42](02-stl/7.%20Custom%20Comparator.cpp) | ✅ |
+| F24 | [Intro to STL, Containers and Iterators](02-stl/intro-to-containers-and-iterators/) | [22](02-stl/intro-to-containers-and-iterators/) | ✅ |
+| F25 | [Pairs and Tuples](02-stl/3.%20Pair%20and%20Map.cpp) | [23](02-stl/3.%20Pair%20and%20Map.cpp) | ✅ |
+| F26 | [Vector](02-stl/1.%20Vector.cpp) | [24](02-stl/1.%20Vector.cpp) | ✅ |
+| F27 | [Stack](02-stl/5.%20Stack%2C%20Queue%2C%20Deque.cpp) | [25](02-stl/5.%20Stack%2C%20Queue%2C%20Deque.cpp) | ✅ |
+| F28 | [Queue](02-stl/5.%20Stack%2C%20Queue%2C%20Deque.cpp) | [26](02-stl/5.%20Stack%2C%20Queue%2C%20Deque.cpp) | ✅ |
+| F29 | [Priority Queue / Heap](02-stl/6.%20Priority%20Queue.cpp) | [27](02-stl/6.%20Priority%20Queue.cpp) | ✅ |
+| F30 | [Deque](02-stl/5.%20Stack%2C%20Queue%2C%20Deque.cpp) | [28](02-stl/5.%20Stack%2C%20Queue%2C%20Deque.cpp) | ✅ |
+| F31 | [Set, Unordered Set and Multiset](02-stl/4.%20Set%20and%20Multiset.cpp) | [29](02-stl/4.%20Set%20and%20Multiset.cpp) | ✅ |
+| F32 | [Map and Unordered Map](02-stl/3.%20Pair%20and%20Map.cpp) | [30](02-stl/3.%20Pair%20and%20Map.cpp) | ✅ |
+| F33 | [Bitset](02-stl/bitset/) | [31](02-stl/bitset/) | ⬜ |
+| F34 | [Bubble Sort](03-techniques/sorting/bubble-sort/) | [35](03-techniques/sorting/bubble-sort/), [Academic](03-techniques/sorting/bubble-sort/) | ✅ |
+| F35 | [Selection Sort](03-techniques/sorting/selection-sort/) | [36](03-techniques/sorting/selection-sort/), [Academic](03-techniques/sorting/selection-sort/) | ✅ |
+| F36 | [Insertion Sort](03-techniques/sorting/insertion-sort/) | [37](03-techniques/sorting/insertion-sort/), [Academic](03-techniques/sorting/insertion-sort/) | ✅ |
+| F37 | [Counting Sort](03-techniques/sorting/counting-sort/) | [38](03-techniques/sorting/counting-sort/) | ⬜ |
+| F38 | [Merge Sort](03-techniques/merge-sort/) | [39](03-techniques/merge-sort/) | ✅ |
+| F39 | [Quick Sort](03-techniques/sorting/quick-sort/) | [Academic](03-techniques/sorting/quick-sort/) | ✅ |
+| F40 | [C++ STL Sort and Custom Comparator](02-stl/7.%20Custom%20Comparator.cpp) | [42](02-stl/7.%20Custom%20Comparator.cpp) | ✅ |
  
 #### Basic techniques
  
 | Step | Topic | No. | Code |
 |---|---|---|---|
-| F33 | [Prefix Sum](03-techniques/prefix-sum/) | [20](03-techniques/prefix-sum/) | ✅ |
-| F34 | [Prefix XOR](03-techniques/prefix-xor/) | [21](03-techniques/prefix-xor/) | ⬜ |
-| F35 | [Difference Array](03-techniques/difference-array/) | [47](03-techniques/difference-array/) | ⬜ |
-| F36 | [2D Prefix Sum](03-techniques/prefix-sum-2d/) | [46](03-techniques/prefix-sum-2d/) | ⬜ |
-| F37 | [Coordinate Compression](03-techniques/coordinate-compression/) | [552](03-techniques/coordinate-compression/) | ⬜ |
-| F38 | [Binary Search](03-techniques/binary-search/) | [33](03-techniques/binary-search/) | ✅ |
-| F39 | [Two Pointers](03-techniques/two-pointers/) | [34](03-techniques/two-pointers/) | ✅ |
-| F40 | [Sliding Window Technique](03-techniques/sliding-window/) | [48](03-techniques/sliding-window/) | ✅ |
-| F41 | [Divide and Conquer](03-techniques/divide-and-conquer/) | [43](03-techniques/divide-and-conquer/) | ⬜ |
-| F42 | [Basic Greedy Algorithms](01-basics/12.%20Greedy.cpp) | [44](01-basics/12.%20Greedy.cpp) | ✅ |
-| F43 | [Basic Constructive Algorithms](01-basics/11.%20Constructive.cpp) | [45](01-basics/11.%20Constructive.cpp) | ✅ |
-| F44 | [Activity Selection Problem](03-techniques/greedy/) | [534](03-techniques/greedy/) | ✅ |
-| F45 | [Bit Manipulation](03-techniques/bit-manipulation/) | [49](03-techniques/bit-manipulation/) | ✅ |
-| F46 | [The XOR Trick](03-techniques/xor-trick/) | [50](03-techniques/xor-trick/) | ⬜ |
-| F47 | [Backtracking](03-techniques/backtracking/) | [570](03-techniques/backtracking/) | ⬜ |
+| F41 | [Prefix Sum](03-techniques/prefix-sum/) | [20](03-techniques/prefix-sum/) | ✅ |
+| F42 | [Prefix XOR](03-techniques/prefix-xor/) | [21](03-techniques/prefix-xor/) | ⬜ |
+| F43 | [Difference Array](03-techniques/difference-array/) | [47](03-techniques/difference-array/) | ⬜ |
+| F44 | [2D Prefix Sum](03-techniques/prefix-sum-2d/) | [46](03-techniques/prefix-sum-2d/) | ⬜ |
+| F45 | [Coordinate Compression](03-techniques/coordinate-compression/) | [552](03-techniques/coordinate-compression/) | ⬜ |
+| F46 | [Linear Search](03-techniques/linear-search/) | [Academic](03-techniques/linear-search/) | ✅ |
+| F47 | [Binary Search](03-techniques/binary-search/) | [33](03-techniques/binary-search/) | ✅ |
+| F48 | [Two Pointers](03-techniques/two-pointers/) | [34](03-techniques/two-pointers/) | ✅ |
+| F49 | [Sliding Window Technique](03-techniques/sliding-window/) | [48](03-techniques/sliding-window/) | ✅ |
+| F50 | [Divide and Conquer](03-techniques/divide-and-conquer/) | [43](03-techniques/divide-and-conquer/), [Academic](03-techniques/divide-and-conquer/) | ✅ |
+| F51 | [Maximum Sum Subarray (Divide and Conquer)](03-techniques/divide-and-conquer/3.%20Maximum%20Sum%20Subarray%20Academic.cpp) | [Academic](03-techniques/divide-and-conquer/3.%20Maximum%20Sum%20Subarray%20Academic.cpp) | ✅ |
+| F52 | [Basic Greedy Algorithms](01-basics/12.%20Greedy.cpp) | [44](01-basics/12.%20Greedy.cpp) | ✅ |
+| F53 | [Basic Constructive Algorithms](01-basics/11.%20Constructive.cpp) | [45](01-basics/11.%20Constructive.cpp) | ✅ |
+| F54 | [Activity Selection Problem](03-techniques/greedy/) | [534](03-techniques/greedy/) | ✅ |
+| F55 | [Fractional Knapsack](03-techniques/greedy/12.%20Fractional%20Knapsack%20Academic.cpp) | [Academic](03-techniques/greedy/12.%20Fractional%20Knapsack%20Academic.cpp) | ✅ |
+| F56 | [Bit Manipulation](03-techniques/bit-manipulation/) | [49](03-techniques/bit-manipulation/) | ✅ |
+| F57 | [The XOR Trick](03-techniques/xor-trick/) | [50](03-techniques/xor-trick/) | ⬜ |
+| F58 | [Backtracking](03-techniques/backtracking/) | [570](03-techniques/backtracking/) | ⬜ |
+| F59 | [Rabin-Karp (String Matching)](10-strings/rabin-karp/) | [Academic](10-strings/rabin-karp/) | ✅ |
  
 #### Basic math
  
 | Step | Topic | No. | Code |
 |---|---|---|---|
-| F48 | [Divisors](05-number-theory/basic-maths/4.%20Divisors.cpp) | [17](05-number-theory/basic-maths/4.%20Divisors.cpp) | ✅ |
-| F49 | [GCD and LCM](05-number-theory/basic-maths/5.%20GCD%20and%20LCM.cpp) | [18](05-number-theory/basic-maths/5.%20GCD%20and%20LCM.cpp) | ✅ |
-| F50 | [Harmonic Number](05-number-theory/harmonic-series/) | [19](05-number-theory/harmonic-series/) | ✅ |
-| F51 | [Binary Exponentiation and Basic Modular Arithmetic](05-number-theory/modular-arithmetic/) | [51](05-number-theory/modular-arithmetic/) | ✅ |
-| F52 | [Fermat's Little Theorem and Modular Inverse](05-number-theory/modular-arithmetic/) | [52](05-number-theory/modular-arithmetic/) | ✅ |
-| F53 | [Euclidean Algorithm](05-number-theory/euclidean-algorithm/) | [262](05-number-theory/euclidean-algorithm/) | ✅ |
-| F54 | [Extended Euclid](05-number-theory/extended-euclid/) | [263](05-number-theory/extended-euclid/) | ⬜ |
-| F55 | [Sieve, Prime Factorization and Divisors](05-number-theory/sieve/) | [242](05-number-theory/sieve/) | ✅ |
-| F56 | [Number of Divisors / Sum of Divisors / Sigma Function](05-number-theory/prime-factorization/) | [255](05-number-theory/prime-factorization/) | ✅ |
-| F57 | [Euler's Totient Function / Phi Function](05-number-theory/euler-totient/) | [256](05-number-theory/euler-totient/) | ✅ |
-| F58 | [Permutations, Combinations and Basic Counting Problems](06-combinatorics/counting/) | [53](06-combinatorics/counting/) | ✅ |
-| F59 | [Stars and Bars](06-combinatorics/stars-and-bars/) | [54](06-combinatorics/stars-and-bars/) | ⬜ |
-| F60 | [Pigeonhole Principle](06-combinatorics/pigeonhole/) | [55](06-combinatorics/pigeonhole/) | ⬜ |
-| F61 | [Inclusion-Exclusion](06-combinatorics/inclusion-exclusion/) | [305](06-combinatorics/inclusion-exclusion/) | ⬜ |
+| F60 | [Divisors](05-number-theory/basic-maths/4.%20Divisors.cpp) | [17](05-number-theory/basic-maths/4.%20Divisors.cpp) | ✅ |
+| F61 | [GCD and LCM](05-number-theory/basic-maths/5.%20GCD%20and%20LCM.cpp) | [18](05-number-theory/basic-maths/5.%20GCD%20and%20LCM.cpp) | ✅ |
+| F62 | [Harmonic Number](05-number-theory/harmonic-series/) | [19](05-number-theory/harmonic-series/) | ✅ |
+| F63 | [Binary Exponentiation and Basic Modular Arithmetic](05-number-theory/modular-arithmetic/) | [51](05-number-theory/modular-arithmetic/) | ✅ |
+| F64 | [Fermat's Little Theorem and Modular Inverse](05-number-theory/modular-arithmetic/) | [52](05-number-theory/modular-arithmetic/) | ✅ |
+| F65 | [Euclidean Algorithm](05-number-theory/euclidean-algorithm/) | [262](05-number-theory/euclidean-algorithm/) | ✅ |
+| F66 | [Extended Euclid](05-number-theory/extended-euclid/) | [263](05-number-theory/extended-euclid/) | ⬜ |
+| F67 | [Sieve, Prime Factorization and Divisors](05-number-theory/sieve/) | [242](05-number-theory/sieve/) | ✅ |
+| F68 | [Number of Divisors / Sum of Divisors / Sigma Function](05-number-theory/prime-factorization/) | [255](05-number-theory/prime-factorization/) | ✅ |
+| F69 | [Euler's Totient Function / Phi Function](05-number-theory/euler-totient/) | [256](05-number-theory/euler-totient/) | ✅ |
+| F70 | [Permutations, Combinations and Basic Counting Problems](06-combinatorics/counting/) | [53](06-combinatorics/counting/) | ✅ |
+| F71 | [Stars and Bars](06-combinatorics/stars-and-bars/) | [54](06-combinatorics/stars-and-bars/) | ⬜ |
+| F72 | [Pigeonhole Principle](06-combinatorics/pigeonhole/) | [55](06-combinatorics/pigeonhole/) | ⬜ |
+| F73 | [Inclusion-Exclusion](06-combinatorics/inclusion-exclusion/) | [305](06-combinatorics/inclusion-exclusion/) | ⬜ |
  
 #### Basic graphs, DP and data structures
  
 | Step | Topic | No. | Code |
 |---|---|---|---|
-| F62 | [Introduction to Graphs - Definitions and Representations](07-graphs/representation/) | [56](07-graphs/representation/) | ✅ |
-| F63 | [Depth First Search (DFS)](07-graphs/dfs/) | [139](07-graphs/dfs/) | ✅ |
-| F64 | [Breadth First Search (BFS)](07-graphs/bfs/) | [140](07-graphs/bfs/) | ✅ |
-| F65 | [Topological Sorting](07-graphs/bipartite-and-toposort/) | [142](07-graphs/bipartite-and-toposort/) | ✅ |
-| F66 | [Cycle Detection](07-graphs/cycle-detection/) | [179](07-graphs/cycle-detection/) | ✅ |
-| F67 | [Tree Diameter](08-trees/diameter/) | [143](08-trees/diameter/) | ✅ |
-| F68 | [DSU / Union Find](04-data-structures/dsu/) | [80](04-data-structures/dsu/) | ✅ |
-| F69 | [Monotonic Stack](04-data-structures/monotonic-stack/) | [124](04-data-structures/monotonic-stack/) | ⬜ |
-| F70 | [Monotonic Queue](04-data-structures/monotonic-queue/) | [125](04-data-structures/monotonic-queue/) | ⬜ |
-| F71 | [Dijkstra's Algorithm](07-graphs/dijkstra/) | [168](07-graphs/dijkstra/) | ✅ |
-| F72 | [Bellman Ford](07-graphs/bellman-ford/) | [171](07-graphs/bellman-ford/) | ✅ |
-| F73 | [Floyd Warshall](07-graphs/floyd-warshall/) | [170](07-graphs/floyd-warshall/) | ✅ |
-| F74 | [Minimum Spanning Tree (MST) - Prim's and Kruskal's](07-graphs/mst/) | [159](07-graphs/mst/) | ✅ |
-| F75 | [Knapsack and Basic Dynamic Programming](09-dynamic-programming/knapsack/) | [437](09-dynamic-programming/knapsack/) | ✅ |
-| F76 | [Longest Increasing Subsequence (LIS)](09-dynamic-programming/lis/) | [460](09-dynamic-programming/lis/) | ✅ |
-| F77 | [Longest Common Subsequence (LCS)](09-dynamic-programming/lcs/) | [427](09-dynamic-programming/lcs/) | ✅ |
-| F78 | [Bitmask DP](09-dynamic-programming/bitmask/) | [450](09-dynamic-programming/bitmask/) | ✅ |
-| F79 | [Digit DP](09-dynamic-programming/digit/) | [439](09-dynamic-programming/digit/) | ✅ |
-| F80 | [Ordered Set](04-data-structures/pbds/) | [114](04-data-structures/pbds/) | ✅ |
-| F81 | [Segment Tree](04-data-structures/segment-tree/) | [57](04-data-structures/segment-tree/) | ⬜ |
-| F82 | [Segment Tree with Lazy Propagation](04-data-structures/segment-tree-lazy/) | [58](04-data-structures/segment-tree-lazy/) | ⬜ |
-| F83 | [Merge Sort Tree](04-data-structures/merge-sort-tree/) | [64](04-data-structures/merge-sort-tree/) | ⬜ |
-| F84 | [Contribution Technique](03-techniques/contribution-technique/) | [301](03-techniques/contribution-technique/) | ⬜ |
+| F74 | [Introduction to Graphs - Definitions and Representations](07-graphs/representation/) | [56](07-graphs/representation/) | ✅ |
+| F75 | [Depth First Search (DFS)](07-graphs/dfs/) | [139](07-graphs/dfs/) | ✅ |
+| F76 | [Breadth First Search (BFS)](07-graphs/bfs/) | [140](07-graphs/bfs/) | ✅ |
+| F77 | [Topological Sorting](07-graphs/bipartite-and-toposort/) | [142](07-graphs/bipartite-and-toposort/) | ✅ |
+| F78 | [Cycle Detection](07-graphs/cycle-detection/) | [179](07-graphs/cycle-detection/) | ✅ |
+| F79 | [Tree Diameter](08-trees/diameter/) | [143](08-trees/diameter/) | ✅ |
+| F80 | [DSU / Union Find](04-data-structures/dsu/) | [80](04-data-structures/dsu/) | ✅ |
+| F81 | [Monotonic Stack](04-data-structures/monotonic-stack/) | [124](04-data-structures/monotonic-stack/) | ⬜ |
+| F82 | [Monotonic Queue](04-data-structures/monotonic-queue/) | [125](04-data-structures/monotonic-queue/) | ⬜ |
+| F83 | [Dijkstra's Algorithm](07-graphs/dijkstra/) | [168](07-graphs/dijkstra/) | ✅ |
+| F84 | [A* Search Algorithm](07-graphs/a-star/) | - | ✅ |
+| F85 | [Bellman Ford](07-graphs/bellman-ford/) | [171](07-graphs/bellman-ford/) | ✅ |
+| F86 | [Floyd Warshall](07-graphs/floyd-warshall/) | [170](07-graphs/floyd-warshall/) | ✅ |
+| F87 | [Minimum Spanning Tree (MST) - Prim's and Kruskal's](07-graphs/mst/) | [159](07-graphs/mst/) | ✅ |
+| F88 | [Knapsack and Basic Dynamic Programming](09-dynamic-programming/knapsack/) | [437](09-dynamic-programming/knapsack/) | ✅ |
+| F89 | [Coin Change](09-dynamic-programming/coin-change/) | [Academic](09-dynamic-programming/coin-change/) | ✅ |
+| F90 | [Longest Increasing Subsequence (LIS)](09-dynamic-programming/lis/) | [460](09-dynamic-programming/lis/) | ✅ |
+| F91 | [Longest Common Subsequence (LCS)](09-dynamic-programming/lcs/) | [427](09-dynamic-programming/lcs/) | ✅ |
+| F92 | [Bitmask DP](09-dynamic-programming/bitmask/) | [450](09-dynamic-programming/bitmask/) | ✅ |
+| F93 | [Digit DP](09-dynamic-programming/digit/) | [439](09-dynamic-programming/digit/) | ✅ |
+| F94 | [Ordered Set](04-data-structures/pbds/) | [114](04-data-structures/pbds/) | ✅ |
+| F95 | [Segment Tree](04-data-structures/segment-tree/) | [57](04-data-structures/segment-tree/) | ⬜ |
+| F96 | [Segment Tree with Lazy Propagation](04-data-structures/segment-tree-lazy/) | [58](04-data-structures/segment-tree-lazy/) | ⬜ |
+| F97 | [Merge Sort Tree](04-data-structures/merge-sort-tree/) | [64](04-data-structures/merge-sort-tree/) | ⬜ |
+| F98 | [Contribution Technique](03-techniques/contribution-technique/) | [301](03-techniques/contribution-technique/) | ⬜ |
  
 <a id="part-2"></a>
 ### Part 2: Core (steps 1 to 16)
@@ -304,7 +318,7 @@ Pick any topic when you need it.
 | Topic | No. | Code |
 |---|---|---|
 | [Splitting Objects into Light and Heavy / Case Processing](04-data-structures/light-heavy-splitting/) | 89 | ⬜ |
-| [Binary Search Tree (BST)](04-data-structures/binary-search-tree/) | 104 | ⬜ |
+| [Binary Search Tree (BST)](04-data-structures/binary-search-tree/) | 104, [Academic](04-data-structures/binary-search-tree/) | ✅ |
 | [Implicit Treap](04-data-structures/implicit-treap/) | 106 | ⬜ |
 | [Link Cut Tree (LCT)](04-data-structures/link-cut-tree/) | 110 | ⬜ |
 | [Wavelet Tree](04-data-structures/wavelet-tree/) | 116 | ⬜ |
