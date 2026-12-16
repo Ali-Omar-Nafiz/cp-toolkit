@@ -1,0 +1,99 @@
+WHAT IS PROGRAMMING?
+====================
+
+1. The idea
+-----------
+A computer does exactly what it is told, very fast, and nothing more.
+Programming is the skill of telling it what to do in a language it can follow.
+
+    Problem  ->  Algorithm  ->  Program  ->  Computer runs it
+
+- Problem   : what we want (find the largest number in a list).
+- Algorithm : the idea, a finite list of clear steps that solves the problem.
+              It does not depend on any language.
+- Program   : the algorithm written in a programming language (C++, Python, ...).
+
+Example algorithm (in plain words):
+    1. Take the first number as the biggest so far.
+    2. Look at every other number. If it is bigger, it becomes the biggest so far.
+    3. After the last number, the biggest so far is the answer.
+
+
+2. Input -> Process -> Output
+-----------------------------
+Almost every program has the same shape:
+
+    INPUT (read data)  ->  PROCESS (algorithm)  ->  OUTPUT (print result)
+
+In contests the input comes from the keyboard (standard input) and the answer
+goes to the screen (standard output). The judge feeds many test inputs and
+compares your output with the expected one.
+
+
+3. From source code to a running program
+----------------------------------------
+Computers only run machine code (0s and 1s). Humans write source code.
+A compiler translates one into the other.
+
+    sol.cpp  --(compiler: g++)-->  sol / sol.exe  --(you run it)-->  output
+
+- Compiled languages (C, C++, Rust): translated once, ahead of time. Usually fast.
+- Interpreted languages (Python): a program called the interpreter runs the
+  source line by line. Usually slower, but quick to write.
+- C++ is the most common choice in competitive programming because it is fast
+  and has the STL (ready-made containers and algorithms).
+
+
+4. The building blocks (every language has them)
+------------------------------------------------
+- Variables and data types  : named boxes that store values (int, long long,
+                              double, char, string, bool).
+- Operators                 : + - * / %  ==  <  &&  ||  !
+- Conditions                : if / else, choose what to do.
+- Loops                     : for / while, repeat work.
+- Functions                 : give a block of code a name and reuse it.
+- Arrays / vectors          : store many values of the same type.
+- Structures / classes      : group related values together.
+
+Only three control structures are needed to express any algorithm:
+    Sequence   (one statement after another)
+    Selection  (if / else)
+    Repetition (for / while)
+
+
+5. Thinking like a programmer
+-----------------------------
+1. Understand the problem. Work out a small example by hand.
+2. Find the steps (the algorithm). Say them in plain words first.
+3. Translate the steps into code.
+4. Test with the sample, then with tricky cases (smallest input, largest
+   input, negative numbers, all equal numbers).
+5. Fix and repeat.
+
+Tip: if you cannot solve it by hand on paper, you cannot code it yet.
+
+
+6. Three kinds of mistakes (you will meet all of them)
+------------------------------------------------------
+- Syntax (compile) error : the code breaks the language rules. The compiler
+                           refuses to build it. Example: missing ';'.
+- Runtime error          : the program starts but crashes. Example: dividing
+                           by zero, reading outside an array.
+- Logical error          : the program runs but gives a wrong answer.
+                           Example: (a + b) / 2 with ints loses the .5.
+
+Judge verdicts you will see later map to these:
+    Compilation Error -> syntax error      Runtime Error -> crash
+    Wrong Answer      -> logical error     Time Limit Exceeded -> too slow
+See "3. Types of Errors.cpp" for a runnable example of each.
+
+
+7. How to learn it
+------------------
+- Type code yourself. Do not only read it.
+- Write small programs often, then change them and predict the result.
+- Trace a program by hand: write the value of every variable after each line.
+- When stuck, print the variables to see what is really happening.
+
+Next: "2. First Program.cpp" shows input, selection and repetition in one
+small program. Then continue with Intro to C++ (../cpp-setup/).
