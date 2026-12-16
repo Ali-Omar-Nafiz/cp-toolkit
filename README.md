@@ -38,6 +38,7 @@ Numbers match the topic numbers in the learning resource.
 
 - [ ] [124. Monotonic Stack](04-data-structures/monotonic-stack/)
 - [ ] [125. Monotonic Queue](04-data-structures/monotonic-queue/)
+- [ ] [262. Euclidean Algorithm](05-number-theory/euclidean-algorithm/)
 - [ ] [263. Extended Euclid](05-number-theory/extended-euclid/)
 - [ ] [53. Permutations, Combinations and Basic Counting](06-combinatorics/counting/)
 - [ ] [55. Pigeonhole Principle](06-combinatorics/pigeonhole/)
