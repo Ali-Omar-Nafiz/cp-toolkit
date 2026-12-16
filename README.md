@@ -4,13 +4,13 @@
  
 | Folder | Contents |
 |---|---|
-| [01-basics](01-basics/) | Language basics, complexity, brute force, greedy |
+| [01-basics](01-basics/) | Language basics with practice problems (conditions, loops, arrays, strings, functions, pointers), fast input output, complexity, brute force, greedy |
 | [02-stl](02-stl/) | STL containers and built-in functions |
 | [03-techniques](03-techniques/) | Recursion, sorting, prefix sum, searching, two pointers, bits, greedy |
 | [04-data-structures](04-data-structures/) | PBDS, DSU, range queries, trie |
 | [05-number-theory](05-number-theory/) | Primes, divisors, phi, modular arithmetic |
 | [06-combinatorics](06-combinatorics/) | Counting |
-| [07-graphs](07-graphs/) | Traversal, shortest paths, MST, connectivity, flow |
+| [07-graphs](07-graphs/) | Traversal, shortest paths (Dijkstra, A*), MST, connectivity, flow |
 | [08-trees](08-trees/) | Tree techniques |
 | [09-dynamic-programming](09-dynamic-programming/) | DP by pattern |
 | [10-strings](10-strings/) | String algorithms |
