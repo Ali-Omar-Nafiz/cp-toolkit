@@ -1,3 +1,3 @@
-# Extended Euclid
+# Euclidean Algorithm
 
 Resource topic: 262
