@@ -1,7 +1,7 @@
 # CP Toolkit
-
+ 
 ## Structure
-
+ 
 | Folder | Contents |
 |---|---|
 | [01-basics](01-basics/) | Language basics, complexity, brute force, greedy |
@@ -18,34 +18,34 @@
 | [templates](templates/) | Contest template, stress testing, editor setup |
 | [notes](notes/) | Short tricks |
 | [resources](resources/) | Class slides and pseudocode format |
-
+ 
 ## Naming
-
+ 
 - Folders: lowercase words joined by hyphens.
 - Files: `01. Problem Name.cpp`, numbered inside each topic folder.
-
+ 
 ## Learning roadmap
-
+ 
 One path, top to bottom. Every topic appears once.
-
+ 
 | Part | Steps | What it covers |
 |---|---|---|
 | [1. Foundations](#part-1) | F1 onwards | Start here if you are a beginner |
-| [2. Core](#part-2) | 1 to 27 | The priority topics |
-| [3. Advanced](#part-3) | 28 to 57 | Learn as contests demand |
+| [2. Core](#part-2) | 1 to 16 | The priority topics |
+| [3. Advanced](#part-3) | 17 to 46 | Learn as contests demand |
 | [4. Specialised](#part-4) | No fixed order | Learn only when a problem needs it |
-
+ 
 **Rules**
-
+ 
 - Solve about 10 problems on each topic before moving on.
 - Skip what you already know.
 - ✅ means the repo has related code. ⬜ means code is not added yet.
 - **No.** is the topic number in the learning resource.
 <a id="part-1"></a>
 ### Part 1: Foundations
-
+ 
 #### Programming basics
-
+ 
 | Step | Topic | No. | Code |
 |---|---|---|---|
 | F1 | [What is Programming?](01-basics/what-is-programming/) | [1](01-basics/what-is-programming/) | ⬜ |
@@ -64,9 +64,9 @@ One path, top to bottom. Every topic appears once.
 | F14 | [Bitwise Operations and Bitmasks](01-basics/3.%20Bitwise%20operators.cpp) | [13](01-basics/3.%20Bitwise%20operators.cpp) | ✅ |
 | F15 | [Fast Input Output](01-basics/fast-io/) | [15](01-basics/fast-io/) | ⬜ |
 | F16 | [Recursion](03-techniques/recursion/) | [16](03-techniques/recursion/) | ✅ |
-
+ 
 #### STL and sorting
-
+ 
 | Step | Topic | No. | Code |
 |---|---|---|---|
 | F17 | [Intro to STL, Containers and Iterators](02-stl/intro-to-containers-and-iterators/) | [22](02-stl/intro-to-containers-and-iterators/) | ⬜ |
@@ -85,222 +85,212 @@ One path, top to bottom. Every topic appears once.
 | F30 | [Counting Sort](03-techniques/sorting/counting-sort/) | [38](03-techniques/sorting/counting-sort/) | ⬜ |
 | F31 | [Merge Sort](03-techniques/merge-sort/) | [39](03-techniques/merge-sort/) | ✅ |
 | F32 | [C++ STL Sort and Custom Comparator](02-stl/7.%20Custom%20Comparator.cpp) | [42](02-stl/7.%20Custom%20Comparator.cpp) | ✅ |
-
+ 
 #### Basic techniques
-
+ 
 | Step | Topic | No. | Code |
 |---|---|---|---|
 | F33 | [Prefix Sum](03-techniques/prefix-sum/) | [20](03-techniques/prefix-sum/) | ✅ |
 | F34 | [Prefix XOR](03-techniques/prefix-xor/) | [21](03-techniques/prefix-xor/) | ⬜ |
 | F35 | [Difference Array](03-techniques/difference-array/) | [47](03-techniques/difference-array/) | ⬜ |
-| F36 | [Binary Search](03-techniques/binary-search/) | [33](03-techniques/binary-search/) | ✅ |
-| F37 | [Two Pointers](03-techniques/two-pointers/) | [34](03-techniques/two-pointers/) | ✅ |
-| F38 | [Sliding Window Technique](03-techniques/sliding-window/) | [48](03-techniques/sliding-window/) | ✅ |
-| F39 | [Divide and Conquer](03-techniques/divide-and-conquer/) | [43](03-techniques/divide-and-conquer/) | ⬜ |
-| F40 | [Basic Greedy Algorithms](01-basics/12.%20Greedy.cpp) | [44](01-basics/12.%20Greedy.cpp) | ✅ |
-| F41 | [Basic Constructive Algorithms](01-basics/11.%20Constructive.cpp) | [45](01-basics/11.%20Constructive.cpp) | ✅ |
-| F42 | [Activity Selection Problem](03-techniques/greedy/) | [534](03-techniques/greedy/) | ✅ |
-| F43 | [Bit Manipulation](03-techniques/bit-manipulation/) | [49](03-techniques/bit-manipulation/) | ✅ |
-| F44 | [The XOR Trick](03-techniques/xor-trick/) | [50](03-techniques/xor-trick/) | ⬜ |
-
+| F36 | [2D Prefix Sum](03-techniques/prefix-sum-2d/) | [46](03-techniques/prefix-sum-2d/) | ⬜ |
+| F37 | [Coordinate Compression](03-techniques/coordinate-compression/) | [552](03-techniques/coordinate-compression/) | ⬜ |
+| F38 | [Binary Search](03-techniques/binary-search/) | [33](03-techniques/binary-search/) | ✅ |
+| F39 | [Two Pointers](03-techniques/two-pointers/) | [34](03-techniques/two-pointers/) | ✅ |
+| F40 | [Sliding Window Technique](03-techniques/sliding-window/) | [48](03-techniques/sliding-window/) | ✅ |
+| F41 | [Divide and Conquer](03-techniques/divide-and-conquer/) | [43](03-techniques/divide-and-conquer/) | ⬜ |
+| F42 | [Basic Greedy Algorithms](01-basics/12.%20Greedy.cpp) | [44](01-basics/12.%20Greedy.cpp) | ✅ |
+| F43 | [Basic Constructive Algorithms](01-basics/11.%20Constructive.cpp) | [45](01-basics/11.%20Constructive.cpp) | ✅ |
+| F44 | [Activity Selection Problem](03-techniques/greedy/) | [534](03-techniques/greedy/) | ✅ |
+| F45 | [Bit Manipulation](03-techniques/bit-manipulation/) | [49](03-techniques/bit-manipulation/) | ✅ |
+| F46 | [The XOR Trick](03-techniques/xor-trick/) | [50](03-techniques/xor-trick/) | ⬜ |
+| F47 | [Backtracking](03-techniques/backtracking/) | [570](03-techniques/backtracking/) | ⬜ |
+ 
 #### Basic math
-
+ 
 | Step | Topic | No. | Code |
 |---|---|---|---|
-| F45 | [Divisors](05-number-theory/basic-maths/4.%20Divisors.cpp) | [17](05-number-theory/basic-maths/4.%20Divisors.cpp) | ✅ |
-| F46 | [GCD and LCM](05-number-theory/basic-maths/5.%20GCD%20and%20LCM.cpp) | [18](05-number-theory/basic-maths/5.%20GCD%20and%20LCM.cpp) | ✅ |
-| F47 | [Harmonic Number](05-number-theory/harmonic-series/) | [19](05-number-theory/harmonic-series/) | ✅ |
-| F48 | [Binary Exponentiation and Basic Modular Arithmetic](05-number-theory/modular-arithmetic/) | [51](05-number-theory/modular-arithmetic/) | ✅ |
-| F49 | [Fermat's Little Theorem and Modular Inverse](05-number-theory/modular-arithmetic/) | [52](05-number-theory/modular-arithmetic/) | ✅ |
-| F50 | [Sieve, Prime Factorization and Divisors](05-number-theory/sieve/) | [242](05-number-theory/sieve/) | ✅ |
-| F51 | [Number of Divisors / Sum of Divisors / Sigma Function](05-number-theory/prime-factorization/) | [255](05-number-theory/prime-factorization/) | ✅ |
-| F52 | [Euler's Totient Function / Phi Function](05-number-theory/euler-totient/) | [256](05-number-theory/euler-totient/) | ✅ |
-| F53 | [Permutations, Combinations and Basic Counting Problems](06-combinatorics/counting/) | [53](06-combinatorics/counting/) | ✅ |
-| F54 | [Stars and Bars](06-combinatorics/stars-and-bars/) | [54](06-combinatorics/stars-and-bars/) | ⬜ |
-| F55 | [Pigeonhole Principle](06-combinatorics/pigeonhole/) | [55](06-combinatorics/pigeonhole/) | ⬜ |
-
+| F48 | [Divisors](05-number-theory/basic-maths/4.%20Divisors.cpp) | [17](05-number-theory/basic-maths/4.%20Divisors.cpp) | ✅ |
+| F49 | [GCD and LCM](05-number-theory/basic-maths/5.%20GCD%20and%20LCM.cpp) | [18](05-number-theory/basic-maths/5.%20GCD%20and%20LCM.cpp) | ✅ |
+| F50 | [Harmonic Number](05-number-theory/harmonic-series/) | [19](05-number-theory/harmonic-series/) | ✅ |
+| F51 | [Binary Exponentiation and Basic Modular Arithmetic](05-number-theory/modular-arithmetic/) | [51](05-number-theory/modular-arithmetic/) | ✅ |
+| F52 | [Fermat's Little Theorem and Modular Inverse](05-number-theory/modular-arithmetic/) | [52](05-number-theory/modular-arithmetic/) | ✅ |
+| F53 | [Euclidean Algorithm](05-number-theory/euclidean-algorithm/) | [262](05-number-theory/euclidean-algorithm/) | ✅ |
+| F54 | [Extended Euclid](05-number-theory/extended-euclid/) | [263](05-number-theory/extended-euclid/) | ⬜ |
+| F55 | [Sieve, Prime Factorization and Divisors](05-number-theory/sieve/) | [242](05-number-theory/sieve/) | ✅ |
+| F56 | [Number of Divisors / Sum of Divisors / Sigma Function](05-number-theory/prime-factorization/) | [255](05-number-theory/prime-factorization/) | ✅ |
+| F57 | [Euler's Totient Function / Phi Function](05-number-theory/euler-totient/) | [256](05-number-theory/euler-totient/) | ✅ |
+| F58 | [Permutations, Combinations and Basic Counting Problems](06-combinatorics/counting/) | [53](06-combinatorics/counting/) | ✅ |
+| F59 | [Stars and Bars](06-combinatorics/stars-and-bars/) | [54](06-combinatorics/stars-and-bars/) | ⬜ |
+| F60 | [Pigeonhole Principle](06-combinatorics/pigeonhole/) | [55](06-combinatorics/pigeonhole/) | ⬜ |
+| F61 | [Inclusion-Exclusion](06-combinatorics/inclusion-exclusion/) | [305](06-combinatorics/inclusion-exclusion/) | ⬜ |
+ 
 #### Basic graphs, DP and data structures
-
+ 
 | Step | Topic | No. | Code |
 |---|---|---|---|
-| F56 | [Introduction to Graphs - Definitions and Representations](07-graphs/representation/) | [56](07-graphs/representation/) | ✅ |
-| F57 | [Depth First Search (DFS)](07-graphs/dfs/) | [139](07-graphs/dfs/) | ✅ |
-| F58 | [Breadth First Search (BFS)](07-graphs/bfs/) | [140](07-graphs/bfs/) | ✅ |
-| F59 | [Topological Sorting](07-graphs/bipartite-and-toposort/) | [142](07-graphs/bipartite-and-toposort/) | ✅ |
-| F60 | [Cycle Detection](07-graphs/cycle-detection/) | [179](07-graphs/cycle-detection/) | ✅ |
-| F61 | [Tree Diameter](08-trees/diameter/) | [143](08-trees/diameter/) | ✅ |
-| F62 | [DSU / Union Find](04-data-structures/dsu/) | [80](04-data-structures/dsu/) | ✅ |
-| F63 | [Dijkstra's Algorithm](07-graphs/dijkstra/) | [168](07-graphs/dijkstra/) | ✅ |
-| F64 | [Bellman Ford](07-graphs/bellman-ford/) | [171](07-graphs/bellman-ford/) | ✅ |
-| F65 | [Floyd Warshall](07-graphs/floyd-warshall/) | [170](07-graphs/floyd-warshall/) | ✅ |
-| F66 | [Minimum Spanning Tree (MST) - Prim's and Kruskal's](07-graphs/mst/) | [159](07-graphs/mst/) | ✅ |
-| F67 | [Knapsack and Basic Dynamic Programming](09-dynamic-programming/knapsack/) | [437](09-dynamic-programming/knapsack/) | ✅ |
-| F68 | [Longest Increasing Subsequence (LIS)](09-dynamic-programming/lis/) | [460](09-dynamic-programming/lis/) | ✅ |
-| F69 | [Longest Common Subsequence (LCS)](09-dynamic-programming/lcs/) | [427](09-dynamic-programming/lcs/) | ✅ |
-| F70 | [Bitmask DP](09-dynamic-programming/bitmask/) | [450](09-dynamic-programming/bitmask/) | ✅ |
-| F71 | [Digit DP](09-dynamic-programming/digit/) | [439](09-dynamic-programming/digit/) | ✅ |
-| F72 | [Ordered Set](04-data-structures/pbds/) | [114](04-data-structures/pbds/) | ✅ |
-| F73 | [Contribution Technique](03-techniques/contribution-technique/) | [301](03-techniques/contribution-technique/) | ⬜ |
-
+| F62 | [Introduction to Graphs - Definitions and Representations](07-graphs/representation/) | [56](07-graphs/representation/) | ✅ |
+| F63 | [Depth First Search (DFS)](07-graphs/dfs/) | [139](07-graphs/dfs/) | ✅ |
+| F64 | [Breadth First Search (BFS)](07-graphs/bfs/) | [140](07-graphs/bfs/) | ✅ |
+| F65 | [Topological Sorting](07-graphs/bipartite-and-toposort/) | [142](07-graphs/bipartite-and-toposort/) | ✅ |
+| F66 | [Cycle Detection](07-graphs/cycle-detection/) | [179](07-graphs/cycle-detection/) | ✅ |
+| F67 | [Tree Diameter](08-trees/diameter/) | [143](08-trees/diameter/) | ✅ |
+| F68 | [DSU / Union Find](04-data-structures/dsu/) | [80](04-data-structures/dsu/) | ✅ |
+| F69 | [Monotonic Stack](04-data-structures/monotonic-stack/) | [124](04-data-structures/monotonic-stack/) | ⬜ |
+| F70 | [Monotonic Queue](04-data-structures/monotonic-queue/) | [125](04-data-structures/monotonic-queue/) | ⬜ |
+| F71 | [Dijkstra's Algorithm](07-graphs/dijkstra/) | [168](07-graphs/dijkstra/) | ✅ |
+| F72 | [Bellman Ford](07-graphs/bellman-ford/) | [171](07-graphs/bellman-ford/) | ✅ |
+| F73 | [Floyd Warshall](07-graphs/floyd-warshall/) | [170](07-graphs/floyd-warshall/) | ✅ |
+| F74 | [Minimum Spanning Tree (MST) - Prim's and Kruskal's](07-graphs/mst/) | [159](07-graphs/mst/) | ✅ |
+| F75 | [Knapsack and Basic Dynamic Programming](09-dynamic-programming/knapsack/) | [437](09-dynamic-programming/knapsack/) | ✅ |
+| F76 | [Longest Increasing Subsequence (LIS)](09-dynamic-programming/lis/) | [460](09-dynamic-programming/lis/) | ✅ |
+| F77 | [Longest Common Subsequence (LCS)](09-dynamic-programming/lcs/) | [427](09-dynamic-programming/lcs/) | ✅ |
+| F78 | [Bitmask DP](09-dynamic-programming/bitmask/) | [450](09-dynamic-programming/bitmask/) | ✅ |
+| F79 | [Digit DP](09-dynamic-programming/digit/) | [439](09-dynamic-programming/digit/) | ✅ |
+| F80 | [Ordered Set](04-data-structures/pbds/) | [114](04-data-structures/pbds/) | ✅ |
+| F81 | [Segment Tree](04-data-structures/segment-tree/) | [57](04-data-structures/segment-tree/) | ⬜ |
+| F82 | [Segment Tree with Lazy Propagation](04-data-structures/segment-tree-lazy/) | [58](04-data-structures/segment-tree-lazy/) | ⬜ |
+| F83 | [Merge Sort Tree](04-data-structures/merge-sort-tree/) | [64](04-data-structures/merge-sort-tree/) | ⬜ |
+| F84 | [Contribution Technique](03-techniques/contribution-technique/) | [301](03-techniques/contribution-technique/) | ⬜ |
+ 
 <a id="part-2"></a>
-### Part 2: Core (steps 1 to 27)
-
-#### Essential data structures
-
-| Step | Topic | No. | Code |
-|---|---|---|---|
-| 1 | [Segment Tree](04-data-structures/segment-tree/) | [57](04-data-structures/segment-tree/) | ⬜ |
-| 2 | [Segment Tree with Lazy Propagation](04-data-structures/segment-tree-lazy/) | [58](04-data-structures/segment-tree-lazy/) | ⬜ |
-| 3 | [Merge Sort Tree](04-data-structures/merge-sort-tree/) | [64](04-data-structures/merge-sort-tree/) | ⬜ |
-
-#### Small gaps
-
-| Step | Topic | No. | Code |
-|---|---|---|---|
-| 4 | [2D Prefix Sum](03-techniques/prefix-sum-2d/) | [46](03-techniques/prefix-sum-2d/) | ⬜ |
-| 5 | [Coordinate Compression](03-techniques/coordinate-compression/) | [552](03-techniques/coordinate-compression/) | ⬜ |
-| 6 | [Backtracking](03-techniques/backtracking/) | [570](03-techniques/backtracking/) | ⬜ |
-| 7 | [Monotonic Stack](04-data-structures/monotonic-stack/) | [124](04-data-structures/monotonic-stack/) | ⬜ |
-| 8 | [Monotonic Queue](04-data-structures/monotonic-queue/) | [125](04-data-structures/monotonic-queue/) | ⬜ |
-| 9 | [Euclidean Algorithm](05-number-theory/euclidean-algorithm/) | [262](05-number-theory/euclidean-algorithm/) | ✅ |
-| 10 | [Extended Euclid](05-number-theory/extended-euclid/) | [263](05-number-theory/extended-euclid/) | ⬜ |
-| 11 | [Inclusion-Exclusion](06-combinatorics/inclusion-exclusion/) | [305](06-combinatorics/inclusion-exclusion/) | ⬜ |
-
+### Part 2: Core (steps 1 to 16)
+ 
 #### Data structures and trees
-
+ 
 | Step | Topic | No. | Code |
 |---|---|---|---|
-| 12 | [Fenwick Tree](04-data-structures/fenwick-tree/) | [70](04-data-structures/fenwick-tree/) | ⬜ |
-| 13 | [Sparse Table](04-data-structures/sparse-table/) | [75](04-data-structures/sparse-table/) | ⬜ |
-| 14 | [Trie](04-data-structures/trie/) | [78](04-data-structures/trie/) | ⬜ |
-| 15 | [Euler Tour Technique](08-trees/euler-tour/) | [144](08-trees/euler-tour/) | ⬜ |
-| 16 | [Binary Lifting and LCA](08-trees/lca/) | [146](08-trees/lca/) | ⬜ |
-| 17 | [DP on Trees and DAGs](09-dynamic-programming/trees-and-dags/) | [463](09-dynamic-programming/trees-and-dags/) | ⬜ |
-| 18 | [Rerooting](08-trees/rerooting/) | [185](08-trees/rerooting/) | ⬜ |
-
+| 1 | [Fenwick Tree](04-data-structures/fenwick-tree/) | [70](04-data-structures/fenwick-tree/) | ⬜ |
+| 2 | [Sparse Table](04-data-structures/sparse-table/) | [75](04-data-structures/sparse-table/) | ⬜ |
+| 3 | [Trie](04-data-structures/trie/) | [78](04-data-structures/trie/) | ⬜ |
+| 4 | [Euler Tour Technique](08-trees/euler-tour/) | [144](08-trees/euler-tour/) | ⬜ |
+| 5 | [Binary Lifting and LCA](08-trees/lca/) | [146](08-trees/lca/) | ⬜ |
+| 6 | [DP on Trees and DAGs](09-dynamic-programming/trees-and-dags/) | [463](09-dynamic-programming/trees-and-dags/) | ⬜ |
+| 7 | [Rerooting](08-trees/rerooting/) | [185](08-trees/rerooting/) | ⬜ |
+ 
 #### Strings
-
+ 
 | Step | Topic | No. | Code |
 |---|---|---|---|
-| 19 | [String Hashing](10-strings/hashing/) | [410](10-strings/hashing/) | ⬜ |
-| 20 | [KMP](10-strings/kmp/) | [406](10-strings/kmp/) | ⬜ |
-| 21 | [Z Algorithm](10-strings/z-algorithm/) | [407](10-strings/z-algorithm/) | ⬜ |
-| 22 | [Manacher's Algorithm](10-strings/manacher/) | [424](10-strings/manacher/) | ⬜ |
-
+| 8 | [String Hashing](10-strings/hashing/) | [410](10-strings/hashing/) | ⬜ |
+| 9 | [KMP](10-strings/kmp/) | [406](10-strings/kmp/) | ⬜ |
+| 10 | [Z Algorithm](10-strings/z-algorithm/) | [407](10-strings/z-algorithm/) | ⬜ |
+| 11 | [Manacher's Algorithm](10-strings/manacher/) | [424](10-strings/manacher/) | ⬜ |
+ 
 #### Graphs and DP
-
+ 
 | Step | Topic | No. | Code |
 |---|---|---|---|
-| 23 | [0/1 BFS](07-graphs/zero-one-bfs/) | [174](07-graphs/zero-one-bfs/) | ⬜ |
-| 24 | [Strongly Connected Components](07-graphs/scc/) | [148](07-graphs/scc/) | ⬜ |
-| 25 | [Bridges and Articulation Points](07-graphs/bridges/) | [150](07-graphs/bridges/), [152](07-graphs/articulation-points/) | ⬜ |
-| 26 | [Interval DP](09-dynamic-programming/interval/) | [461](09-dynamic-programming/interval/) | ⬜ |
-| 27 | [Matrix Exponentiation](11-math/matrix-exponentiation/) | [355](11-math/matrix-exponentiation/) | ⬜ |
-
+| 12 | [0/1 BFS](07-graphs/zero-one-bfs/) | [174](07-graphs/zero-one-bfs/) | ⬜ |
+| 13 | [Strongly Connected Components](07-graphs/scc/) | [148](07-graphs/scc/) | ⬜ |
+| 14 | [Bridges and Articulation Points](07-graphs/bridges/) | [150](07-graphs/bridges/), [152](07-graphs/articulation-points/) | ⬜ |
+| 15 | [Interval DP](09-dynamic-programming/interval/) | [461](09-dynamic-programming/interval/) | ⬜ |
+| 16 | [Matrix Exponentiation](11-math/matrix-exponentiation/) | [355](11-math/matrix-exponentiation/) | ⬜ |
+ 
 <a id="part-3"></a>
-### Part 3: Advanced (steps 28 to 57)
-
+### Part 3: Advanced (steps 17 to 46)
+ 
 #### Techniques to fill in
-
+ 
 | Step | Topic | No. | Code |
 |---|---|---|---|
-| 28 | [Ternary Search](03-techniques/ternary-search/) | [538](03-techniques/ternary-search/) | ⬜ |
-| 29 | [Meet in the Middle](03-techniques/meet-in-the-middle/) | [554](03-techniques/meet-in-the-middle/) | ⬜ |
-| 30 | [Edit Distance](09-dynamic-programming/edit-distance/) | [462](09-dynamic-programming/edit-distance/) | ⬜ |
-| 31 | [SOS DP](09-dynamic-programming/sos/) | [451](09-dynamic-programming/sos/) | ✅ |
-
+| 17 | [Ternary Search](03-techniques/ternary-search/) | [538](03-techniques/ternary-search/) | ⬜ |
+| 18 | [Meet in the Middle](03-techniques/meet-in-the-middle/) | [554](03-techniques/meet-in-the-middle/) | ⬜ |
+| 19 | [Edit Distance](09-dynamic-programming/edit-distance/) | [462](09-dynamic-programming/edit-distance/) | ⬜ |
+| 20 | [SOS DP](09-dynamic-programming/sos/) | [451](09-dynamic-programming/sos/) | ✅ |
+ 
 #### Advanced data structures
-
+ 
 | Step | Topic | No. | Code |
 |---|---|---|---|
-| 32 | [SQRT Decomposition](04-data-structures/sqrt-decomposition/) | [88](04-data-structures/sqrt-decomposition/) | ⬜ |
-| 33 | [Mo's Algorithm](04-data-structures/mos-algorithm/) | [93](04-data-structures/mos-algorithm/) | ⬜ |
-| 34 | [Offline Queries](04-data-structures/offline-queries/) | [133](04-data-structures/offline-queries/) | ⬜ |
-| 35 | [DSU on Tree and Small to Large](08-trees/dsu-on-tree/) | [86](08-trees/dsu-on-tree/) | ⬜ |
-| 36 | [Heavy Light Decomposition](08-trees/heavy-light-decomposition/) | [100](08-trees/heavy-light-decomposition/) | ⬜ |
-| 37 | [Centroid Decomposition](08-trees/centroid-decomposition/) | [101](08-trees/centroid-decomposition/) | ⬜ |
-| 38 | [Persistent Segment Tree](04-data-structures/persistent-segment-tree/) | [59](04-data-structures/persistent-segment-tree/) | ⬜ |
-| 39 | [Treap](04-data-structures/treap/) | [105](04-data-structures/treap/) | ⬜ |
-
+| 21 | [SQRT Decomposition](04-data-structures/sqrt-decomposition/) | [88](04-data-structures/sqrt-decomposition/) | ⬜ |
+| 22 | [Mo's Algorithm](04-data-structures/mos-algorithm/) | [93](04-data-structures/mos-algorithm/) | ⬜ |
+| 23 | [Offline Queries](04-data-structures/offline-queries/) | [133](04-data-structures/offline-queries/) | ⬜ |
+| 24 | [DSU on Tree and Small to Large](08-trees/dsu-on-tree/) | [86](08-trees/dsu-on-tree/) | ⬜ |
+| 25 | [Heavy Light Decomposition](08-trees/heavy-light-decomposition/) | [100](08-trees/heavy-light-decomposition/) | ⬜ |
+| 26 | [Centroid Decomposition](08-trees/centroid-decomposition/) | [101](08-trees/centroid-decomposition/) | ⬜ |
+| 27 | [Persistent Segment Tree](04-data-structures/persistent-segment-tree/) | [59](04-data-structures/persistent-segment-tree/) | ⬜ |
+| 28 | [Treap](04-data-structures/treap/) | [105](04-data-structures/treap/) | ⬜ |
+ 
 #### Advanced strings and DP
-
+ 
 | Step | Topic | No. | Code |
 |---|---|---|---|
-| 40 | [Aho Corasick](10-strings/aho-corasick/) | [414](10-strings/aho-corasick/) | ⬜ |
-| 41 | [Suffix Array](10-strings/suffix-array/) | [416](10-strings/suffix-array/) | ⬜ |
-| 42 | [Divide and Conquer Optimization](09-dynamic-programming/divide-and-conquer-optimization/) | [440](09-dynamic-programming/divide-and-conquer-optimization/) | ⬜ |
-| 43 | [Knuth Optimization](09-dynamic-programming/knuth-optimization/) | [441](09-dynamic-programming/knuth-optimization/) | ⬜ |
-| 44 | [Convex Hull Trick](09-dynamic-programming/convex-hull-trick/) | [445](09-dynamic-programming/convex-hull-trick/) | ⬜ |
-
+| 29 | [Aho Corasick](10-strings/aho-corasick/) | [414](10-strings/aho-corasick/) | ⬜ |
+| 30 | [Suffix Array](10-strings/suffix-array/) | [416](10-strings/suffix-array/) | ⬜ |
+| 31 | [Divide and Conquer Optimization](09-dynamic-programming/divide-and-conquer-optimization/) | [440](09-dynamic-programming/divide-and-conquer-optimization/) | ⬜ |
+| 32 | [Knuth Optimization](09-dynamic-programming/knuth-optimization/) | [441](09-dynamic-programming/knuth-optimization/) | ⬜ |
+| 33 | [Convex Hull Trick](09-dynamic-programming/convex-hull-trick/) | [445](09-dynamic-programming/convex-hull-trick/) | ⬜ |
+ 
 #### Advanced graphs
-
+ 
 | Step | Topic | No. | Code |
 |---|---|---|---|
-| 45 | [Eulerian Path and Cycle](07-graphs/eulerian-path/) | [194](07-graphs/eulerian-path/) | ⬜ |
-| 46 | [2-SAT](07-graphs/two-sat/) | [191](07-graphs/two-sat/) | ⬜ |
-| 47 | [Maximum Flow / Minimum Cut](07-graphs/max-flow/) | [215](07-graphs/max-flow/) | ⬜ |
-| 48 | [Bipartite Matching](07-graphs/bipartite-matching/) | [228](07-graphs/bipartite-matching/) | ⬜ |
-| 49 | [Min Cost Max Flow](07-graphs/min-cost-max-flow/) | [216](07-graphs/min-cost-max-flow/) | ⬜ |
-
+| 34 | [Eulerian Path and Cycle](07-graphs/eulerian-path/) | [194](07-graphs/eulerian-path/) | ⬜ |
+| 35 | [2-SAT](07-graphs/two-sat/) | [191](07-graphs/two-sat/) | ⬜ |
+| 36 | [Maximum Flow / Minimum Cut](07-graphs/max-flow/) | [215](07-graphs/max-flow/) | ⬜ |
+| 37 | [Bipartite Matching](07-graphs/bipartite-matching/) | [228](07-graphs/bipartite-matching/) | ⬜ |
+| 38 | [Min Cost Max Flow](07-graphs/min-cost-max-flow/) | [216](07-graphs/min-cost-max-flow/) | ⬜ |
+ 
 #### Math and geometry
-
+ 
 | Step | Topic | No. | Code |
 |---|---|---|---|
-| 50 | [Game Theory (Grundy, Nim)](11-math/game-theory/) | [472](11-math/game-theory/) | ⬜ |
-| 51 | [Probability and Expected Value](11-math/probability/) | [393](11-math/probability/) | ⬜ |
-| 52 | [Chinese Remainder Theorem](05-number-theory/chinese-remainder-theorem/) | [267](05-number-theory/chinese-remainder-theorem/) | ⬜ |
-| 53 | [Mobius Function and Inversion](05-number-theory/mobius/) | [258](05-number-theory/mobius/) | ⬜ |
-| 54 | [Gaussian Elimination and XOR Basis](11-math/gaussian-elimination/) | [369](11-math/gaussian-elimination/), [382](11-math/xor-basis/) | ⬜ |
-| 55 | [Geometry Basics](11-math/geometry-basics/) | [480](11-math/geometry-basics/) | ⬜ |
-| 56 | [Convex Hull](11-math/convex-hull/) | [489](11-math/convex-hull/) | ⬜ |
-| 57 | [FFT and NTT](11-math/fft/) | [326](11-math/fft/), [327](11-math/ntt/) | ⬜ |
-
+| 39 | [Game Theory (Grundy, Nim)](11-math/game-theory/) | [472](11-math/game-theory/) | ⬜ |
+| 40 | [Probability and Expected Value](11-math/probability/) | [393](11-math/probability/) | ⬜ |
+| 41 | [Chinese Remainder Theorem](05-number-theory/chinese-remainder-theorem/) | [267](05-number-theory/chinese-remainder-theorem/) | ⬜ |
+| 42 | [Mobius Function and Inversion](05-number-theory/mobius/) | [258](05-number-theory/mobius/) | ⬜ |
+| 43 | [Gaussian Elimination and XOR Basis](11-math/gaussian-elimination/) | [369](11-math/gaussian-elimination/), [382](11-math/xor-basis/) | ⬜ |
+| 44 | [Geometry Basics](11-math/geometry-basics/) | [480](11-math/geometry-basics/) | ⬜ |
+| 45 | [Convex Hull](11-math/convex-hull/) | [489](11-math/convex-hull/) | ⬜ |
+| 46 | [FFT and NTT](11-math/fft/) | [326](11-math/fft/), [327](11-math/ntt/) | ⬜ |
+ 
 <a id="part-4"></a>
 ### Part 4: Specialised
-
+ 
 Pick any topic when you need it.
-
+ 
 #### Core techniques
-
+ 
 | Topic | No. | Code |
 |---|---|---|
 | [Exchange Arguments](03-techniques/exchange-arguments/) | 537 | ⬜ |
 | [Direction Array](03-techniques/direction-array/) | 553 | ✅ |
 | [Inversions](03-techniques/inversions/) | 567 | ✅ |
 | [Invariants and Monovariants](03-techniques/invariants-and-monovariants/) | 555 | ⬜ |
-
+ 
 #### Basic math and counting
-
+ 
 | Topic | No. | Code |
 |---|---|---|
 | [Bezout's Identity](05-number-theory/bezout-identity/) | 264 | ⬜ |
 | [Catalan Numbers](06-combinatorics/catalan-numbers/) | 303 | ⬜ |
 | [Derangements](06-combinatorics/derangements/) | 306 | ⬜ |
 | [Fibonacci Numbers](05-number-theory/fibonacci-numbers/) | 290 | ⬜ |
-
+ 
 #### Graph basics
-
+ 
 | Topic | No. | Code |
 |---|---|---|
 | [DFS Tree](07-graphs/dfs-tree/) | 141 | ⬜ |
-
+ 
 #### Dynamic programming
-
+ 
 | Topic | No. | Code |
 |---|---|---|
 | [Substring DP](09-dynamic-programming/substring-dp/) | 465 | ⬜ |
 | [Knapsack and Subset Sum Optimizations](09-dynamic-programming/subset-sum-optimizations/) | 438 | ⬜ |
 | [DP over Divisors](09-dynamic-programming/dp-over-divisors/) | 464 | ⬜ |
 | [Combining Subtrees Technique](09-dynamic-programming/combining-subtrees/) | 459 | ⬜ |
-
+ 
 #### Essential data structures
-
+ 
 | Topic | No. | Code |
 |---|---|---|
 | [GP Hash Table](04-data-structures/gp-hash-table/) | 115 | ⬜ |
-
+ 
 #### Strings
-
+ 
 | Topic | No. | Code |
 |---|---|---|
 | [Balanced Brackets](10-strings/balanced-brackets/) | 432 | ✅ |
@@ -308,9 +298,9 @@ Pick any topic when you need it.
 | [Multiset Hashing](10-strings/multiset-hashing/) | 413 | ⬜ |
 | [Suffix Automaton](10-strings/suffix-automaton/) | 419 | ⬜ |
 | [Palindromic Tree / Eertree](10-strings/palindromic-tree/) | 422 | ⬜ |
-
+ 
 #### Advanced data structures
-
+ 
 | Topic | No. | Code |
 |---|---|---|
 | [Splitting Objects into Light and Heavy / Case Processing](04-data-structures/light-heavy-splitting/) | 89 | ⬜ |
@@ -320,15 +310,15 @@ Pick any topic when you need it.
 | [Wavelet Tree](04-data-structures/wavelet-tree/) | 116 | ⬜ |
 | [Dynamic Connectivity Problem (Offline)](04-data-structures/offline-dynamic-connectivity/) | 122 | ⬜ |
 | [Divide and Conquer on Queries](04-data-structures/divide-and-conquer-on-queries/) | 135 | ⬜ |
-
+ 
 #### DP optimizations
-
+ 
 | Topic | No. | Code |
 |---|---|---|
 | [DP Optimization using Data Structures [Some Practice Problems]](09-dynamic-programming/data-structure-optimization/) | 444 | ⬜ |
-
+ 
 #### Advanced graphs
-
+ 
 | Topic | No. | Code |
 |---|---|---|
 | [Virtual Tree / Auxiliary Tree](08-trees/virtual-tree/) | 184 | ⬜ |
@@ -337,9 +327,9 @@ Pick any topic when you need it.
 | [Maximum Independent Set (MIS)](07-graphs/maximum-independent-set/) | 198 | ⬜ |
 | [Hungarian Algorithm / Bipartite Weighted Matching](07-graphs/hungarian-algorithm/) | 229 | ⬜ |
 | [POSET ft Dilworth's and Mirsky's Theorem](07-graphs/poset/) | 236 | ⬜ |
-
+ 
 #### Advanced math and game theory
-
+ 
 | Topic | No. | Code |
 |---|---|---|
 | [Discrete Log / Baby Step Giant Step](05-number-theory/discrete-log/) | 270 | ⬜ |
@@ -356,9 +346,9 @@ Pick any topic when you need it.
 | [Lagrange Interpolation](11-math/lagrange-interpolation/) | 348 | ⬜ |
 | [Linear Recurrence using Cayley-Hamilton Theorem in O(N^2 log K)](11-math/cayley-hamilton/) | 362 | ⬜ |
 | [Berlekamp Massey](11-math/berlekamp-massey/) | 367 | ⬜ |
-
+ 
 #### Geometry
-
+ 
 | Topic | No. | Code |
 |---|---|---|
 | [Euclidean Geometry](11-math/geometry/euclidean/) | 479 | ⬜ |
@@ -372,12 +362,13 @@ Pick any topic when you need it.
 | [Minimum Enclosing Circle(2D)](11-math/geometry/minimum-enclosing-circle/) | 494 | ⬜ |
 | [Half Plane Intersection](11-math/geometry/half-plane-intersection/) | 514 | ⬜ |
 | [Minkowski Sum](11-math/geometry/minkowski-sum/) | 516 | ⬜ |
-
+ 
 #### Special techniques
-
+ 
 | Topic | No. | Code |
 |---|---|---|
 | [Interactive Problems](03-techniques/interactive-problems/) | 542 | ⬜ |
 | [Permutations and Permutation Cycles](03-techniques/permutation-cycles/) | 545 | ⬜ |
 | [[Trick] Logarithmic Subarray Aggregator (LSA Trick)](03-techniques/lsa-trick/) | 558 | ⬜ |
 | [Randomized Algorithms](03-techniques/randomized-algorithms/) | 563 | ⬜ |
+ 
