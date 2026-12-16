@@ -40,7 +40,7 @@ One path, top to bottom. Every topic appears once.
 - Solve about 10 problems on each topic before moving on.
 - Skip what you already know.
 - ✅ means the repo has related code. ⬜ means code is not added yet.
-- **No.** is the topic number in the learning resource. **Academic** means the code was added from university coursework (DSA I and DSA II labs, and the SPL C lab rewritten in C++). Files from that coursework end with `Academic` in the file name.
+- **No.** is the topic number in the [learning resource](https://youkn0wwho.academy/topic-list). **Academic** means the code was added from university coursework (DSA I and DSA II labs, and the SPL C lab rewritten in C++). Files from that coursework end with `Academic` in the file name.
 <a id="part-1"></a>
 ### Part 1: Foundations
  
@@ -380,4 +380,8 @@ Pick any topic when you need it.
 | [Permutations and Permutation Cycles](03-techniques/permutation-cycles/) | 545 | ⬜ |
 | [[Trick] Logarithmic Subarray Aggregator (LSA Trick)](03-techniques/lsa-trick/) | 558 | ⬜ |
 | [Randomized Algorithms](03-techniques/randomized-algorithms/) | 563 | ⬜ |
+
+## Resources and Inspiration
+ 
+- [YouKn0wWho Academy Topic List](https://youkn0wwho.academy/topic-list): the learning resource behind the topic numbers (**No.**) and an inspiration for this repository.
  
