@@ -160,7 +160,7 @@ One path, top to bottom. Every topic appears once.
 | F90 | [Segment Tree with Lazy Propagation](04-data-structures/segment-tree-lazy/) | [58](04-data-structures/segment-tree-lazy/) | ⬜ |
 | F91 | [Merge Sort Tree](04-data-structures/merge-sort-tree/) | [64](04-data-structures/merge-sort-tree/) | ⬜ |
 | F92 | [Contribution Technique](03-techniques/contribution-technique/) | [301](03-techniques/contribution-technique/) | ⬜ |
-| F93 | [A* Search](07-graphs/a-star/) | - | ✅ |
+| F93 | [A* Search](07-graphs/a-star/) | [Academic](07-graphs/a-star/) | ✅ |
  
 <a id="part-2"></a>
 ### Part 2: Core (steps 1 to 16)
