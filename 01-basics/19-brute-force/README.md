@@ -1,0 +1,18 @@
+# Brute Force
+
+Code for this topic: 1 file in this folder.
+
+<!-- files-list -->
+## Files
+
+| No. | File |
+|---|---|
+| 01 | [Brute force.cpp](01.%20Brute%20force.cpp) |
+
+## Practice problems
+
+Accepted solutions from VJudge practice contests on this topic.
+
+| Folder | Problem set | Solutions |
+|---|---|---|
+| [01-bruteforce](01-bruteforce/) | Bruteforce | 9 |
