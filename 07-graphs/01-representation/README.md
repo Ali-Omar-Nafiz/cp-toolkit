@@ -21,4 +21,4 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-graph-theory](01-graph-theory/) | Graph Theory | 30 |
+| [01-graph-theory-problem-set](01-graph-theory-problem-set/) | Graph Theory | 30 |

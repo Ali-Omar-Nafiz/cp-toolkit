@@ -36,3 +36,11 @@ Code for this topic: 26 files in this folder.
 | 24 | [Union of Two Arrays.cpp](24.%20Union%20of%20Two%20Arrays.cpp) |
 | 25 | [Difference of Two Arrays.cpp](25.%20Difference%20of%20Two%20Arrays.cpp) |
 | 26 | [Frequency of Each Element.cpp](26.%20Frequency%20of%20Each%20Element.cpp) |
+
+## Practice problems
+
+Solutions from the Phase 1 bootcamp contests on this topic.
+
+| Folder | Problem set | Solutions |
+|---|---|---|
+| [01-arrays-problem-set](01-arrays-problem-set/) | Arrays | 8 |

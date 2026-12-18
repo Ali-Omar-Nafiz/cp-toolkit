@@ -18,4 +18,4 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-constructive-algorithm](01-constructive-algorithm/) | Constructive Algorithm | 4 |
+| [01-constructive-algorithm-problem-set](01-constructive-algorithm-problem-set/) | Constructive Algorithm | 4 |

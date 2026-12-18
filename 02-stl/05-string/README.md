@@ -15,4 +15,4 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-string](01-string/) | String | 20 |
+| [01-string-problem-set](01-string-problem-set/) | String | 20 |

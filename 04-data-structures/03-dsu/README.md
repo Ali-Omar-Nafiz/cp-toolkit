@@ -24,4 +24,4 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-disjoint-set-union-dsu](01-disjoint-set-union-dsu/) | Disjoint Set Union (DSU) | 5 |
+| [01-disjoint-set-union-dsu-problem-set](01-disjoint-set-union-dsu-problem-set/) | Disjoint Set Union (DSU) | 5 |

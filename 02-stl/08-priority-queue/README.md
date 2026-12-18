@@ -18,4 +18,4 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-priority-queue](01-priority-queue/) | Priority Queue | 10 |
+| [01-priority-queue-problem-set](01-priority-queue-problem-set/) | Priority Queue | 10 |

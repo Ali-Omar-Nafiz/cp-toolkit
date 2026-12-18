@@ -44,4 +44,4 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-structure-and-structure-sorting](01-structure-and-structure-sorting/) | Structure & Structure Sorting | 9 |
+| [01-structure-and-structure-sorting-problem-set](01-structure-and-structure-sorting-problem-set/) | Structure & Structure Sorting | 9 |

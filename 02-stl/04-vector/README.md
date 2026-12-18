@@ -18,4 +18,4 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-vector](01-vector/) | Vector | 20 |
+| [01-vector-problem-set](01-vector-problem-set/) | Vector | 20 |

@@ -21,4 +21,4 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-bitmask-dp](01-bitmask-dp/) | Bitmask DP | 2 |
+| [01-bitmask-dp-problem-set](01-bitmask-dp-problem-set/) | Bitmask DP | 2 |

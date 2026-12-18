@@ -17,14 +17,14 @@
 | [11-math](11-math/) | Matrices, games, probability, geometry |
 | [12-templates](12-templates/) | Contest template, stress testing, editor setup |
 | [13-notes](13-notes/) | Short tricks |
-| [14-resources](14-resources/) | Class slides, pseudocode format and the VJudge export script |
+| [14-resources](14-resources/) | Class slides and pseudocode format |
  
 ## Naming
  
 - Layout: `cp-toolkit/` > main folder (`01-basics`) > topic folder (`01-what-is-programming`) > files.
-- Folders: two-digit number from `01`, a hyphen, then lowercase words joined by hyphens.
+- Folders: two-digit number from `01`, a hyphen, then lowercase words joined by hyphens. Problem set folders end with `-problem-set`.
 - Files: `01. Problem Name.cpp`, two-digit number from `01` inside each topic folder, no gaps or repeats.
-- Problem sets: a folder named after the practice topic (`01-binary-search`) inside the topic folder it belongs to, holding `01. Judge Problem Title.cpp` files.
+- Problem sets: a folder named after the practice topic with `-problem-set` added (`01-binary-search-problem-set`) inside the topic folder it belongs to, holding `01. Judge Problem Title.cpp` files.
 - Every folder has a `README.md` that describes the folder and lists its files.
  
 ## Learning roadmap
@@ -386,44 +386,51 @@ Pick any topic when you need it.
 
 ## Topic-wise problems
 
-Accepted solutions from VJudge practice contests, kept inside the topic folder they belong to. Use them after you finish a topic in the roadmap. There are 31 problem sets with 449 solutions. Contests that cover several topics are stored with the first topic and linked from the others. The script that collected them is in [14-resources](14-resources/03-vjudge-export-script/).
+Accepted solutions from VJudge practice contests, kept inside the topic folder they belong to. Use them after you finish a topic in the roadmap. There are 39 problem sets with 509 solutions. Contests that cover several topics are stored with the first topic and linked from the others. The Phase 1 bootcamp contests are the exception: they were rewritten in the toolkit style and divided problem by problem into the topic folders they belong to (Data Types, Operators, Conditional Statements, Loops, Functions, Arrays, 2D Arrays and Strings).
 
 | Topic folder | Problem set | Solutions |
 |---|---|---|
-| [01-basics/17-basic-greedy](01-basics/17-basic-greedy/) | [Greedy](01-basics/17-basic-greedy/01-greedy/) | 4 |
-| [01-basics/18-basic-constructive](01-basics/18-basic-constructive/) | [Constructive Algorithm](01-basics/18-basic-constructive/01-constructive-algorithm/) | 4 |
-| [01-basics/19-brute-force](01-basics/19-brute-force/) | [Bruteforce](01-basics/19-brute-force/01-bruteforce/) | 9 |
-| [02-stl/02-pair-and-map](02-stl/02-pair-and-map/) | [Map](02-stl/02-pair-and-map/01-map/) | 20 |
-| [02-stl/02-pair-and-map](02-stl/02-pair-and-map/) | [Pair](02-stl/02-pair-and-map/02-pair/) | 10 |
-| [02-stl/04-vector](02-stl/04-vector/) | [Vector](02-stl/04-vector/01-vector/) | 20 |
-| [02-stl/05-string](02-stl/05-string/) | [String](02-stl/05-string/01-string/) | 20 |
-| [02-stl/07-stack-queue-deque](02-stl/07-stack-queue-deque/) | [Stack, Queue and Dequeue](02-stl/07-stack-queue-deque/01-stack-queue-and-dequeue/) | 15 |
-| [02-stl/08-priority-queue](02-stl/08-priority-queue/) | [Priority Queue](02-stl/08-priority-queue/01-priority-queue/) | 10 |
-| [02-stl/09-set-and-multiset](02-stl/09-set-and-multiset/) | [Set & Multiset](02-stl/09-set-and-multiset/01-set-and-multiset/) | 20 |
-| [03-techniques/01-structures-and-sorting](03-techniques/01-structures-and-sorting/) | [Structure & Structure Sorting](03-techniques/01-structures-and-sorting/01-structure-and-structure-sorting/) | 9 |
-| [03-techniques/02-recursion](03-techniques/02-recursion/) | [Recursion, Dynamic Programming and Merge Sort](03-techniques/02-recursion/01-recursion-dynamic-programming-and-merge-sort/) | 25 |
-| [03-techniques/09-prefix-sum](03-techniques/09-prefix-sum/) | [Prefix Sum and Contribution Technique](03-techniques/09-prefix-sum/01-prefix-sum-and-contribution-technique/) | 10 |
-| [03-techniques/15-binary-search](03-techniques/15-binary-search/) | [Binary Search](03-techniques/15-binary-search/01-binary-search/) | 36 |
-| [03-techniques/16-two-pointers](03-techniques/16-two-pointers/) | [Two Pointer](03-techniques/16-two-pointers/01-two-pointer/) | 10 |
-| [03-techniques/17-sliding-window](03-techniques/17-sliding-window/) | [Sliding Window](03-techniques/17-sliding-window/01-sliding-window/) | 10 |
-| [03-techniques/20-bit-manipulation](03-techniques/20-bit-manipulation/) | [Bitmasking and Bit Manipulation](03-techniques/20-bit-manipulation/01-bitmasking-and-bit-manipulation/) | 10 |
-| [04-data-structures/03-dsu](04-data-structures/03-dsu/) | [Disjoint Set Union (DSU)](04-data-structures/03-dsu/01-disjoint-set-union-dsu/) | 5 |
-| [04-data-structures/06-pbds](04-data-structures/06-pbds/) | [Policy-Based Data Structure](04-data-structures/06-pbds/01-policy-based-data-structure/) | 10 |
-| [05-number-theory/01-basic-maths](05-number-theory/01-basic-maths/) | [Maths](05-number-theory/01-basic-maths/01-maths/) | 9 |
-| [05-number-theory/06-sieve](05-number-theory/06-sieve/) | [Number Theory](05-number-theory/06-sieve/01-number-theory/) | 51 |
-| [07-graphs/01-representation](07-graphs/01-representation/) | [Graph Theory](07-graphs/01-representation/01-graph-theory/) | 30 |
-| [07-graphs/06-dijkstra](07-graphs/06-dijkstra/) | [Dijkstra](07-graphs/06-dijkstra/01-dijkstra/) | 30 |
-| [07-graphs/07-bellman-ford](07-graphs/07-bellman-ford/) | [Bellman Ford](07-graphs/07-bellman-ford/01-bellman-ford/) | 8 |
-| [07-graphs/08-floyd-warshall](07-graphs/08-floyd-warshall/) | [Floyd Warshall](07-graphs/08-floyd-warshall/01-floyd-warshall/) | 10 |
-| [07-graphs/09-mst](07-graphs/09-mst/) | [Minimum Spanning Tree (MST)](07-graphs/09-mst/01-minimum-spanning-tree-mst/) | 10 |
-| [09-dynamic-programming/02-knapsack](09-dynamic-programming/02-knapsack/) | [Dynamic Programming](09-dynamic-programming/02-knapsack/01-dynamic-programming/) | 10 |
-| [09-dynamic-programming/04-lis](09-dynamic-programming/04-lis/) | [Longest Increasing Subsequence](09-dynamic-programming/04-lis/01-longest-increasing-subsequence/) | 19 |
-| [09-dynamic-programming/05-lcs](09-dynamic-programming/05-lcs/) | [Longest Common Subsequence (LCS)](09-dynamic-programming/05-lcs/01-longest-common-subsequence-lcs/) | 10 |
-| [09-dynamic-programming/07-bitmask](09-dynamic-programming/07-bitmask/) | [Bitmask DP](09-dynamic-programming/07-bitmask/01-bitmask-dp/) | 2 |
-| [09-dynamic-programming/08-digit](09-dynamic-programming/08-digit/) | [Digit DP](09-dynamic-programming/08-digit/01-digit-dp/) | 3 |
+| [01-basics/03-data-types-and-variables](01-basics/03-data-types-and-variables/) | [Data Types and Input](01-basics/03-data-types-and-variables/01-data-types-and-input-problem-set/) | 5 |
+| [01-basics/04-operators](01-basics/04-operators/) | [Operators](01-basics/04-operators/01-operators-problem-set/) | 4 |
+| [01-basics/05-conditional-statement](01-basics/05-conditional-statement/) | [Conditional Statements](01-basics/05-conditional-statement/01-conditional-statements-problem-set/) | 10 |
+| [01-basics/06-loops](01-basics/06-loops/) | [Loops](01-basics/06-loops/01-loops-problem-set/) | 11 |
+| [01-basics/08-functions](01-basics/08-functions/) | [Functions](01-basics/08-functions/01-functions-problem-set/) | 10 |
+| [01-basics/09-arrays](01-basics/09-arrays/) | [Arrays](01-basics/09-arrays/01-arrays-problem-set/) | 8 |
+| [01-basics/10-2d-arrays](01-basics/10-2d-arrays/) | [2D Arrays](01-basics/10-2d-arrays/01-2d-arrays-problem-set/) | 6 |
+| [01-basics/11-strings](01-basics/11-strings/) | [Strings](01-basics/11-strings/01-strings-problem-set/) | 6 |
+| [01-basics/17-basic-greedy](01-basics/17-basic-greedy/) | [Greedy](01-basics/17-basic-greedy/01-greedy-problem-set/) | 4 |
+| [01-basics/18-basic-constructive](01-basics/18-basic-constructive/) | [Constructive Algorithm](01-basics/18-basic-constructive/01-constructive-algorithm-problem-set/) | 4 |
+| [01-basics/19-brute-force](01-basics/19-brute-force/) | [Bruteforce](01-basics/19-brute-force/01-bruteforce-problem-set/) | 9 |
+| [02-stl/02-pair-and-map](02-stl/02-pair-and-map/) | [Map](02-stl/02-pair-and-map/01-map-problem-set/) | 20 |
+| [02-stl/02-pair-and-map](02-stl/02-pair-and-map/) | [Pair](02-stl/02-pair-and-map/02-pair-problem-set/) | 10 |
+| [02-stl/04-vector](02-stl/04-vector/) | [Vector](02-stl/04-vector/01-vector-problem-set/) | 20 |
+| [02-stl/05-string](02-stl/05-string/) | [String](02-stl/05-string/01-string-problem-set/) | 20 |
+| [02-stl/07-stack-queue-deque](02-stl/07-stack-queue-deque/) | [Stack, Queue and Dequeue](02-stl/07-stack-queue-deque/01-stack-queue-and-dequeue-problem-set/) | 15 |
+| [02-stl/08-priority-queue](02-stl/08-priority-queue/) | [Priority Queue](02-stl/08-priority-queue/01-priority-queue-problem-set/) | 10 |
+| [02-stl/09-set-and-multiset](02-stl/09-set-and-multiset/) | [Set & Multiset](02-stl/09-set-and-multiset/01-set-and-multiset-problem-set/) | 20 |
+| [03-techniques/01-structures-and-sorting](03-techniques/01-structures-and-sorting/) | [Structure & Structure Sorting](03-techniques/01-structures-and-sorting/01-structure-and-structure-sorting-problem-set/) | 9 |
+| [03-techniques/02-recursion](03-techniques/02-recursion/) | [Recursion, Dynamic Programming and Merge Sort](03-techniques/02-recursion/01-recursion-dynamic-programming-and-merge-sort-problem-set/) | 25 |
+| [03-techniques/09-prefix-sum](03-techniques/09-prefix-sum/) | [Prefix Sum and Contribution Technique](03-techniques/09-prefix-sum/01-prefix-sum-and-contribution-technique-problem-set/) | 10 |
+| [03-techniques/15-binary-search](03-techniques/15-binary-search/) | [Binary Search](03-techniques/15-binary-search/01-binary-search-problem-set/) | 36 |
+| [03-techniques/16-two-pointers](03-techniques/16-two-pointers/) | [Two Pointer](03-techniques/16-two-pointers/01-two-pointer-problem-set/) | 10 |
+| [03-techniques/17-sliding-window](03-techniques/17-sliding-window/) | [Sliding Window](03-techniques/17-sliding-window/01-sliding-window-problem-set/) | 10 |
+| [03-techniques/20-bit-manipulation](03-techniques/20-bit-manipulation/) | [Bitmasking and Bit Manipulation](03-techniques/20-bit-manipulation/01-bitmasking-and-bit-manipulation-problem-set/) | 10 |
+| [04-data-structures/03-dsu](04-data-structures/03-dsu/) | [Disjoint Set Union (DSU)](04-data-structures/03-dsu/01-disjoint-set-union-dsu-problem-set/) | 5 |
+| [04-data-structures/06-pbds](04-data-structures/06-pbds/) | [Policy-Based Data Structure](04-data-structures/06-pbds/01-policy-based-data-structure-problem-set/) | 10 |
+| [05-number-theory/01-basic-maths](05-number-theory/01-basic-maths/) | [Maths](05-number-theory/01-basic-maths/01-maths-problem-set/) | 9 |
+| [05-number-theory/06-sieve](05-number-theory/06-sieve/) | [Number Theory](05-number-theory/06-sieve/01-number-theory-problem-set/) | 51 |
+| [07-graphs/01-representation](07-graphs/01-representation/) | [Graph Theory](07-graphs/01-representation/01-graph-theory-problem-set/) | 30 |
+| [07-graphs/06-dijkstra](07-graphs/06-dijkstra/) | [Dijkstra](07-graphs/06-dijkstra/01-dijkstra-problem-set/) | 30 |
+| [07-graphs/07-bellman-ford](07-graphs/07-bellman-ford/) | [Bellman Ford](07-graphs/07-bellman-ford/01-bellman-ford-problem-set/) | 8 |
+| [07-graphs/08-floyd-warshall](07-graphs/08-floyd-warshall/) | [Floyd Warshall](07-graphs/08-floyd-warshall/01-floyd-warshall-problem-set/) | 10 |
+| [07-graphs/09-mst](07-graphs/09-mst/) | [Minimum Spanning Tree (MST)](07-graphs/09-mst/01-minimum-spanning-tree-mst-problem-set/) | 10 |
+| [09-dynamic-programming/02-knapsack](09-dynamic-programming/02-knapsack/) | [Dynamic Programming](09-dynamic-programming/02-knapsack/01-dynamic-programming-problem-set/) | 10 |
+| [09-dynamic-programming/04-lis](09-dynamic-programming/04-lis/) | [Longest Increasing Subsequence](09-dynamic-programming/04-lis/01-longest-increasing-subsequence-problem-set/) | 19 |
+| [09-dynamic-programming/05-lcs](09-dynamic-programming/05-lcs/) | [Longest Common Subsequence (LCS)](09-dynamic-programming/05-lcs/01-longest-common-subsequence-lcs-problem-set/) | 10 |
+| [09-dynamic-programming/07-bitmask](09-dynamic-programming/07-bitmask/) | [Bitmask DP](09-dynamic-programming/07-bitmask/01-bitmask-dp-problem-set/) | 2 |
+| [09-dynamic-programming/08-digit](09-dynamic-programming/08-digit/) | [Digit DP](09-dynamic-programming/08-digit/01-digit-dp-problem-set/) | 3 |
 
 ## Resources and Inspiration
  
-- [VJudge export script](14-resources/03-vjudge-export-script/): export your accepted VJudge submissions, contest by contest.
 - [YouKn0wWho Academy Topic List](https://youkn0wwho.academy/topic-list): the learning resource behind the topic numbers (**No.**) and an inspiration for this repository.
  

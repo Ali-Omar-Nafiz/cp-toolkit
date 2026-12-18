@@ -24,4 +24,4 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-dijkstra](01-dijkstra/) | Dijkstra | 30 |
+| [01-dijkstra-problem-set](01-dijkstra-problem-set/) | Dijkstra | 30 |

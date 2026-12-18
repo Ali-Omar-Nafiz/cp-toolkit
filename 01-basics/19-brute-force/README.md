@@ -15,4 +15,4 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-bruteforce](01-bruteforce/) | Bruteforce | 9 |
+| [01-bruteforce-problem-set](01-bruteforce-problem-set/) | Bruteforce | 9 |

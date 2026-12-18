@@ -25,4 +25,4 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-longest-increasing-subsequence](01-longest-increasing-subsequence/) | Longest Increasing Subsequence | 19 |
+| [01-longest-increasing-subsequence-problem-set](01-longest-increasing-subsequence-problem-set/) | Longest Increasing Subsequence | 19 |

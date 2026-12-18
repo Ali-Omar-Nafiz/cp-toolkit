@@ -45,4 +45,4 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-binary-search](01-binary-search/) | Binary Search | 36 |
+| [01-binary-search-problem-set](01-binary-search-problem-set/) | Binary Search | 36 |

@@ -21,4 +21,4 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-floyd-warshall](01-floyd-warshall/) | Floyd Warshall | 10 |
+| [01-floyd-warshall-problem-set](01-floyd-warshall-problem-set/) | Floyd Warshall | 10 |

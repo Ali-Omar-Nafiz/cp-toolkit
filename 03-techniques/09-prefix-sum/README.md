@@ -23,4 +23,4 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-prefix-sum-and-contribution-technique](01-prefix-sum-and-contribution-technique/) | Prefix Sum and Contribution Technique | 10 |
+| [01-prefix-sum-and-contribution-technique-problem-set](01-prefix-sum-and-contribution-technique-problem-set/) | Prefix Sum and Contribution Technique | 10 |

@@ -23,4 +23,4 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-bellman-ford](01-bellman-ford/) | Bellman Ford | 8 |
+| [01-bellman-ford-problem-set](01-bellman-ford-problem-set/) | Bellman Ford | 8 |

@@ -18,4 +18,4 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-greedy](01-greedy/) | Greedy | 4 |
+| [01-greedy-problem-set](01-greedy-problem-set/) | Greedy | 4 |

@@ -29,4 +29,4 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-two-pointer](01-two-pointer/) | Two Pointer | 10 |
+| [01-two-pointer-problem-set](01-two-pointer-problem-set/) | Two Pointer | 10 |

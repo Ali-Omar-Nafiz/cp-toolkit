@@ -29,4 +29,4 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-maths](01-maths/) | Maths | 9 |
+| [01-maths-problem-set](01-maths-problem-set/) | Maths | 9 |

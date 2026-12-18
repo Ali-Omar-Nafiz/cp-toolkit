@@ -23,3 +23,11 @@ Code for this topic: 16 files in this folder.
 | 14 | [Symmetric Matrix Check.cpp](14.%20Symmetric%20Matrix%20Check.cpp) |
 | 15 | [Replace Duplicates with -1 in a Matrix.cpp](15.%20Replace%20Duplicates%20with%20-1%20in%20a%20Matrix.cpp) |
 | 16 | [Sum of All Elements in a Matrix.cpp](16.%20Sum%20of%20All%20Elements%20in%20a%20Matrix.cpp) |
+
+## Practice problems
+
+Solutions from the Phase 1 bootcamp contests on this topic.
+
+| Folder | Problem set | Solutions |
+|---|---|---|
+| [01-2d-arrays-problem-set](01-2d-arrays-problem-set/) | 2D Arrays | 6 |

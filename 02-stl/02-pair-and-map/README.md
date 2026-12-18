@@ -18,5 +18,5 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-map](01-map/) | Map | 20 |
-| [02-pair](02-pair/) | Pair | 10 |
+| [01-map-problem-set](01-map-problem-set/) | Map | 20 |
+| [02-pair-problem-set](02-pair-problem-set/) | Pair | 10 |

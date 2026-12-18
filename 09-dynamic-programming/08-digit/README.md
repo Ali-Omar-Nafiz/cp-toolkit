@@ -21,4 +21,4 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-digit-dp](01-digit-dp/) | Digit DP | 3 |
+| [01-digit-dp-problem-set](01-digit-dp-problem-set/) | Digit DP | 3 |

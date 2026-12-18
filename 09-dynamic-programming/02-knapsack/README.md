@@ -28,4 +28,4 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-dynamic-programming](01-dynamic-programming/) | Dynamic Programming | 10 |
+| [01-dynamic-programming-problem-set](01-dynamic-programming-problem-set/) | Dynamic Programming | 10 |

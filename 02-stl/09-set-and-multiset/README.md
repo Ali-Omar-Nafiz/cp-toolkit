@@ -18,4 +18,4 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-set-and-multiset](01-set-and-multiset/) | Set & Multiset | 20 |
+| [01-set-and-multiset-problem-set](01-set-and-multiset-problem-set/) | Set & Multiset | 20 |

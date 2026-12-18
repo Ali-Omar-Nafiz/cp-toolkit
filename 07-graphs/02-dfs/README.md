@@ -26,4 +26,4 @@ Code for this topic: 13 files in this folder.
 
 ## Practice problems
 
-This topic is also practised in [Graph Theory](../01-representation/01-graph-theory/) (30 solutions, stored with the first topic of that contest).
+This topic is also practised in [Graph Theory](../01-representation/01-graph-theory-problem-set/) (30 solutions, stored with the first topic of that contest).

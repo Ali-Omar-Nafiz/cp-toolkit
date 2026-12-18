@@ -25,4 +25,4 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-longest-common-subsequence-lcs](01-longest-common-subsequence-lcs/) | Longest Common Subsequence (LCS) | 10 |
+| [01-longest-common-subsequence-lcs-problem-set](01-longest-common-subsequence-lcs-problem-set/) | Longest Common Subsequence (LCS) | 10 |

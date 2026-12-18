@@ -28,4 +28,4 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-sliding-window](01-sliding-window/) | Sliding Window | 10 |
+| [01-sliding-window-problem-set](01-sliding-window-problem-set/) | Sliding Window | 10 |

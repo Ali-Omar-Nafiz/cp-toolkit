@@ -25,4 +25,4 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-minimum-spanning-tree-mst](01-minimum-spanning-tree-mst/) | Minimum Spanning Tree (MST) | 10 |
+| [01-minimum-spanning-tree-mst-problem-set](01-minimum-spanning-tree-mst-problem-set/) | Minimum Spanning Tree (MST) | 10 |

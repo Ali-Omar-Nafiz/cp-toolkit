@@ -18,4 +18,4 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-stack-queue-and-dequeue](01-stack-queue-and-dequeue/) | Stack, Queue and Dequeue | 15 |
+| [01-stack-queue-and-dequeue-problem-set](01-stack-queue-and-dequeue-problem-set/) | Stack, Queue and Dequeue | 15 |

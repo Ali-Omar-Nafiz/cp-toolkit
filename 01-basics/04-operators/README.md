@@ -11,3 +11,11 @@ Code for this topic: 1 file in this folder.
 | No. | File |
 |---|---|
 | 01 | [More operators.cpp](01.%20More%20operators.cpp) |
+
+## Practice problems
+
+Solutions from the Phase 1 bootcamp contests on this topic.
+
+| Folder | Problem set | Solutions |
+|---|---|---|
+| [01-operators-problem-set](01-operators-problem-set/) | Operators | 4 |

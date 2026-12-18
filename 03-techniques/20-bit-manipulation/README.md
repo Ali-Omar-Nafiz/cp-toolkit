@@ -25,4 +25,4 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-bitmasking-and-bit-manipulation](01-bitmasking-and-bit-manipulation/) | Bitmasking and Bit Manipulation | 10 |
+| [01-bitmasking-and-bit-manipulation-problem-set](01-bitmasking-and-bit-manipulation-problem-set/) | Bitmasking and Bit Manipulation | 10 |

@@ -23,4 +23,4 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-policy-based-data-structure](01-policy-based-data-structure/) | Policy-Based Data Structure | 10 |
+| [01-policy-based-data-structure-problem-set](01-policy-based-data-structure-problem-set/) | Policy-Based Data Structure | 10 |
