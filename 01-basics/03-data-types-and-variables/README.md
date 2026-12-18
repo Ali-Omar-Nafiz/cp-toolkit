@@ -10,7 +10,7 @@ Code for this topic: 1 file in this folder.
 
 | No. | File |
 |---|---|
-| 01 | [Data types and variables.cpp](01.%20Data%20types%20and%20variables.cpp) |
+| 01 | [01. Data types and variables.cpp](01.%2520Data%2520types%2520and%2520variables.cpp) |
 
 ## Practice problems
 
@@ -18,4 +18,4 @@ Solutions from the Phase 1 bootcamp contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-data-types-and-input-problem-set](01-data-types-and-input-problem-set/) | Data Types and Input | 5 |
+| [01-data-types-and-input-problem-set](01-data-types-and-input-problem-set/) | Data Types and Input | 10 |

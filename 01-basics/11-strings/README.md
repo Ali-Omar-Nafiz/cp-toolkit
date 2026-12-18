@@ -10,30 +10,30 @@ Code for this topic: 24 files in this folder.
 
 | No. | File |
 |---|---|
-| 01 | [Strings.cpp](01.%20Strings.cpp) |
-| 02 | [String Input with scanset and fgets.cpp](02.%20String%20Input%20with%20scanset%20and%20fgets.cpp) |
-| 03 | [Traversing a String with a Pointer.cpp](03.%20Traversing%20a%20String%20with%20a%20Pointer.cpp) |
-| 04 | [Length of a String.cpp](04.%20Length%20of%20a%20String.cpp) |
-| 05 | [Concatenate Two Strings.cpp](05.%20Concatenate%20Two%20Strings.cpp) |
-| 06 | [Count Vowels.cpp](06.%20Count%20Vowels.cpp) |
-| 07 | [Count Words.cpp](07.%20Count%20Words.cpp) |
-| 08 | [Reverse a String.cpp](08.%20Reverse%20a%20String.cpp) |
-| 09 | [Lowercase to Uppercase.cpp](09.%20Lowercase%20to%20Uppercase.cpp) |
-| 10 | [Toggle Case.cpp](10.%20Toggle%20Case.cpp) |
-| 11 | [Sort Strings Alphabetically.cpp](11.%20Sort%20Strings%20Alphabetically.cpp) |
-| 12 | [Count a Character Ignoring Case.cpp](12.%20Count%20a%20Character%20Ignoring%20Case.cpp) |
-| 13 | [Palindrome String.cpp](13.%20Palindrome%20String.cpp) |
-| 14 | [Sum of Digits in a String.cpp](14.%20Sum%20of%20Digits%20in%20a%20String.cpp) |
-| 15 | [Count Occurrences of a Word.cpp](15.%20Count%20Occurrences%20of%20a%20Word.cpp) |
-| 16 | [Remove Repeated Characters.cpp](16.%20Remove%20Repeated%20Characters.cpp) |
-| 17 | [Maximum Occurring Character.cpp](17.%20Maximum%20Occurring%20Character.cpp) |
-| 18 | [Maximum Occurring Character 2.cpp](18.%20Maximum%20Occurring%20Character%202.cpp) |
-| 19 | [Reverse the Words in a String.cpp](19.%20Reverse%20the%20Words%20in%20a%20String.cpp) |
-| 20 | [Palindrome String by Reversing.cpp](20.%20Palindrome%20String%20by%20Reversing.cpp) |
-| 21 | [Substring Search Without Library Functions.cpp](21.%20Substring%20Search%20Without%20Library%20Functions.cpp) |
-| 22 | [Remove Duplicate Characters and Check Palindrome.cpp](22.%20Remove%20Duplicate%20Characters%20and%20Check%20Palindrome.cpp) |
-| 23 | [Count Vowels and Consonants with Functions.cpp](23.%20Count%20Vowels%20and%20Consonants%20with%20Functions.cpp) |
-| 24 | [String Encoder.cpp](24.%20String%20Encoder.cpp) |
+| 01 | [01. Strings.cpp](01.%2520Strings.cpp) |
+| 02 | [02. String Input with scanset and fgets.cpp](02.%2520String%2520Input%2520with%2520scanset%2520and%2520fgets.cpp) |
+| 03 | [03. Traversing a String with a Pointer.cpp](03.%2520Traversing%2520a%2520String%2520with%2520a%2520Pointer.cpp) |
+| 04 | [04. Length of a String.cpp](04.%2520Length%2520of%2520a%2520String.cpp) |
+| 05 | [05. Concatenate Two Strings.cpp](05.%2520Concatenate%2520Two%2520Strings.cpp) |
+| 06 | [06. Count Vowels.cpp](06.%2520Count%2520Vowels.cpp) |
+| 07 | [07. Count Words.cpp](07.%2520Count%2520Words.cpp) |
+| 08 | [08. Reverse a String.cpp](08.%2520Reverse%2520a%2520String.cpp) |
+| 09 | [09. Lowercase to Uppercase.cpp](09.%2520Lowercase%2520to%2520Uppercase.cpp) |
+| 10 | [10. Toggle Case.cpp](10.%2520Toggle%2520Case.cpp) |
+| 11 | [11. Sort Strings Alphabetically.cpp](11.%2520Sort%2520Strings%2520Alphabetically.cpp) |
+| 12 | [12. Count a Character Ignoring Case.cpp](12.%2520Count%2520a%2520Character%2520Ignoring%2520Case.cpp) |
+| 13 | [13. Palindrome String.cpp](13.%2520Palindrome%2520String.cpp) |
+| 14 | [14. Sum of Digits in a String.cpp](14.%2520Sum%2520of%2520Digits%2520in%2520a%2520String.cpp) |
+| 15 | [15. Count Occurrences of a Word.cpp](15.%2520Count%2520Occurrences%2520of%2520a%2520Word.cpp) |
+| 16 | [16. Remove Repeated Characters.cpp](16.%2520Remove%2520Repeated%2520Characters.cpp) |
+| 17 | [17. Maximum Occurring Character.cpp](17.%2520Maximum%2520Occurring%2520Character.cpp) |
+| 18 | [18. Maximum Occurring Character 2.cpp](18.%2520Maximum%2520Occurring%2520Character%25202.cpp) |
+| 19 | [19. Reverse the Words in a String.cpp](19.%2520Reverse%2520the%2520Words%2520in%2520a%2520String.cpp) |
+| 20 | [20. Palindrome String by Reversing.cpp](20.%2520Palindrome%2520String%2520by%2520Reversing.cpp) |
+| 21 | [21. Substring Search Without Library Functions.cpp](21.%2520Substring%2520Search%2520Without%2520Library%2520Functions.cpp) |
+| 22 | [22. Remove Duplicate Characters and Check Palindrome.cpp](22.%2520Remove%2520Duplicate%2520Characters%2520and%2520Check%2520Palindrome.cpp) |
+| 23 | [23. Count Vowels and Consonants with Functions.cpp](23.%2520Count%2520Vowels%2520and%2520Consonants%2520with%2520Functions.cpp) |
+| 24 | [24. String Encoder.cpp](24.%2520String%2520Encoder.cpp) |
 
 ## Practice problems
 
@@ -41,4 +41,4 @@ Solutions from the Phase 1 bootcamp contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-strings-problem-set](01-strings-problem-set/) | Strings | 6 |
+| [01-strings-problem-set](01-strings-problem-set/) | Strings | 27 |

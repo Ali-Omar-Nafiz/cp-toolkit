@@ -1,0 +1,19 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+void fastIO() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+}
+
+void solve() {
+    string a, b;
+    cin >> a >> b;
+    cout << min(a, b);
+}
+
+int main() {
+    fastIO();
+    solve();
+    return 0;
+}

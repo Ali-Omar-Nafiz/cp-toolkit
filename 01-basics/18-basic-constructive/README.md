@@ -10,7 +10,7 @@ Code for this topic: 1 file in this folder.
 
 | No. | File |
 |---|---|
-| 01 | [Constructive.cpp](01.%20Constructive.cpp) |
+| 01 | [01. Constructive.cpp](01.%2520Constructive.cpp) |
 
 ## Practice problems
 
@@ -18,4 +18,4 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-constructive-algorithm-problem-set](01-constructive-algorithm-problem-set/) | Constructive Algorithm | 4 |
+| [01-constructive-algorithm-problem-set](01-constructive-algorithm-problem-set/) | Constructive Algorithm | 6 |
