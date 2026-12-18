@@ -28,4 +28,4 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-recursion-dynamic-programming-and-merge-sort-problem-set](01-recursion-dynamic-programming-and-merge-sort-problem-set/) | Recursion, Dynamic Programming and Merge Sort | 25 |
+| [01-recursion-dynamic-programming-and-merge-sort-problem-set](01-recursion-dynamic-programming-and-merge-sort-problem-set/) | Recursion, Dynamic Programming and Merge Sort | 14 |

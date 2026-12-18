@@ -23,6 +23,5 @@ Language basics with practice problems (conditions, loops, arrays, strings, func
 | 17 | [17-basic-greedy](17-basic-greedy/) | Basic Greedy Algorithms | 1 file | 4 solutions | F47 |
 | 18 | [18-basic-constructive](18-basic-constructive/) | Basic Constructive Algorithms | 1 file | 4 solutions | F48 |
 | 19 | [19-brute-force](19-brute-force/) | Brute Force | 1 file | 9 solutions |  |
-| 20 | [20-template](20-template/) | Template | 1 file |  |  |
 
 [Back to the toolkit](../README.md)

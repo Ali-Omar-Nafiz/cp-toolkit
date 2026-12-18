@@ -19,4 +19,4 @@ Code for this topic: 9 files in this folder.
 
 ## Practice problems
 
-This topic is also practised in [Recursion, Dynamic Programming and Merge Sort](../../03-techniques/02-recursion/01-recursion-dynamic-programming-and-merge-sort-problem-set/) (25 solutions, stored with the first topic of that contest).
+This topic is also practised in [Recursion, Dynamic Programming and Merge Sort](../../03-techniques/02-recursion/01-recursion-dynamic-programming-and-merge-sort-problem-set/) (14 solutions, stored with the first topic of that contest).

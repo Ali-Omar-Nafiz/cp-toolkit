@@ -386,7 +386,7 @@ Pick any topic when you need it.
 
 ## Topic-wise problems
 
-Accepted solutions from VJudge practice contests, kept inside the topic folder they belong to. Use them after you finish a topic in the roadmap. There are 39 problem sets with 509 solutions. Contests that cover several topics are stored with the first topic and linked from the others. The Phase 1 bootcamp contests are the exception: they were rewritten in the toolkit style and divided problem by problem into the topic folders they belong to (Data Types, Operators, Conditional Statements, Loops, Functions, Arrays, 2D Arrays and Strings).
+Accepted solutions from VJudge practice contests, kept inside the topic folder they belong to. Use them after you finish a topic in the roadmap. There are 39 problem sets with 487 solutions. Contests that cover several topics are stored with the first topic and linked from the others. The Phase 1 bootcamp contests are the exception: they were rewritten in the toolkit style and divided problem by problem into the topic folders they belong to (Data Types, Operators, Conditional Statements, Loops, Functions, Arrays, 2D Arrays and Strings).
 
 | Topic folder | Problem set | Solutions |
 |---|---|---|
@@ -409,7 +409,7 @@ Accepted solutions from VJudge practice contests, kept inside the topic folder t
 | [02-stl/08-priority-queue](02-stl/08-priority-queue/) | [Priority Queue](02-stl/08-priority-queue/01-priority-queue-problem-set/) | 10 |
 | [02-stl/09-set-and-multiset](02-stl/09-set-and-multiset/) | [Set & Multiset](02-stl/09-set-and-multiset/01-set-and-multiset-problem-set/) | 20 |
 | [03-techniques/01-structures-and-sorting](03-techniques/01-structures-and-sorting/) | [Structure & Structure Sorting](03-techniques/01-structures-and-sorting/01-structure-and-structure-sorting-problem-set/) | 9 |
-| [03-techniques/02-recursion](03-techniques/02-recursion/) | [Recursion, Dynamic Programming and Merge Sort](03-techniques/02-recursion/01-recursion-dynamic-programming-and-merge-sort-problem-set/) | 25 |
+| [03-techniques/02-recursion](03-techniques/02-recursion/) | [Recursion, Dynamic Programming and Merge Sort](03-techniques/02-recursion/01-recursion-dynamic-programming-and-merge-sort-problem-set/) | 14 |
 | [03-techniques/09-prefix-sum](03-techniques/09-prefix-sum/) | [Prefix Sum and Contribution Technique](03-techniques/09-prefix-sum/01-prefix-sum-and-contribution-technique-problem-set/) | 10 |
 | [03-techniques/15-binary-search](03-techniques/15-binary-search/) | [Binary Search](03-techniques/15-binary-search/01-binary-search-problem-set/) | 36 |
 | [03-techniques/16-two-pointers](03-techniques/16-two-pointers/) | [Two Pointer](03-techniques/16-two-pointers/01-two-pointer-problem-set/) | 10 |
@@ -417,8 +417,8 @@ Accepted solutions from VJudge practice contests, kept inside the topic folder t
 | [03-techniques/20-bit-manipulation](03-techniques/20-bit-manipulation/) | [Bitmasking and Bit Manipulation](03-techniques/20-bit-manipulation/01-bitmasking-and-bit-manipulation-problem-set/) | 10 |
 | [04-data-structures/03-dsu](04-data-structures/03-dsu/) | [Disjoint Set Union (DSU)](04-data-structures/03-dsu/01-disjoint-set-union-dsu-problem-set/) | 5 |
 | [04-data-structures/06-pbds](04-data-structures/06-pbds/) | [Policy-Based Data Structure](04-data-structures/06-pbds/01-policy-based-data-structure-problem-set/) | 10 |
-| [05-number-theory/01-basic-maths](05-number-theory/01-basic-maths/) | [Maths](05-number-theory/01-basic-maths/01-maths-problem-set/) | 9 |
-| [05-number-theory/06-sieve](05-number-theory/06-sieve/) | [Number Theory](05-number-theory/06-sieve/01-number-theory-problem-set/) | 51 |
+| [05-number-theory/01-basic-maths](05-number-theory/01-basic-maths/) | [Maths](05-number-theory/01-basic-maths/01-maths-problem-set/) | 8 |
+| [05-number-theory/06-sieve](05-number-theory/06-sieve/) | [Number Theory](05-number-theory/06-sieve/01-number-theory-problem-set/) | 41 |
 | [07-graphs/01-representation](07-graphs/01-representation/) | [Graph Theory](07-graphs/01-representation/01-graph-theory-problem-set/) | 30 |
 | [07-graphs/06-dijkstra](07-graphs/06-dijkstra/) | [Dijkstra](07-graphs/06-dijkstra/01-dijkstra-problem-set/) | 30 |
 | [07-graphs/07-bellman-ford](07-graphs/07-bellman-ford/) | [Bellman Ford](07-graphs/07-bellman-ford/01-bellman-ford-problem-set/) | 8 |

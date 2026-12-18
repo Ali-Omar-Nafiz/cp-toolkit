@@ -5,7 +5,7 @@ Recursion, sorting, prefix sum, searching, two pointers, bits, greedy.
 | No. | Folder | Topic | Code | Problems | Roadmap |
 |---|---|---|---|---|---|
 | 01 | [01-structures-and-sorting](01-structures-and-sorting/) | Structures | 27 files | 9 solutions | F11 |
-| 02 | [02-recursion](02-recursion/) | Recursion | 11 files | 25 solutions | F18 |
+| 02 | [02-recursion](02-recursion/) | Recursion | 11 files | 14 solutions | F18 |
 | 03 | [03-bubble-sort](03-bubble-sort/) | Bubble Sort | 3 files |  | F29 |
 | 04 | [04-selection-sort](04-selection-sort/) | Selection Sort | 2 files |  | F30 |
 | 05 | [05-insertion-sort](05-insertion-sort/) | Insertion Sort | 4 files |  | F31 |

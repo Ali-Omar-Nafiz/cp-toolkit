@@ -25,7 +25,6 @@ Any text editor works. Ready to use configurations are in this repository:
 
 - [12-templates/04-sublime-main](../../12-templates/04-sublime-main/) has Sublime Text build files (`Runner/`) that compile the open file and run it with `input.txt` as input and `output.txt` as output, plus a VS Code `tasks.json`.
 - [12-templates/01-contest-template/source.cpp](../../12-templates/01-contest-template/source.cpp) is the contest template. Start every problem from it.
-- [Template](../20-template/01.%20Template.cpp) explains the pieces of a template.
 
 ## Compile and run from the terminal
 

@@ -29,4 +29,4 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-number-theory-problem-set](01-number-theory-problem-set/) | Number Theory | 51 |
+| [01-number-theory-problem-set](01-number-theory-problem-set/) | Number Theory | 41 |
