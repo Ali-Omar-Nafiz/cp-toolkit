@@ -2,8 +2,8 @@
 
 Accepted solutions from the Policy-Based Data Structure practice contest on VJudge: 10 problems.
 
-| No. | Judge | Problem | Solution |
-|---|---|---|---|
+| **No.** | **Judge** | **Problem** | **Solution** |
+| ------- | --------- | ----------- | ------------ |
 | 01 | SPOJ | Order statistic set | [01. SPOJ Order statistic set.cpp](01.%20SPOJ%20Order%20statistic%20set.cpp) |
 | 02 | SPOJ | Inversion Count | [02. SPOJ Inversion Count.cpp](02.%20SPOJ%20Inversion%20Count.cpp) |
 | 03 | CSES | Sliding Window Median | [03. CSES Sliding Window Median.cpp](03.%20CSES%20Sliding%20Window%20Median.cpp) |

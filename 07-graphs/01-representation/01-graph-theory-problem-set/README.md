@@ -2,8 +2,8 @@
 
 Accepted solutions from the Graph Theory practice contest on VJudge: 30 problems.
 
-| No. | Judge | Problem | Solution |
-|---|---|---|---|
+| **No.** | **Judge** | **Problem** | **Solution** |
+| ------- | --------- | ----------- | ------------ |
 | 01 | Unknown judge | untitled | [01. OJ untitled.cpp](01.%20OJ%20untitled.cpp) |
 | 02 | CSES | Labyrinth | [02. CSES Labyrinth.cpp](02.%20CSES%20Labyrinth.cpp) |
 | 03 | CSES | Message Route | [03. CSES Message Route.cpp](03.%20CSES%20Message%20Route.cpp) |

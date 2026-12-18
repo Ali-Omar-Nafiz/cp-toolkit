@@ -2,8 +2,8 @@
 
 Accepted solutions from the Structure & Structure Sorting practice contest on VJudge: 9 problems.
 
-| No. | Judge | Problem | Solution |
-|---|---|---|---|
+| **No.** | **Judge** | **Problem** | **Solution** |
+| ------- | --------- | ----------- | ------------ |
 | 01 | HackerRank | Structs | [01. HR Structs.cpp](01.%20HR%20Structs.cpp) |
 | 02 | HackerRank | Small Triangles, Large Triangles | [02. HR Small Triangles, Large Triangles.c](02.%20HR%20Small%20Triangles%2C%20Large%20Triangles.c) |
 | 03 | AtCoder | Reorder Cards | [03. AC Reorder Cards.cpp](03.%20AC%20Reorder%20Cards.cpp) |

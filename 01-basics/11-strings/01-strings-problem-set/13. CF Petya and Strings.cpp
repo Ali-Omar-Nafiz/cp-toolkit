@@ -1,0 +1,37 @@
+#include<stdio.h>
+#include<ctype.h>
+#include<string.h>
+int main()
+{
+    char str1[105],str2[105];
+    fgets(str1,sizeof(str1),stdin);
+    str1[strlen(str1)-1]='\0';
+    if(strlen(str1)<1 || strlen(str1)>100)return 0;
+    fgets(str2,sizeof(str2),stdin);
+    str2[strlen(str2)-1]='\0';
+    if(strlen(str2)<1 || strlen(str2)>100)return 0;
+    for (int i = 0; str1[i] != '\0'; ++i) str1[i] = (char)tolower((unsigned char)str1[i]);
+    for (int i = 0; str2[i] != '\0'; ++i) str2[i] = (char)tolower((unsigned char)str2[i]);
+    if(strcmp(str1,str2)==0)printf("0");
+    else
+    {
+
+        for(int i=0; i<strlen(str1); i++)
+        {
+            if(str1[i]>str2[i])
+            {
+                printf("1");
+                return 0;
+            }
+            else if(str1[i]<str2[i])
+            {
+                printf("-1");
+                return 0;
+            }
+        }
+
+    }
+
+
+    return 0;
+}

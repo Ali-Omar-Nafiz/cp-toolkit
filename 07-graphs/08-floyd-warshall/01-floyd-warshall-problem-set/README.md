@@ -2,8 +2,8 @@
 
 Accepted solutions from the Floyd Warshall practice contest on VJudge: 10 problems.
 
-| No. | Judge | Problem | Solution |
-|---|---|---|---|
+| **No.** | **Judge** | **Problem** | **Solution** |
+| ------- | --------- | ----------- | ------------ |
 | 01 | CSES | Shortest Routes II | [01. CSES Shortest Routes II.cpp](01.%20CSES%20Shortest%20Routes%20II.cpp) |
 | 02 | Codeforces | Traveling Graph | [02. CF Traveling Graph.cpp](02.%20CF%20Traveling%20Graph.cpp) |
 | 03 | Codeforces | Greg and Graph | [03. CF Greg and Graph.cpp](03.%20CF%20Greg%20and%20Graph.cpp) |

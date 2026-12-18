@@ -2,8 +2,8 @@
 
 Accepted solutions from the Maths practice contest on VJudge: 8 problems.
 
-| No. | Judge | Problem | Solution |
-|---|---|---|---|
+| **No.** | **Judge** | **Problem** | **Solution** |
+| ------- | --------- | ----------- | ------------ |
 | 01 | AtCoder | Full Moon | [01. AC Full Moon.cpp](01.%20AC%20Full%20Moon.cpp) |
 | 02 | Codeforces | Square | [02. CF Square.cpp](02.%20CF%20Square.cpp) |
 | 03 | Codeforces | Good Kid | [03. CF Good Kid.cpp](03.%20CF%20Good%20Kid.cpp) |

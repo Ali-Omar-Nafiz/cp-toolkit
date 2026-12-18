@@ -2,8 +2,8 @@
 
 Accepted solutions from the Longest Common Subsequence (LCS) practice contest on VJudge: 10 problems.
 
-| No. | Judge | Problem | Solution |
-|---|---|---|---|
+| **No.** | **Judge** | **Problem** | **Solution** |
+| ------- | --------- | ----------- | ------------ |
 | 01 | HackerRank | Common Child | [01. HR Common Child.cpp](01.%20HR%20Common%20Child.cpp) |
 | 02 | Codeforces | Gargari and Permutations | [02. CF Gargari and Permutations.cpp](02.%20CF%20Gargari%20and%20Permutations.cpp) |
 | 03 | Codeforces | Lucky Common Subsequence | [03. CF Lucky Common Subsequence.cpp](03.%20CF%20Lucky%20Common%20Subsequence.cpp) |

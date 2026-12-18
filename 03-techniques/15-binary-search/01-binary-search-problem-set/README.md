@@ -2,8 +2,8 @@
 
 Accepted solutions from the Binary Search practice contest on VJudge: 36 problems.
 
-| No. | Judge | Problem | Solution |
-|---|---|---|---|
+| **No.** | **Judge** | **Problem** | **Solution** |
+| ------- | --------- | ----------- | ------------ |
 | 01 | HackerRank | Binary Search - Basic | [01. HR Binary Search - Basic.cpp](01.%20HR%20Binary%20Search%20-%20Basic.cpp) |
 | 02 | Codeforces | Queries about less or equal elements | [02. CF Queries about less or equal elements.cpp](02.%20CF%20Queries%20about%20less%20or%20equal%20elements.cpp) |
 | 03 | LightOJ | Points in Segments | [03. LOJ Points in Segments.cpp](03.%20LOJ%20Points%20in%20Segments.cpp) |

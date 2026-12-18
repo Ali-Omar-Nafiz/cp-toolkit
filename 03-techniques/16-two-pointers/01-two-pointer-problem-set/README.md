@@ -2,8 +2,8 @@
 
 Accepted solutions from the Two Pointer practice contest on VJudge: 10 problems.
 
-| No. | Judge | Problem | Solution |
-|---|---|---|---|
+| **No.** | **Judge** | **Problem** | **Solution** |
+| ------- | --------- | ----------- | ------------ |
 | 01 | CSES | Sum of Two Values | [01. CSES Sum of Two Values.cpp](01.%20CSES%20Sum%20of%20Two%20Values.cpp) |
 | 02 | CSES | Subarray Sums I | [02. CSES Subarray Sums I.cpp](02.%20CSES%20Subarray%20Sums%20I.cpp) |
 | 03 | CSES | Sum of Three Values | [03. CSES Sum of Three Values.cpp](03.%20CSES%20Sum%20of%20Three%20Values.cpp) |

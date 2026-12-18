@@ -2,8 +2,8 @@
 
 Accepted solutions from the String practice contest on VJudge: 20 problems.
 
-| No. | Judge | Problem | Solution |
-|---|---|---|---|
+| **No.** | **Judge** | **Problem** | **Solution** |
+| ------- | --------- | ----------- | ------------ |
 | 01 | AtCoder | Sequence of Strings | [01. AC Sequence of Strings.cpp](01.%20AC%20Sequence%20of%20Strings.cpp) |
 | 02 | AtCoder | Cat | [02. AC Cat.cpp](02.%20AC%20Cat.cpp) |
 | 03 | Codeforces | Petya and Strings | [03. CF Petya and Strings.cpp](03.%20CF%20Petya%20and%20Strings.cpp) |

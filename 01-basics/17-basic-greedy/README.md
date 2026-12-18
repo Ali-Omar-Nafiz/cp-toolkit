@@ -10,7 +10,7 @@ Code for this topic: 1 file in this folder.
 
 | No. | File |
 |---|---|
-| 01 | [Greedy.cpp](01.%20Greedy.cpp) |
+| 01 | [01. Greedy.cpp](01.%20Greedy.cpp) |
 
 ## Practice problems
 
@@ -18,4 +18,4 @@ Accepted solutions from VJudge practice contests on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-greedy-problem-set](01-greedy-problem-set/) | Greedy | 4 |
+| [01-greedy-problem-set](01-greedy-problem-set/) | Greedy | 9 |

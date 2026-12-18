@@ -2,8 +2,8 @@
 
 Accepted solutions from the Bitmasking and Bit Manipulation practice contest on VJudge: 10 problems.
 
-| No. | Judge | Problem | Solution |
-|---|---|---|---|
+| **No.** | **Judge** | **Problem** | **Solution** |
+| ------- | --------- | ----------- | ------------ |
 | 01 | Codeforces | Odd One Out | [01. CF Odd One Out.cpp](01.%20CF%20Odd%20One%20Out.cpp) |
 | 02 | Codeforces | Min Or Sum | [02. CF Min Or Sum.cpp](02.%20CF%20Min%20Or%20Sum.cpp) |
 | 03 | Codeforces | MEXor Mixup | [03. CF MEXor Mixup.cpp](03.%20CF%20MEXor%20Mixup.cpp) |
