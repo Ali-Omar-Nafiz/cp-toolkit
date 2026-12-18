@@ -2,8 +2,8 @@
 
 Accepted solutions from the Dijkstra practice contest on VJudge: 30 problems.
 
-| No. | Judge | Problem | Solution |
-|---|---|---|---|
+| **No.** | **Judge** | **Problem** | **Solution** |
+| ------- | --------- | ----------- | ------------ |
 | 01 | CSES | Shortest Routes I | [01. CSES Shortest Routes I.cpp](01.%20CSES%20Shortest%20Routes%20I.cpp) |
 | 02 | Toph | Fortis Fortuna Adiuvat | [02. Toph Fortis Fortuna Adiuvat.cpp](02.%20Toph%20Fortis%20Fortuna%20Adiuvat.cpp) |
 | 03 | OpenJ_Bailian | Heavy Transportation | [03. OpenJ_Bailia Heavy Transportation.cpp](03.%20OpenJ_Bailia%20Heavy%20Transportation.cpp) |

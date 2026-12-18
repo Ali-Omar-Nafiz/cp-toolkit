@@ -2,8 +2,8 @@
 
 Accepted solutions from the Prefix Sum and Contribution Technique practice contest on VJudge: 10 problems.
 
-| No. | Judge | Problem | Solution |
-|---|---|---|---|
+| **No.** | **Judge** | **Problem** | **Solution** |
+| ------- | --------- | ----------- | ------------ |
 | 01 | Codeforces | B | [01. CF B.cpp](01.%20CF%20B.cpp) |
 | 02 | Codeforces | C | [02. CF C.cpp](02.%20CF%20C.cpp) |
 | 03 | Codeforces | D | [03. CF D.cpp](03.%20CF%20D.cpp) |

@@ -2,8 +2,8 @@
 
 Accepted solutions from the Sliding Window practice contest on VJudge: 10 problems.
 
-| No. | Judge | Problem | Solution |
-|---|---|---|---|
+| **No.** | **Judge** | **Problem** | **Solution** |
+| ------- | --------- | ----------- | ------------ |
 | 01 | CSES | Playlist | [01. CSES Playlist.cpp](01.%20CSES%20Playlist.cpp) |
 | 02 | CSES | Distinct Values Subarrays II | [02. CSES Distinct Values Subarrays II.cpp](02.%20CSES%20Distinct%20Values%20Subarrays%20II.cpp) |
 | 03 | Aizu (AOJ) | The Smallest Window II | [03. AOJ The Smallest Window II.cpp](03.%20AOJ%20The%20Smallest%20Window%20II.cpp) |

@@ -2,8 +2,8 @@
 
 Accepted solutions from the Stack, Queue and Dequeue practice contest on VJudge: 15 problems.
 
-| No. | Judge | Problem | Solution |
-|---|---|---|---|
+| **No.** | **Judge** | **Problem** | **Solution** |
+| ------- | --------- | ----------- | ------------ |
 | 01 | HackerRank | Stacks Balanced Brackets | [01. HR Stacks Balanced Brackets.cpp](01.%20HR%20Stacks%20Balanced%20Brackets.cpp) |
 | 02 | Codeforces | Plug-in | [02. CF Plug-in.cpp](02.%20CF%20Plug-in.cpp) |
 | 03 | SGU | Text Editor | [03. SGU Text Editor.cpp](03.%20SGU%20Text%20Editor.cpp) |

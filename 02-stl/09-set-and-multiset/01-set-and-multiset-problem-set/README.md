@@ -2,8 +2,8 @@
 
 Accepted solutions from the Set & Multiset practice contest on VJudge: 20 problems.
 
-| No. | Judge | Problem | Solution |
-|---|---|---|---|
+| **No.** | **Judge** | **Problem** | **Solution** |
+| ------- | --------- | ----------- | ------------ |
 | 01 | HDU | {A} + {B} | [01. HDU {A} + {B}.cpp](01.%20HDU%20%7BA%7D%20%2B%20%7BB%7D.cpp) |
 | 02 | HackerRank | Sets-STL | [02. HR Sets-STL.cpp](02.%20HR%20Sets-STL.cpp) |
 | 03 | Eolymp | Different-different | [03. Eolymp Different-different.cpp](03.%20Eolymp%20Different-different.cpp) |

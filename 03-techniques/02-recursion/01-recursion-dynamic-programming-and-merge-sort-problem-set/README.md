@@ -2,8 +2,8 @@
 
 Accepted solutions from the Recursion, Dynamic Programming and Merge Sort practice contest on VJudge: 14 problems.
 
-| No. | Judge | Problem | Solution |
-|---|---|---|---|
+| **No.** | **Judge** | **Problem** | **Solution** |
+| ------- | --------- | ----------- | ------------ |
 | 01 | CSES | Weird Algorithm | [01. CSES Weird Algorithm.cpp](01.%20CSES%20Weird%20Algorithm.cpp) |
 | 02 | Timus (URAL) | Stone Pile | [02. URAL Stone Pile.cpp](02.%20URAL%20Stone%20Pile.cpp) |
 | 03 | SPOJ | Truckloads | [03. SPOJ Truckloads.cpp](03.%20SPOJ%20Truckloads.cpp) |

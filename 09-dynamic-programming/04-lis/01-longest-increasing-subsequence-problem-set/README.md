@@ -2,8 +2,8 @@
 
 Accepted solutions from the Longest Increasing Subsequence practice contest on VJudge: 19 problems.
 
-| No. | Judge | Problem | Solution |
-|---|---|---|---|
+| **No.** | **Judge** | **Problem** | **Solution** |
+| ------- | --------- | ----------- | ------------ |
 | 01 | CSES | Increasing Subsequence | [01. CSES Increasing Subsequence.cpp](01.%20CSES%20Increasing%20Subsequence.cpp) |
 | 02 | AtCoder | LIS | [02. AC LIS.cpp](02.%20AC%20LIS.cpp) |
 | 03 | AtCoder | Sequence Decomposing | [03. AC Sequence Decomposing.cpp](03.%20AC%20Sequence%20Decomposing.cpp) |

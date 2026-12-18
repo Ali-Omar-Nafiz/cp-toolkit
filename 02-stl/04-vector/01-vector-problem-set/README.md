@@ -2,8 +2,8 @@
 
 Accepted solutions from the Vector practice contest on VJudge: 20 problems.
 
-| No. | Judge | Problem | Solution |
-|---|---|---|---|
+| **No.** | **Judge** | **Problem** | **Solution** |
+| ------- | --------- | ----------- | ------------ |
 | 01 | AtCoder | Tetrahedral Number | [01. AC Tetrahedral Number.cpp](01.%20AC%20Tetrahedral%20Number.cpp) |
 | 02 | HackerRank | Arrays Introduction | [02. HR Arrays Introduction.cpp](02.%20HR%20Arrays%20Introduction.cpp) |
 | 03 | HackerRank | Vector-Sort | [03. HR Vector-Sort.cpp](03.%20HR%20Vector-Sort.cpp) |

@@ -2,8 +2,8 @@
 
 Accepted solutions from the Pair practice contest on VJudge: 10 problems.
 
-| No. | Judge | Problem | Solution |
-|---|---|---|---|
+| **No.** | **Judge** | **Problem** | **Solution** |
+| ------- | --------- | ----------- | ------------ |
 | 01 | CodeChef | Oneful Pairs | [01. CC Oneful Pairs.cpp](01.%20CC%20Oneful%20Pairs.cpp) |
 | 02 | Codeforces | Alice's Adventures in ''Chess'' | [02. CF Alice's Adventures in ''Chess''.cpp](02.%20CF%20Alice%27s%20Adventures%20in%20%27%27Chess%27%27.cpp) |
 | 03 | Codeforces | Indian Summer | [03. CF Indian Summer.cpp](03.%20CF%20Indian%20Summer.cpp) |

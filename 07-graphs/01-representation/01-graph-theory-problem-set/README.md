@@ -2,9 +2,9 @@
 
 Accepted solutions from the Graph Theory practice contest on VJudge: 30 problems.
 
-| No. | Judge | Problem | Solution |
-|---|---|---|---|
-| 01 | Unknown judge | untitled | [01. OJ untitled.cpp](01.%20OJ%20untitled.cpp) |
+| **No.** | **Judge** | **Problem** | **Solution** |
+| ------- | --------- | ----------- | ------------ |
+| 01 | Codeforces Gym | untitled | [01. Gym untitled.cpp](01.%20Gym%20untitled.cpp) |
 | 02 | CSES | Labyrinth | [02. CSES Labyrinth.cpp](02.%20CSES%20Labyrinth.cpp) |
 | 03 | CSES | Message Route | [03. CSES Message Route.cpp](03.%20CSES%20Message%20Route.cpp) |
 | 04 | Codeforces | Two Buttons | [04. CF Two Buttons.cpp](04.%20CF%20Two%20Buttons.cpp) |

@@ -2,8 +2,8 @@
 
 Accepted solutions from the Disjoint Set Union (DSU) practice contest on VJudge: 5 problems.
 
-| No. | Judge | Problem | Solution |
-|---|---|---|---|
+| **No.** | **Judge** | **Problem** | **Solution** |
+| ------- | --------- | ----------- | ------------ |
 | 01 | Toph | Unbelievable Array | [01. Toph Unbelievable Array.cpp](01.%20Toph%20Unbelievable%20Array.cpp) |
 | 02 | CSES | Road Construction | [02. CSES Road Construction.cpp](02.%20CSES%20Road%20Construction.cpp) |
 | 03 | SPOJ | Consecutive Letters | [03. SPOJ Consecutive Letters.cpp](03.%20SPOJ%20Consecutive%20Letters.cpp) |

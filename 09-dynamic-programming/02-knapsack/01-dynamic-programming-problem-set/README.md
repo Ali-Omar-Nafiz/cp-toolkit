@@ -2,8 +2,8 @@
 
 Accepted solutions from the Dynamic Programming practice contest on VJudge: 10 problems.
 
-| No. | Judge | Problem | Solution |
-|---|---|---|---|
+| **No.** | **Judge** | **Problem** | **Solution** |
+| ------- | --------- | ----------- | ------------ |
 | 01 | AtCoder | Knapsack 1 | [01. AC Knapsack 1.cpp](01.%20AC%20Knapsack%201.cpp) |
 | 02 | CSES | Minimizing Coins | [02. CSES Minimizing Coins.cpp](02.%20CSES%20Minimizing%20Coins.cpp) |
 | 03 | CSES | Coin Combinations I | [03. CSES Coin Combinations I.cpp](03.%20CSES%20Coin%20Combinations%20I.cpp) |

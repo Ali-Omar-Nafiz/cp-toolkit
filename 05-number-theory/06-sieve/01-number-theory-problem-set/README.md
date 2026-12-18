@@ -4,8 +4,8 @@ Accepted solutions from the Number Theory practice contest on VJudge: 41 problem
 
 This set merges two versions of the same contest. Problems solved in both are listed once.
 
-| No. | Judge | Problem | Solution |
-|---|---|---|---|
+| **No.** | **Judge** | **Problem** | **Solution** |
+| ------- | --------- | ----------- | ------------ |
 | 01 | CSES | Counting Divisors | [01. CSES Counting Divisors.cpp](01.%20CSES%20Counting%20Divisors.cpp) |
 | 02 | CSES | Common Divisors | [02. CSES Common Divisors.cpp](02.%20CSES%20Common%20Divisors.cpp) |
 | 03 | CSES | Exponentiation | [03. CSES Exponentiation.cpp](03.%20CSES%20Exponentiation.cpp) |

@@ -2,8 +2,8 @@
 
 Accepted solutions from the Map practice contest on VJudge: 20 problems.
 
-| No. | Judge | Problem | Solution |
-|---|---|---|---|
+| **No.** | **Judge** | **Problem** | **Solution** |
+| ------- | --------- | ----------- | ------------ |
 | 01 | HackerRank | Maps-STL | [01. HR Maps-STL.cpp](01.%20HR%20Maps-STL.cpp) |
 | 02 | AtCoder | Fifty-Fifty | [02. AC Fifty-Fifty.cpp](02.%20AC%20Fifty-Fifty.cpp) |
 | 03 | Codeforces | Tom Riddle's Diary | [03. CF Tom Riddle's Diary.cpp](03.%20CF%20Tom%20Riddle%27s%20Diary.cpp) |

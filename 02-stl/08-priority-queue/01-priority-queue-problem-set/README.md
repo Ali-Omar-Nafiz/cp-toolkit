@@ -2,8 +2,8 @@
 
 Accepted solutions from the Priority Queue practice contest on VJudge: 10 problems.
 
-| No. | Judge | Problem | Solution |
-|---|---|---|---|
+| **No.** | **Judge** | **Problem** | **Solution** |
+| ------- | --------- | ----------- | ------------ |
 | 01 | SPOJ | Reduce the array | [01. SPOJ Reduce the array.cpp](01.%20SPOJ%20Reduce%20the%20array.cpp) |
 | 02 | CodeChef | 8 Use Priority Queue Please | [02. CC 8 Use Priority Queue Please.cpp](02.%20CC%208%20Use%20Priority%20Queue%20Please.cpp) |
 | 03 | AtCoder | Prefix K-th Max | [03. AC Prefix K-th Max.cpp](03.%20AC%20Prefix%20K-th%20Max.cpp) |
