@@ -43,3 +43,11 @@ Code for this topic: 33 files in this folder.
 | 31 | [Series 1 + 12 + 123 + ... Print and Sum.cpp](31.%20Series%201%20%2B%2012%20%2B%20123%20%2B%20...%20Print%20and%20Sum.cpp) |
 | 32 | [Usage of goto.cpp](32.%20Usage%20of%20goto.cpp) |
 | 33 | [Print All ASCII Characters.cpp](33.%20Print%20All%20ASCII%20Characters.cpp) |
+
+## Practice problems
+
+Solutions from the Phase 1 bootcamp contests on this topic.
+
+| Folder | Problem set | Solutions |
+|---|---|---|
+| [01-loops](01-loops/) | Loops | 11 |

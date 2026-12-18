@@ -42,3 +42,11 @@ Code for this topic: 32 files in this folder.
 | 30 | [Factorial Function.cpp](30.%20Factorial%20Function.cpp) |  |
 | 31 | [Search Text in a String.cpp](31.%20Search%20Text%20in%20a%20String.cpp) |  |
 | 32 | [Passing Arrays to Functions Academic.cpp](32.%20Passing%20Arrays%20to%20Functions%20Academic.cpp) | University coursework |
+
+## Practice problems
+
+Solutions from the Phase 1 bootcamp contests on this topic.
+
+| Folder | Problem set | Solutions |
+|---|---|---|
+| [01-functions](01-functions/) | Functions | 10 |

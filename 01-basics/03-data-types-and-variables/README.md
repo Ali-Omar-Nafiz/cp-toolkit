@@ -11,3 +11,11 @@ Code for this topic: 1 file in this folder.
 | No. | File |
 |---|---|
 | 01 | [Data types and variables.cpp](01.%20Data%20types%20and%20variables.cpp) |
+
+## Practice problems
+
+Solutions from the Phase 1 bootcamp contests on this topic.
+
+| Folder | Problem set | Solutions |
+|---|---|---|
+| [01-data-types-and-input](01-data-types-and-input/) | Data Types and Input | 5 |

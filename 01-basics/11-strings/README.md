@@ -34,3 +34,11 @@ Code for this topic: 24 files in this folder.
 | 22 | [Remove Duplicate Characters and Check Palindrome.cpp](22.%20Remove%20Duplicate%20Characters%20and%20Check%20Palindrome.cpp) |
 | 23 | [Count Vowels and Consonants with Functions.cpp](23.%20Count%20Vowels%20and%20Consonants%20with%20Functions.cpp) |
 | 24 | [String Encoder.cpp](24.%20String%20Encoder.cpp) |
+
+## Practice problems
+
+Solutions from the Phase 1 bootcamp contests on this topic.
+
+| Folder | Problem set | Solutions |
+|---|---|---|
+| [01-strings](01-strings/) | Strings | 6 |

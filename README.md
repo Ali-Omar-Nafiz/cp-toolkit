@@ -386,10 +386,18 @@ Pick any topic when you need it.
 
 ## Topic-wise problems
 
-Accepted solutions from VJudge practice contests, kept inside the topic folder they belong to. Use them after you finish a topic in the roadmap. There are 31 problem sets with 449 solutions. Contests that cover several topics are stored with the first topic and linked from the others. The script that collected them is in [14-resources](14-resources/03-vjudge-export-script/).
+Accepted solutions from VJudge practice contests, kept inside the topic folder they belong to. Use them after you finish a topic in the roadmap. There are 39 problem sets with 509 solutions. Contests that cover several topics are stored with the first topic and linked from the others. The Phase 1 bootcamp contests are the exception: they were rewritten in the toolkit style and divided problem by problem into the topic folders they belong to (Data Types, Operators, Conditional Statements, Loops, Functions, Arrays, 2D Arrays and Strings). The script that collected them is in [14-resources](14-resources/03-vjudge-export-script/).
 
 | Topic folder | Problem set | Solutions |
 |---|---|---|
+| [01-basics/03-data-types-and-variables](01-basics/03-data-types-and-variables/) | [Data Types and Input](01-basics/03-data-types-and-variables/01-data-types-and-input/) | 5 |
+| [01-basics/04-operators](01-basics/04-operators/) | [Operators](01-basics/04-operators/01-operators/) | 4 |
+| [01-basics/05-conditional-statement](01-basics/05-conditional-statement/) | [Conditional Statements](01-basics/05-conditional-statement/01-conditional-statements/) | 10 |
+| [01-basics/06-loops](01-basics/06-loops/) | [Loops](01-basics/06-loops/01-loops/) | 11 |
+| [01-basics/08-functions](01-basics/08-functions/) | [Functions](01-basics/08-functions/01-functions/) | 10 |
+| [01-basics/09-arrays](01-basics/09-arrays/) | [Arrays](01-basics/09-arrays/01-arrays/) | 8 |
+| [01-basics/10-2d-arrays](01-basics/10-2d-arrays/) | [2D Arrays](01-basics/10-2d-arrays/01-2d-arrays/) | 6 |
+| [01-basics/11-strings](01-basics/11-strings/) | [Strings](01-basics/11-strings/01-strings/) | 6 |
 | [01-basics/17-basic-greedy](01-basics/17-basic-greedy/) | [Greedy](01-basics/17-basic-greedy/01-greedy/) | 4 |
 | [01-basics/18-basic-constructive](01-basics/18-basic-constructive/) | [Constructive Algorithm](01-basics/18-basic-constructive/01-constructive-algorithm/) | 4 |
 | [01-basics/19-brute-force](01-basics/19-brute-force/) | [Bruteforce](01-basics/19-brute-force/01-bruteforce/) | 9 |

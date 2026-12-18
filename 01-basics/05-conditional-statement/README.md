@@ -41,3 +41,11 @@ Code for this topic: 31 files in this folder.
 | 29 | [Prime Number Check (small numbers).cpp](29.%20Prime%20Number%20Check%20%28small%20numbers%29.cpp) |
 | 30 | [Ternary Operator.cpp](30.%20Ternary%20Operator.cpp) |
 | 31 | [Guessing Game 2.cpp](31.%20Guessing%20Game%202.cpp) |
+
+## Practice problems
+
+Solutions from the Phase 1 bootcamp contests on this topic.
+
+| Folder | Problem set | Solutions |
+|---|---|---|
+| [01-conditional-statements](01-conditional-statements/) | Conditional Statements | 10 |
