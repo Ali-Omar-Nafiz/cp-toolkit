@@ -1,6 +1,6 @@
 # Longest Common Subsequence (LCS)
 
-Accepted solutions from the Longest Common Subsequence (LCS) practice contest on VJudge: 10 problems.
+Accepted solutions for the Longest Common Subsequence (LCS) problem set: 10 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |

@@ -1,6 +1,6 @@
 # Policy-Based Data Structure
 
-Accepted solutions from the Policy-Based Data Structure practice contest on VJudge: 10 problems.
+Accepted solutions for the Policy-Based Data Structure problem set: 10 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |

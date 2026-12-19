@@ -1,6 +1,6 @@
 # Dynamic Programming
 
-Accepted solutions from the Dynamic Programming practice contest on VJudge: 10 problems.
+Accepted solutions for the Dynamic Programming problem set: 10 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |

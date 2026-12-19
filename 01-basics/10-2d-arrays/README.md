@@ -26,8 +26,8 @@ Code for this topic: 16 files in this folder.
 
 ## Practice problems
 
-Solutions from the Phase 1 bootcamp contests on this topic.
+Accepted solutions for practice problems on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-2d-arrays-problem-set](01-2d-arrays-problem-set/) | 2D Arrays | 9 |
+| [01-2d-arrays-problem-set](01-2d-arrays-problem-set/) | 2D Arrays | 13 |

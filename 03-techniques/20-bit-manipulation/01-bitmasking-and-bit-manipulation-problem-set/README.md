@@ -1,6 +1,6 @@
 # Bitmasking and Bit Manipulation
 
-Accepted solutions from the Bitmasking and Bit Manipulation practice contest on VJudge: 10 problems.
+Accepted solutions for the Bitmasking and Bit Manipulation problem set: 10 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |

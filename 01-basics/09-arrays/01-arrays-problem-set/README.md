@@ -1,6 +1,6 @@
 # Arrays
 
-Solutions in this problem set: 13 problems.
+Solutions in this problem set: 22 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |
@@ -17,5 +17,14 @@ Solutions in this problem set: 13 problems.
 | 11 | Codeforces | Next Round | [11. CF Next Round.cpp](11.%20CF%20Next%20Round.cpp) |
 | 12 | Codeforces | Drinks | [12. CF Drinks.cpp](12.%20CF%20Drinks.cpp) |
 | 13 | Codeforces | Cupboards | [13. CF Cupboards.cpp](13.%20CF%20Cupboards.cpp) |
+| 14 | AtCoder | Job Interview | [14. AC Job Interview.cpp](14.%20AC%20Job%20Interview.cpp) |
+| 15 | AtCoder | Double Click | [15. AC Double Click.cpp](15.%20AC%20Double%20Click.cpp) |
+| 16 | AtCoder | New Scheme | [16. AC New Scheme.cpp](16.%20AC%20New%20Scheme.cpp) |
+| 17 | AtCoder | Climbing Takahashi | [17. AC Climbing Takahashi.cpp](17.%20AC%20Climbing%20Takahashi.cpp) |
+| 18 | AtCoder | Range Swap | [18. AC Range Swap.cpp](18.%20AC%20Range%20Swap.cpp) |
+| 19 | AtCoder | 11/11 | [19. AC 11 11.cpp](19.%20AC%2011%2011.cpp) |
+| 20 | AtCoder | Who is missing? | [20. AC Who is missing.cpp](20.%20AC%20Who%20is%20missing.cpp) |
+| 21 | CSES | Missing Number | [21. CSES Missing Number.cpp](21.%20CSES%20Missing%20Number.cpp) |
+| 22 | Codeforces | Good Kid | [22. CF Good Kid.cpp](22.%20CF%20Good%20Kid.cpp) |
 
 [Back to the topic](../README.md)

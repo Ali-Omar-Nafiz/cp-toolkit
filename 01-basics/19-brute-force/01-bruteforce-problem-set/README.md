@@ -1,6 +1,6 @@
 # Brute Force
 
-Solutions in this problem set: 21 problems.
+Solutions in this problem set: 22 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |
@@ -25,5 +25,6 @@ Solutions in this problem set: 21 problems.
 | 19 | Codeforces | Dr. TC | [19. CF Dr. TC.cpp](19.%20CF%20Dr.%20TC.cpp) |
 | 20 | Codeforces | Square Year | [20. CF Square Year.cpp](20.%20CF%20Square%20Year.cpp) |
 | 21 | Codeforces | Only One Digit | [21. CF Only One Digit.cpp](21.%20CF%20Only%20One%20Digit.cpp) |
+| 22 | Codeforces | osu!mania | [22. CF osu!mania.cpp](22.%20CF%20osu%21mania.cpp) |
 
 [Back to the topic](../README.md)

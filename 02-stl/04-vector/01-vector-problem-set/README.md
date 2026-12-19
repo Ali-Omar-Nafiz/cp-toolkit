@@ -1,6 +1,6 @@
 # Vector
 
-Accepted solutions from the Vector practice contest on VJudge: 20 problems.
+Accepted solutions for the Vector problem set: 20 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |

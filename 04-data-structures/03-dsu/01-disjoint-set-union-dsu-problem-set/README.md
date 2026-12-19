@@ -1,6 +1,6 @@
 # Disjoint Set Union (DSU)
 
-Accepted solutions from the Disjoint Set Union (DSU) practice contest on VJudge: 5 problems.
+Accepted solutions for the Disjoint Set Union (DSU) problem set: 5 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |

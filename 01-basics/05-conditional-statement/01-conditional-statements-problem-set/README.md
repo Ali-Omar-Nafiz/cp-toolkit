@@ -1,6 +1,6 @@
 # Conditional Statements
 
-Solutions in this problem set: 22 problems.
+Solutions in this problem set: 36 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |
@@ -26,5 +26,19 @@ Solutions in this problem set: 22 problems.
 | 20 | Codeforces Gym | S. Interval | [20. Gym S. Interval.cpp](20.%20Gym%20S.%20Interval.cpp) |
 | 21 | Codeforces Gym | T. Sort Numbers | [21. Gym T. Sort Numbers.cpp](21.%20Gym%20T.%20Sort%20Numbers.cpp) |
 | 22 | Codeforces Gym | V. Comparison | [22. Gym V. Comparison.cpp](22.%20Gym%20V.%20Comparison.cpp) |
+| 23 | CodeChef | Thala For A Reason | [23. CC Thala For A Reason.cpp](23.%20CC%20Thala%20For%20A%20Reason.cpp) |
+| 24 | CodeChef | 404 Not Found | [24. CC 404 Not Found.cpp](24.%20CC%20404%20Not%20Found.cpp) |
+| 25 | CodeChef | Minimum Wage | [25. CC Minimum Wage.cpp](25.%20CC%20Minimum%20Wage.cpp) |
+| 26 | CodeChef | Water Park | [26. CC Water Park.cpp](26.%20CC%20Water%20Park.cpp) |
+| 27 | CodeChef | Cricket World Cup Qualifier | [27. CC Cricket World Cup Qualifier.cpp](27.%20CC%20Cricket%20World%20Cup%20Qualifier.cpp) |
+| 28 | CodeChef | Rivalry | [28. CC Rivalry.cpp](28.%20CC%20Rivalry.cpp) |
+| 29 | CodeChef | Fan Poll | [29. CC Fan Poll.cpp](29.%20CC%20Fan%20Poll.cpp) |
+| 30 | CodeChef | October Marathon | [30. CC October Marathon.cpp](30.%20CC%20October%20Marathon.cpp) |
+| 31 | CodeChef | Sports Section | [31. CC Sports Section.cpp](31.%20CC%20Sports%20Section.cpp) |
+| 32 | CodeChef | Air Quality Index | [32. CC Air Quality Index.cpp](32.%20CC%20Air%20Quality%20Index.cpp) |
+| 33 | CodeChef | All New CodeChef | [33. CC All New CodeChef.cpp](33.%20CC%20All%20New%20CodeChef.cpp) |
+| 34 | CodeChef | Puzzle Hunt | [34. CC Puzzle Hunt.cpp](34.%20CC%20Puzzle%20Hunt.cpp) |
+| 35 | CodeChef | Messi vs Ronaldo | [35. CC Messi vs Ronaldo.cpp](35.%20CC%20Messi%20vs%20Ronaldo.cpp) |
+| 36 | CodeChef | Oneful Pairs | [36. CC Oneful Pairs.cpp](36.%20CC%20Oneful%20Pairs.cpp) |
 
 [Back to the topic](../README.md)

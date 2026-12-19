@@ -45,7 +45,7 @@ Code for this topic: 32 files in this folder.
 
 ## Practice problems
 
-Solutions from the Phase 1 bootcamp contests on this topic.
+Accepted solutions for practice problems on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|

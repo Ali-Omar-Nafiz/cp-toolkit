@@ -43,7 +43,7 @@ One path, top to bottom. Every topic appears once.
 - Solve about 10 problems on each topic before moving on.
 - Skip what you already know.
 - ✅ means the repo has related code. ⬜ means code is not added yet.
-- **No.** is the topic number in the [learning resource](https://youkn0wwho.academy/topic-list). **Academic** means the code was added from university coursework (DSA I and DSA II labs, and the SPL C lab rewritten in C++). Files from that coursework end with `Academic` in the file name.
+- **No.** is the topic number in the [learning resource](https://youkn0wwho.academy/topic-list). **Academic** marks classic textbook-style exercises (programming, data structures and algorithms labs). Files of this kind end with `Academic` in the file name.
 <a id="part-1"></a>
 ### Part 1: Foundations
  
@@ -386,21 +386,21 @@ Pick any topic when you need it.
 
 ## Topic-wise problems
 
-Accepted solutions from VJudge practice contests, kept inside the topic folder they belong to. Use them after you finish a topic in the roadmap. There are 39 problem sets with 582 solutions. Contests that cover several topics are stored with the first topic and linked from the others. The Phase 1 bootcamp contests are the exception: they were rewritten in the toolkit style and divided problem by problem into the topic folders they belong to (Data Types, Operators, Conditional Statements, Loops, Functions, Arrays, 2D Arrays and Strings).
+Practice problems with accepted solutions, kept inside the topic folder they belong to. Use them after you finish a topic in the roadmap. There are 39 problem sets with 668 solutions. Contests that cover several topics are stored with the first topic and linked from the others.
 
 | Topic folder | Problem set | Solutions |
 |---|---|---|
-| [01-basics/03-data-types-and-variables](01-basics/03-data-types-and-variables/) | [Data Types and Input](01-basics/03-data-types-and-variables/01-data-types-and-input-problem-set/) | 10 |
-| [01-basics/04-operators](01-basics/04-operators/) | [Operators](01-basics/04-operators/01-operators-problem-set/) | 19 |
-| [01-basics/05-conditional-statement](01-basics/05-conditional-statement/) | [Conditional Statements](01-basics/05-conditional-statement/01-conditional-statements-problem-set/) | 22 |
-| [01-basics/06-loops](01-basics/06-loops/) | [Loops](01-basics/06-loops/01-loops-problem-set/) | 21 |
+| [01-basics/03-data-types-and-variables](01-basics/03-data-types-and-variables/) | [Data Types and Input](01-basics/03-data-types-and-variables/01-data-types-and-input-problem-set/) | 19 |
+| [01-basics/04-operators](01-basics/04-operators/) | [Operators](01-basics/04-operators/01-operators-problem-set/) | 22 |
+| [01-basics/05-conditional-statement](01-basics/05-conditional-statement/) | [Conditional Statements](01-basics/05-conditional-statement/01-conditional-statements-problem-set/) | 36 |
+| [01-basics/06-loops](01-basics/06-loops/) | [Loops](01-basics/06-loops/01-loops-problem-set/) | 42 |
 | [01-basics/08-functions](01-basics/08-functions/) | [Functions](01-basics/08-functions/01-functions-problem-set/) | 14 |
-| [01-basics/09-arrays](01-basics/09-arrays/) | [Arrays](01-basics/09-arrays/01-arrays-problem-set/) | 13 |
-| [01-basics/10-2d-arrays](01-basics/10-2d-arrays/) | [2D Arrays](01-basics/10-2d-arrays/01-2d-arrays-problem-set/) | 9 |
-| [01-basics/11-strings](01-basics/11-strings/) | [Strings](01-basics/11-strings/01-strings-problem-set/) | 28 |
+| [01-basics/09-arrays](01-basics/09-arrays/) | [Arrays](01-basics/09-arrays/01-arrays-problem-set/) | 22 |
+| [01-basics/10-2d-arrays](01-basics/10-2d-arrays/) | [2D Arrays](01-basics/10-2d-arrays/01-2d-arrays-problem-set/) | 13 |
+| [01-basics/11-strings](01-basics/11-strings/) | [Strings](01-basics/11-strings/01-strings-problem-set/) | 50 |
 | [01-basics/17-basic-greedy](01-basics/17-basic-greedy/) | [Greedy](01-basics/17-basic-greedy/01-greedy-problem-set/) | 9 |
-| [01-basics/18-basic-constructive](01-basics/18-basic-constructive/) | [Constructive Algorithm](01-basics/18-basic-constructive/01-constructive-algorithm-problem-set/) | 6 |
-| [01-basics/19-brute-force](01-basics/19-brute-force/) | [Brute Force](01-basics/19-brute-force/01-bruteforce-problem-set/) | 21 |
+| [01-basics/18-basic-constructive](01-basics/18-basic-constructive/) | [Constructive Algorithm](01-basics/18-basic-constructive/01-constructive-algorithm-problem-set/) | 9 |
+| [01-basics/19-brute-force](01-basics/19-brute-force/) | [Brute Force](01-basics/19-brute-force/01-bruteforce-problem-set/) | 22 |
 | [02-stl/02-pair-and-map](02-stl/02-pair-and-map/) | [Map](02-stl/02-pair-and-map/01-map-problem-set/) | 20 |
 | [02-stl/02-pair-and-map](02-stl/02-pair-and-map/) | [Pair](02-stl/02-pair-and-map/02-pair-problem-set/) | 10 |
 | [02-stl/04-vector](02-stl/04-vector/) | [Vector](02-stl/04-vector/01-vector-problem-set/) | 20 |

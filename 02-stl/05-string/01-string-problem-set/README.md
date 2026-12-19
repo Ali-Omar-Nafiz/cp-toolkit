@@ -1,6 +1,6 @@
 # String
 
-Accepted solutions from the String practice contest on VJudge: 20 problems.
+Accepted solutions for the String problem set: 20 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |

@@ -1,6 +1,6 @@
 # Pair
 
-Accepted solutions from the Pair practice contest on VJudge: 10 problems.
+Accepted solutions for the Pair problem set: 10 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |

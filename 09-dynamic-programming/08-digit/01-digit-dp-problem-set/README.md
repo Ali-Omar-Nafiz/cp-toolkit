@@ -1,6 +1,6 @@
 # Digit DP
 
-Accepted solutions from the Digit DP practice contest on VJudge: 3 problems.
+Accepted solutions for the Digit DP problem set: 3 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |

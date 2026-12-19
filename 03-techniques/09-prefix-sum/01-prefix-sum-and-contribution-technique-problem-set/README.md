@@ -1,6 +1,6 @@
 # Prefix Sum and Contribution Technique
 
-Accepted solutions from the Prefix Sum and Contribution Technique practice contest on VJudge: 10 problems.
+Accepted solutions for the Prefix Sum and Contribution Technique problem set: 10 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |

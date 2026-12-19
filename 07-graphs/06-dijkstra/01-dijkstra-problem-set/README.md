@@ -1,6 +1,6 @@
 # Dijkstra
 
-Accepted solutions from the Dijkstra practice contest on VJudge: 30 problems.
+Accepted solutions for the Dijkstra problem set: 30 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |

@@ -1,6 +1,6 @@
 # Bitmask DP
 
-Accepted solutions from the Bitmask DP practice contest on VJudge: 2 problems.
+Accepted solutions for the Bitmask DP problem set: 2 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |

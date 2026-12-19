@@ -11,7 +11,7 @@ Code for this topic: 1 file in this folder.
 
 ## Practice problems
 
-Accepted solutions from VJudge practice contests on this topic.
+Accepted solutions for practice problems on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|

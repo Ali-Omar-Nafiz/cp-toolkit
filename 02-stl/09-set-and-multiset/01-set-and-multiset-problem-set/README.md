@@ -1,6 +1,6 @@
 # Set & Multiset
 
-Accepted solutions from the Set & Multiset practice contest on VJudge: 20 problems.
+Accepted solutions for the Set & Multiset problem set: 20 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |

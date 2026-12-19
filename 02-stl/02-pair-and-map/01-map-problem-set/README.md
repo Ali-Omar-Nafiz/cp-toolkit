@@ -1,6 +1,6 @@
 # Map
 
-Accepted solutions from the Map practice contest on VJudge: 20 problems.
+Accepted solutions for the Map problem set: 20 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |

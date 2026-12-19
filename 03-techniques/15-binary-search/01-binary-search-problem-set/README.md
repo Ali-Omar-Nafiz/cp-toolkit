@@ -1,6 +1,6 @@
 # Binary Search
 
-Accepted solutions from the Binary Search practice contest on VJudge: 36 problems.
+Accepted solutions for the Binary Search problem set: 36 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |

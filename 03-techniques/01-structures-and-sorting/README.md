@@ -40,7 +40,7 @@ Code for this topic: 27 files in this folder.
 
 ## Practice problems
 
-Accepted solutions from VJudge practice contests on this topic.
+Accepted solutions for practice problems on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|

@@ -1,6 +1,6 @@
 # Strings
 
-Solutions in this problem set: 28 problems.
+Solutions in this problem set: 50 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |
@@ -32,5 +32,27 @@ Solutions in this problem set: 28 problems.
 | 26 | Codeforces Gym | J. Count Letters | [26. Gym J. Count Letters.cpp](26.%20Gym%20J.%20Count%20Letters.cpp) |
 | 27 | Codeforces Gym | K. I Love strings | [27. Gym K. I Love strings.cpp](27.%20Gym%20K.%20I%20Love%20strings.cpp) |
 | 28 | Codeforces Gym | L. The Brothers | [28. Gym L. The Brothers.cpp](28.%20Gym%20L.%20The%20Brothers.cpp) |
+| 29 | Codeforces | YES or YES | [29. CF YES or YES.cpp](29.%20CF%20YES%20or%20YES.cpp) |
+| 30 | AtCoder | 202 s 3 s | [30. AC 202 s 3 s.cpp](30.%20AC%20202%20s%203%20s.cpp) |
+| 31 | AtCoder | Spread | [31. AC Spread.cpp](31.%20AC%20Spread.cpp) |
+| 32 | Codeforces | Short Sort | [32. CF Short Sort.cpp](32.%20CF%20Short%20Sort.cpp) |
+| 33 | AtCoder | ab | [33. AC ab.cpp](33.%20AC%20ab.cpp) |
+| 34 | AtCoder | Takahashi san | [34. AC Takahashi san.cpp](34.%20AC%20Takahashi%20san.cpp) |
+| 35 | AtCoder | Weak Beats | [35. AC Weak Beats.cpp](35.%20AC%20Weak%20Beats.cpp) |
+| 36 | AtCoder | 321-like Checker | [36. AC 321-like Checker.cpp](36.%20AC%20321-like%20Checker.cpp) |
+| 37 | AtCoder | tcdr | [37. AC tcdr.cpp](37.%20AC%20tcdr.cpp) |
+| 38 | AtCoder | 3.14 | [38. AC 3.14.cpp](38.%20AC%203.14.cpp) |
+| 39 | AtCoder | First ABC | [39. AC First ABC.cpp](39.%20AC%20First%20ABC.cpp) |
+| 40 | AtCoder | Echo | [40. AC Echo.cpp](40.%20AC%20Echo.cpp) |
+| 41 | AtCoder | Similar String | [41. AC Similar String.cpp](41.%20AC%20Similar%20String.cpp) |
+| 42 | AtCoder | Overall Winner | [42. AC Overall Winner.cpp](42.%20AC%20Overall%20Winner.cpp) |
+| 43 | AtCoder | Treasure Chest | [43. AC Treasure Chest.cpp](43.%20AC%20Treasure%20Chest.cpp) |
+| 44 | AtCoder | Alternately | [44. AC Alternately.cpp](44.%20AC%20Alternately.cpp) |
+| 45 | AtCoder | flip | [45. AC flip.cpp](45.%20AC%20flip.cpp) |
+| 46 | CodeChef | Lucky Seven | [46. CC Lucky Seven.cpp](46.%20CC%20Lucky%20Seven.cpp) |
+| 47 | AtCoder | A Reverse | [47. AC A Reverse.cpp](47.%20AC%20A%20Reverse.cpp) |
+| 48 | Codeforces | 1D Eraser | [48. CF 1D Eraser.cpp](48.%20CF%201D%20Eraser.cpp) |
+| 49 | Codeforces | Lucky | [49. CF Lucky.cpp](49.%20CF%20Lucky.cpp) |
+| 50 | Codeforces | Problemsolving Log | [50. CF Problemsolving Log.cpp](50.%20CF%20Problemsolving%20Log.cpp) |
 
 [Back to the topic](../README.md)

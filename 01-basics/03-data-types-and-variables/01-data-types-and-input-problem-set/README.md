@@ -1,6 +1,6 @@
 # Data Types and Input
 
-Solutions in this problem set: 10 problems.
+Solutions in this problem set: 19 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |
@@ -14,5 +14,14 @@ Solutions in this problem set: 10 problems.
 | 08 | Codeforces Gym | E. Area of a Circle | [08. Gym E. Area of a Circle.cpp](08.%20Gym%20E.%20Area%20of%20a%20Circle.cpp) |
 | 09 | Codeforces Gym | R. Age in Days | [09. Gym R. Age in Days.cpp](09.%20Gym%20R.%20Age%20in%20Days.cpp) |
 | 10 | Codeforces Gym | U. Float or int | [10. Gym U. Float or int.cpp](10.%20Gym%20U.%20Float%20or%20int.cpp) |
+| 11 | CodeChef | Yearly Phone | [11. CC Yearly Phone.cpp](11.%20CC%20Yearly%20Phone.cpp) |
+| 12 | Timus (URAL) | A+B Problem | [12. URAL A+B Problem.cpp](12.%20URAL%20A%2BB%20Problem.cpp) |
+| 13 | CodeChef | Double Rent | [13. CC Double Rent.cpp](13.%20CC%20Double%20Rent.cpp) |
+| 14 | CodeChef | Clear Day | [14. CC Clear Day.cpp](14.%20CC%20Clear%20Day.cpp) |
+| 15 | CodeChef | Off By One | [15. CC Off By One.cpp](15.%20CC%20Off%20By%20One.cpp) |
+| 16 | CodeChef | Food Costs | [16. CC Food Costs.cpp](16.%20CC%20Food%20Costs.cpp) |
+| 17 | CodeChef | Bone Appetit | [17. CC Bone Appetit.cpp](17.%20CC%20Bone%20Appetit.cpp) |
+| 18 | CodeChef | CodeChef Learn Problem Solving | [18. CC CodeChef Learn Problem Solving.cpp](18.%20CC%20CodeChef%20Learn%20Problem%20Solving.cpp) |
+| 19 | CodeChef | Devouring Donuts | [19. CC Devouring Donuts.cpp](19.%20CC%20Devouring%20Donuts.cpp) |
 
 [Back to the topic](../README.md)

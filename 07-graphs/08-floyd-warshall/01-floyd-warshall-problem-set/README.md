@@ -1,6 +1,6 @@
 # Floyd Warshall
 
-Accepted solutions from the Floyd Warshall practice contest on VJudge: 10 problems.
+Accepted solutions for the Floyd Warshall problem set: 10 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |

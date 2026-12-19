@@ -1,6 +1,6 @@
 # Bellman Ford
 
-Accepted solutions from the Bellman Ford practice contest on VJudge: 8 problems.
+Accepted solutions for the Bellman Ford problem set: 8 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |

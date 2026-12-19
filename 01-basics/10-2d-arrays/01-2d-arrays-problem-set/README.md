@@ -1,6 +1,6 @@
 # 2D Arrays
 
-Solutions in this problem set: 9 problems.
+Solutions in this problem set: 13 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |
@@ -13,5 +13,9 @@ Solutions in this problem set: 9 problems.
 | 07 | Codeforces | Beautiful Matrix | [07. CF Beautiful Matrix.cpp](07.%20CF%20Beautiful%20Matrix.cpp) |
 | 08 | Codeforces | Lights Out | [08. CF Lights Out.cpp](08.%20CF%20Lights%20Out.cpp) |
 | 09 | Codeforces Gym | X. 8 Neighbors | [09. Gym X. 8 Neighbors.cpp](09.%20Gym%20X.%208%20Neighbors.cpp) |
+| 10 | AtCoder | Pawn on a Grid | [10. AC Pawn on a Grid.cpp](10.%20AC%20Pawn%20on%20a%20Grid.cpp) |
+| 11 | AtCoder | Nine | [11. AC Nine.cpp](11.%20AC%20Nine.cpp) |
+| 12 | AtCoder | Vacation Together | [12. AC Vacation Together.cpp](12.%20AC%20Vacation%20Together.cpp) |
+| 13 | AtCoder | Chessboard | [13. AC Chessboard.cpp](13.%20AC%20Chessboard.cpp) |
 
 [Back to the topic](../README.md)

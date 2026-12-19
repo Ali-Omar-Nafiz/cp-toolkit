@@ -1,6 +1,6 @@
 # Priority Queue
 
-Accepted solutions from the Priority Queue practice contest on VJudge: 10 problems.
+Accepted solutions for the Priority Queue problem set: 10 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |

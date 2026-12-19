@@ -1,6 +1,6 @@
 # Structure & Structure Sorting
 
-Accepted solutions from the Structure & Structure Sorting practice contest on VJudge: 9 problems.
+Accepted solutions for the Structure & Structure Sorting problem set: 9 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |

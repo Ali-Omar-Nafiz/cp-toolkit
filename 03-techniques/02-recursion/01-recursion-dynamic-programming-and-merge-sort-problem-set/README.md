@@ -1,6 +1,6 @@
 # Recursion, Dynamic Programming and Merge Sort
 
-Accepted solutions from the Recursion, Dynamic Programming and Merge Sort practice contest on VJudge: 14 problems.
+Accepted solutions for the Recursion, Dynamic Programming and Merge Sort problem set: 14 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |

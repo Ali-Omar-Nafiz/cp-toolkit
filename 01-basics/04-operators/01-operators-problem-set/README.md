@@ -1,6 +1,6 @@
 # Operators
 
-Solutions in this problem set: 19 problems.
+Solutions in this problem set: 22 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |
@@ -23,5 +23,8 @@ Solutions in this problem set: 19 problems.
 | 17 | Codeforces Gym | P. First Digit! | [17. Gym P. First Digit!.cpp](17.%20Gym%20P.%20First%20Digit%21.cpp) |
 | 18 | Codeforces Gym | W. Mathematical Expression | [18. Gym W. Mathematical Expression.cpp](18.%20Gym%20W.%20Mathematical%20Expression.cpp) |
 | 19 | Codeforces Gym | Y. The last 2 digits | [19. Gym Y. The last 2 digits.cpp](19.%20Gym%20Y.%20The%20last%202%20digits.cpp) |
+| 20 | CodeChef | 2000 | [20. CC 2000.cpp](20.%20CC%202000.cpp) |
+| 21 | CodeChef | Moneymaking | [21. CC Moneymaking.cpp](21.%20CC%20Moneymaking.cpp) |
+| 22 | CodeChef | Sweets Shop | [22. CC Sweets Shop.cpp](22.%20CC%20Sweets%20Shop.cpp) |
 
 [Back to the topic](../README.md)

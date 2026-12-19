@@ -1,6 +1,6 @@
 # Two Pointer
 
-Accepted solutions from the Two Pointer practice contest on VJudge: 10 problems.
+Accepted solutions for the Two Pointer problem set: 10 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |

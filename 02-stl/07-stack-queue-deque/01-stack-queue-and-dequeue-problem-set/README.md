@@ -1,6 +1,6 @@
 # Stack, Queue and Dequeue
 
-Accepted solutions from the Stack, Queue and Dequeue practice contest on VJudge: 15 problems.
+Accepted solutions for the Stack, Queue and Dequeue problem set: 15 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |

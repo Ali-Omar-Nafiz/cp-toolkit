@@ -1,6 +1,6 @@
 # Maths
 
-Accepted solutions from the Maths practice contest on VJudge: 8 problems.
+Accepted solutions for the Maths problem set: 8 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |

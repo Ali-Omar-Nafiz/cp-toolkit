@@ -1,6 +1,6 @@
 # Loops
 
-Solutions in this problem set: 21 problems.
+Solutions in this problem set: 42 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |
@@ -25,5 +25,26 @@ Solutions in this problem set: 21 problems.
 | 19 | Codeforces | Wrong Subtraction | [19. CF Wrong Subtraction.cpp](19.%20CF%20Wrong%20Subtraction.cpp) |
 | 20 | Codeforces Gym | G. Summation from 1 to N | [20. Gym G. Summation from 1 to N.cpp](20.%20Gym%20G.%20Summation%20from%201%20to%20N.cpp) |
 | 21 | Codeforces Gym | K. Sum Digits | [21. Gym K. Sum Digits.cpp](21.%20Gym%20K.%20Sum%20Digits.cpp) |
+| 22 | CodeChef | AGEING | [22. CC AGEING.cpp](22.%20CC%20AGEING.cpp) |
+| 23 | CodeChef | IPLTRSH | [23. CC IPLTRSH.cpp](23.%20CC%20IPLTRSH.cpp) |
+| 24 | CodeChef | DNATION | [24. CC DNATION.cpp](24.%20CC%20DNATION.cpp) |
+| 25 | CodeChef | SUNNYDAY | [25. CC SUNNYDAY.cpp](25.%20CC%20SUNNYDAY.cpp) |
+| 26 | CodeChef | CANDIVIDE | [26. CC CANDIVIDE.cpp](26.%20CC%20CANDIVIDE.cpp) |
+| 27 | CodeChef | DONDRIVE | [27. CC DONDRIVE.cpp](27.%20CC%20DONDRIVE.cpp) |
+| 28 | CodeChef | RIGHTTHERE | [28. CC RIGHTTHERE.cpp](28.%20CC%20RIGHTTHERE.cpp) |
+| 29 | CodeChef | HATTRICK | [29. CC HATTRICK.cpp](29.%20CC%20HATTRICK.cpp) |
+| 30 | CodeChef | SPCP2 | [30. CC SPCP2.cpp](30.%20CC%20SPCP2.cpp) |
+| 31 | CodeChef | VIDEOWORTH | [31. CC VIDEOWORTH.cpp](31.%20CC%20VIDEOWORTH.cpp) |
+| 32 | CodeChef | ASSIGNMNT | [32. CC ASSIGNMNT.cpp](32.%20CC%20ASSIGNMNT.cpp) |
+| 33 | CodeChef | FAIRSHARE | [33. CC FAIRSHARE.cpp](33.%20CC%20FAIRSHARE.cpp) |
+| 34 | CodeChef | EXAMCHEF | [34. CC EXAMCHEF.cpp](34.%20CC%20EXAMCHEF.cpp) |
+| 35 | CodeChef | CHESS_PAIR | [35. CC CHESS_PAIR.cpp](35.%20CC%20CHESS_PAIR.cpp) |
+| 36 | CodeChef | BRUNCH | [36. CC BRUNCH.cpp](36.%20CC%20BRUNCH.cpp) |
+| 37 | CodeChef | SURPLUS | [37. CC SURPLUS.cpp](37.%20CC%20SURPLUS.cpp) |
+| 38 | CodeChef | AGENTCHEF | [38. CC AGENTCHEF.cpp](38.%20CC%20AGENTCHEF.cpp) |
+| 39 | CodeChef | FIZZBUZZ23_2 | [39. CC FIZZBUZZ23_2.cpp](39.%20CC%20FIZZBUZZ23_2.cpp) |
+| 40 | CodeChef | DICENUM | [40. CC DICENUM.cpp](40.%20CC%20DICENUM.cpp) |
+| 41 | CodeChef | PIZZAC | [41. CC PIZZAC.cpp](41.%20CC%20PIZZAC.cpp) |
+| 42 | AtCoder | Achieve the Goal | [42. AC Achieve the Goal.cpp](42.%20AC%20Achieve%20the%20Goal.cpp) |
 
 [Back to the topic](../README.md)

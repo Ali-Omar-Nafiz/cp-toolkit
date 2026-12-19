@@ -1,6 +1,6 @@
 # Number Theory
 
-Accepted solutions from the Number Theory practice contest on VJudge: 41 problems.
+Accepted solutions for the Number Theory problem set: 41 problems.
 
 This set merges two versions of the same contest. Problems solved in both are listed once.
 

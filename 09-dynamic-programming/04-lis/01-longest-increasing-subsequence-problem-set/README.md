@@ -1,6 +1,6 @@
 # Longest Increasing Subsequence
 
-Accepted solutions from the Longest Increasing Subsequence practice contest on VJudge: 19 problems.
+Accepted solutions for the Longest Increasing Subsequence problem set: 19 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |

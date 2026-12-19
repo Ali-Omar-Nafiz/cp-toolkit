@@ -1,6 +1,6 @@
 # Graph Theory
 
-Accepted solutions from the Graph Theory practice contest on VJudge: 30 problems.
+Accepted solutions for the Graph Theory problem set: 30 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |

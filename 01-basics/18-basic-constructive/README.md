@@ -14,8 +14,8 @@ Code for this topic: 1 file in this folder.
 
 ## Practice problems
 
-Accepted solutions from VJudge practice contests on this topic.
+Accepted solutions for practice problems on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-constructive-algorithm-problem-set](01-constructive-algorithm-problem-set/) | Constructive Algorithm | 6 |
+| [01-constructive-algorithm-problem-set](01-constructive-algorithm-problem-set/) | Constructive Algorithm | 9 |

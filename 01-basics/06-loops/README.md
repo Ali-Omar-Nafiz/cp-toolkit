@@ -46,8 +46,8 @@ Code for this topic: 33 files in this folder.
 
 ## Practice problems
 
-Solutions from the Phase 1 bootcamp contests on this topic.
+Accepted solutions for practice problems on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-loops-problem-set](01-loops-problem-set/) | Loops | 21 |
+| [01-loops-problem-set](01-loops-problem-set/) | Loops | 42 |

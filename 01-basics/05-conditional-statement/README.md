@@ -44,8 +44,8 @@ Code for this topic: 31 files in this folder.
 
 ## Practice problems
 
-Solutions from the Phase 1 bootcamp contests on this topic.
+Accepted solutions for practice problems on this topic.
 
 | Folder | Problem set | Solutions |
 |---|---|---|
-| [01-conditional-statements-problem-set](01-conditional-statements-problem-set/) | Conditional Statements | 22 |
+| [01-conditional-statements-problem-set](01-conditional-statements-problem-set/) | Conditional Statements | 36 |

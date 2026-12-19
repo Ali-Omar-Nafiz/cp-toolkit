@@ -1,6 +1,6 @@
 # Minimum Spanning Tree (MST)
 
-Accepted solutions from the Minimum Spanning Tree (MST) practice contest on VJudge: 10 problems.
+Accepted solutions for the Minimum Spanning Tree (MST) problem set: 10 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |

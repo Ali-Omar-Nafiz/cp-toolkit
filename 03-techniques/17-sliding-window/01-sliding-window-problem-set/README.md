@@ -1,6 +1,6 @@
 # Sliding Window
 
-Accepted solutions from the Sliding Window practice contest on VJudge: 10 problems.
+Accepted solutions for the Sliding Window problem set: 10 problems.
 
 | **No.** | **Judge** | **Problem** | **Solution** |
 | ------- | --------- | ----------- | ------------ |
